@@ -40,6 +40,14 @@ Roblox's current Studio MCP documentation describes `save_place`, playtest contr
 - Can the three concerns be separated into distinct opportunities after evidence review? Do not create replacement IDs in this import.
 - Can a Studio Plugin or MCP tool write `Lighting.Technology`, or is it restricted to UI/manual editing? See unresolved question 4 in the stream review.
 
+## Additional report-only evidence and related records — STREAM-002
+
+- **Observation:** OBS-209 reports selected views of an `Untitled Experience` title bar and a `Save the place now?` prompt at `53:34`; the Part 3 report reuses source ID `OPP-05` for unsaved-state/backup concerns. OBS-208 separately reports a playtest edit blocker.
+- **STREAM-002 proposal and estimates (Gemini):** Timestamped `.rbxl` backups every N minutes and before AI mutation batches. Intended users: Roblox developers using AI agents. Gemini labels the save/backup row OBSERVED; estimates High impact, Low complexity, repeated. This differs from STREAM-001's Medium complexity estimate; retain both estimates rather than reconciling them. The backup behavior was not tested.
+- **Evidence status:** Report-only. The title-bar claim spans far beyond the sampled windows; no autosave, cloud state, backup, or place history was checked. The reported playtest blocker does not establish the entire composite OPP-05.
+- **Related opportunity IDs:** New OPP-202 (playtest-safe edit application) and OPP-206 (private test/collaborator workflow); new OPP-205 (lighting presets) is also related to OPP-05's separate lighting topic. Keep these distinct until evidence review; no merge or status change is implied.
+- See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

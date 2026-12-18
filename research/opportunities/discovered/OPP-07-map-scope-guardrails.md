@@ -40,6 +40,10 @@ No quantitative map-budget product or comparable level-design workflow was surve
 - What existing map-design/level-design tools provide budgets, scale checks, or zone planning?
 - Would users prefer constraints inside their coding agent, a design tool, a playtest loop, or no extra product?
 
+## Related opportunity — STREAM-002
+
+New STREAM-002 record OPP-204 concerns game-economy and wave-balance modeling. It has a weak relationship to map-scope/planning tools, but the report describes a different problem. Keep the records distinct pending evidence review; no duplicate or merge is implied. See [OPP-204](OPP-204-game-economy-wave-balance.md) and [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

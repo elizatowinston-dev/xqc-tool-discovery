@@ -39,6 +39,12 @@ The report itself quotes Claude Code's Git for Windows/PATH remediation suggesti
 - How often do Windows users hit this problem after current setup guidance?
 - Can existing client diagnostics or standard installation/configuration resolve it without a new preflight product?
 
+## Additional report-only evidence — STREAM-002
+
+- **Observation:** OBS-201 reports the Git Bash warning again at `08:20` and a `winget` Git installation discussion at `10:12`–`10:25` after a PC change. In STREAM-002 Part 3, Gemini groups this shell issue inside its composite source ID `OPP-01`; this repository cross-references the existing OPP-03 record rather than creating a duplicate.
+- **Evidence status:** Report-only. The warning, installation, restart, and causal relationship to any failure were not independently checked. The sample window covers only part of the cited range.
+- **Cross-stream note:** This may indicate recurrence for one creator across two reports, not prevalence among Windows users. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |
