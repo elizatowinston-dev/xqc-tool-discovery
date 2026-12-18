@@ -1,6 +1,6 @@
 # Opportunity record template
 
-Create one canonical file per distinct opportunity as `OP-NNN-short-name.md` in the folder matching its current lifecycle status. Search the register first; add further stream evidence to an existing ID instead of duplicating the opportunity. Move the same file when lifecycle status changes, preserving the ID and decision history.
+Create one canonical file per distinct opportunity as `OP-NNN-short-name.md` in the folder matching its current lifecycle status. Search the register first; add further stream evidence to an existing ID instead of duplicating the opportunity. Move the same file when lifecycle status changes, preserving the ID and decision history. When importing a report with source-issued IDs such as `OPP-01`, preserve those IDs verbatim rather than converting or renumbering them.
 
 ```markdown
 # OP-NNN — <short, neutral title>
@@ -8,7 +8,7 @@ Create one canonical file per distinct opportunity as `OP-NNN-short-name.md` in 
 - **Opportunity ID:** OP-NNN
 - **Lifecycle status:** DISCOVERED | VALIDATED | APPROVED | REJECTED
 - **Classification:** CONFIRMED | OBSERVED | INFERRED
-- **Validation status:** NOT_STARTED | IN_PROGRESS | VALIDATED | NOT_VALIDATED | NOT_APPLICABLE
+- **Validation status:** UNVALIDATED | IN_PROGRESS | VALIDATED | NOT_VALIDATED | NOT_APPLICABLE
 - **Created (UTC):** YYYY-MM-DD
 - **Last updated (UTC):** YYYY-MM-DD
 - **Related or duplicate opportunity IDs:** None identified
