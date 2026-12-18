@@ -48,6 +48,13 @@ Roblox's current Studio MCP documentation describes `save_place`, playtest contr
 - **Related opportunity IDs:** New OPP-202 (playtest-safe edit application) and OPP-206 (private test/collaborator workflow); new OPP-205 (lighting presets) is also related to OPP-05's separate lighting topic. Keep these distinct until evidence review; no merge or status change is implied.
 - See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
+## Additional report-only evidence — STREAM-003
+
+- **Observation:** OBS-305 reports selected `Untitled Experience` title-bar moments and an `ISLAND` agent message, `The place is not saved.`, at `36:31`. Part 3 reuses OPP-05 for the three-video unsaved-place / backup proposal.
+- **Evidence status:** Report-only; only selected endpoints overlap stated sample windows. No local/cloud save state, autosave, Version History, backup, or data loss was checked. The title-bar text alone does not establish an unsaved place.
+- **STREAM-003 proposal and estimates (Gemini):** Automated local `.rbxl` snapshots before large AI rebuilds; Part 2 estimates High impact / Low complexity. This is an estimate and proposal, not a demonstrated gap. Retain prior STREAM-001 Medium and STREAM-002 Low complexity estimates without reconciling them.
+- **Related opportunity:** New OPP-303 combines playtest coordination and multiplayer spawn/plot smoke testing. It is related to OPP-05's QA aspect but is not assumed to be the same problem or a replacement ID. See [OPP-303](OPP-303-playtest-and-multiplayer-smoke-tests.md) and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

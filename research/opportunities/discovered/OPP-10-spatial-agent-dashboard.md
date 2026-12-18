@@ -40,6 +40,10 @@ No targeted review of Claude Code subagent controls, Roblox MCP logs, spatial-ag
 - What existing dashboards or orchestration tools provide per-agent cancel/rollback controls?
 - Do teams have this problem often enough to justify a spatial UI, and what permission boundary would allow rollback safely?
 
+## Related opportunity — STREAM-003
+
+New OPP-302 concerns reported prompt misrouting, session naming, and ownership confusion in a multi-chat desktop UI. It is related to agent/session visibility but distinct from OPP-10's proposed spatial status, control, and rollback view. The STREAM-003 source was not checked; do not assume the UI lacks existing controls. See [OPP-302](OPP-302-multi-agent-session-router.md) and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Related opportunity — STREAM-002
 
 New STREAM-002 record OPP-201 concerns coordinating concurrent sessions with possible write locks. That is related to agent visibility/control but distinct from a spatial status dashboard; the report does not establish that either capability is absent. Keep both records separate pending evidence review. See [OPP-201](OPP-201-mcp-session-lock-coordinator.md) and [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).

@@ -63,6 +63,12 @@ Studio plugin, CLI/tool, or workflow integration (Gemini proposal); no implement
 - Is the desired workflow playtest interruption handling, human/agent edit isolation, or collaborator publishing?
 - What existing Studio controls, plugins, and collaboration workflows already address this?
 
+## Related report-only evidence — STREAM-003
+
+- Part 3 pairs existing OPP-202 with new source ID OPP-303. OBS-307 says playtest could not be used while the island team was working on the forest (`49:40`–`50:15`), outside the stated visual windows.
+- This is related playtest friction but may be work sequencing or shared-resource contention, not the STREAM-002 request to stop Play mode before applying edits. Do not count it as proof that the same MCP action is missing or merge OPP-303 into OPP-202.
+- New OPP-303 also includes a separate multi-player plot/spawn smoke-test proposal from OBS-304. See [OPP-303](OPP-303-playtest-and-multiplayer-smoke-tests.md) and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Status or decision | Rationale and evidence references |

@@ -40,6 +40,10 @@ No quantitative map-budget product or comparable level-design workflow was surve
 - What existing map-design/level-design tools provide budgets, scale checks, or zone planning?
 - Would users prefer constraints inside their coding agent, a design tool, a playtest loop, or no extra product?
 
+## Related opportunity — STREAM-003
+
+STREAM-003's reused OPP-04 row adds a proposed scale/traversal-time calculator to its map-annotation workflow. This may overlap with map-scope planning, but drawing/annotation, world-size budgeting, and movement-time estimation are distinct hypotheses; no merge or equivalence is assumed. See [OPP-04](OPP-04-map-annotation-bridge.md), [STREAM-003 opportunity mapping](../../streams/STREAM-003-roblox-vibe-coding-3/opportunities.md), and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Related opportunity — STREAM-002
 
 New STREAM-002 record OPP-204 concerns game-economy and wave-balance modeling. It has a weak relationship to map-scope/planning tools, but the report describes a different problem. Keep the records distinct pending evidence review; no duplicate or merge is implied. See [OPP-204](OPP-204-game-economy-wave-balance.md) and [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
