@@ -36,10 +36,17 @@ Official Claude Code documentation describes `/usage` session token counts and e
 ## Outstanding research questions
 
 - Was this Claude subscription usage, Claude Console API billing, a cloud-hosted provider, or another account mode?
-- Do billing records substantiate the reported `$100`, `$500` auto-reload, and `$10,000` limit, and what periods do they refer to?
+- Do billing records substantiate the STREAM-001 `$100`, `$500` auto-reload, and `$10,000` limit claims and STREAM-002's `$1,000` top-up / `$170` spend figure? What account mode and period do they refer to?
 - Which provider data is available at session granularity, with what latency and accuracy?
 - Can the target client expose events reliably, and what is already covered by `/usage`, OpenTelemetry, provider reports, spend limits, `--max-budget-usd`, or an LLM gateway?
 - What does “kill switch” mean operationally? A process/gateway can block future requests under some configurations, but in-flight requests, subagents, estimates, subscription usage, and provider differences require testing.
+
+## Additional report-only evidence — STREAM-002
+
+- **Observation:** OBS-207 reports a spend-limit question (`08:28`), a `$1,000` top-up (`20:38`), a `$100` credit remark (`21:16`), and a `$170` spend check (`44:38`). The Part 3 report reuses source ID `OPP-02`.
+- **STREAM-002 proposal and estimates (Gemini):** External AI Spend Monitor & Kill-Switch tray/overlay, with an optional OBS widget, usage polling, hard alerts, or auto-pause. Intended users: xQc, Victor, API-credit users. Gemini labels it CONFIRMED; estimates High impact, Medium complexity, repeated. These remain hypotheses; polling/auto-pause capability and billing accuracy were not tested.
+- **Evidence status:** Report-only; the report says the `$170` figure was checked off-screen or briefly shown outside the sampled frames. No invoice, billing dashboard, provider mode, or per-model/subagent breakdown was independently checked. Do not treat these numbers as verified charges.
+- **Cross-stream note:** The second report is another account from the same creator, not market validation. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
 ## Decision history
 

@@ -1,0 +1,70 @@
+# OPP-202 — Playtest-safe application of AI edits
+
+- **Opportunity ID:** OPP-202 (source-assigned ID; preserved)
+- **Source opportunity row:** STREAM-002 Part 3
+- **Original observations:** OBS-204, OBS-208 (desk-review mapping; Part 3 does not explicitly map all observations)
+- **Source stream:** [STREAM-002 metadata](../../streams/STREAM-002-roblox-vibe-coding-2/metadata.md)
+- **Lifecycle status:** DISCOVERED
+- **Evidence classification (Gemini):** OBSERVED
+- **Validation status:** UNVALIDATED
+- **Frequency (Gemini estimate):** Repeated
+- **Initial impact (Gemini estimate):** Medium
+- **Initial complexity (Gemini estimate):** Medium
+- **Related or potentially related opportunity IDs:** OPP-05 (checkpoint/playtest QA); OPP-206 (private test/collaborator workflow). Related workflow areas; no merge assumed.
+
+## Problem
+
+The report describes Claude asking xQc to stop Roblox Studio Play mode before it can apply changes, and separately says manual play interaction disrupted a run. This supports a reported edit-application blocker in one session if accurate. It does not establish that Studio MCP lacks a stop-playtest action, that the feature is broken for all users, or that a staging branch/automatic stop is the right solution.
+
+## Intended users (Gemini proposal)
+
+xQc and Roblox developers using AI-assisted Studio workflows.
+
+## Evidence
+
+| Source stream ID | Timestamp (elapsed, as supplied) | Reported evidence / context | Evidence type or uncertainty | Source link |
+|---|---|---|---|---|
+| STREAM-002 | `30:25`–`31:15` (OBS-208); `35:43`–`36:50` and quote at `36:50` (OBS-204); Part 3 anchors `31:06`, `36:50` | A reported message says Studio is in playtest and asks the user to stop it before changes can be applied; xQc reportedly says he bugged a run by playing manually. | OBS-208 is labelled visual + audio, but its last 9 seconds extend beyond the `30:16`–`31:06` visual window. OBS-204 is audio-only by report and outside the stated visual windows. | [Report-only findings](../../streams/STREAM-002-roblox-vibe-coding-2/findings.md) |
+
+## Frequency
+
+Gemini labels the issue repeated. The report provides one explicit playtest blocker and one separate play-interaction remark; recurrence across users or sessions is unknown.
+
+## Impact
+
+The reported workflow may pause an edit/test cycle. No duration, lost work, or user impact was measured. Gemini's Medium impact is an initial estimate.
+
+## Complexity
+
+Gemini estimates Medium. Safe coordination between playtest state, queued edits, and apply/revert behavior would need version-specific tool/API testing; no prototype or Studio test was performed.
+
+## Existing solutions investigated
+
+STREAM-001's documentation review records that current Roblox Studio MCP documentation describes playtest controls and player navigation. It did not establish whether the exact client/version in this report exposed a reliable stop-playtest tool or whether it could stop an active session automatically. See [STREAM-001 analysis review](../../streams/STREAM-001-roblox-vibe-coding-1/analysis-review.md) and [Roblox Studio MCP documentation](https://create.roblox.com/docs/studio/mcp). No feature-market scan was performed.
+
+## Proposed solution (Gemini; not validated)
+
+Queue or stage AI edits, then safely stop/resume playtest or show a preview before applying. Gemini suggests a wrapper/hotkey or staging area; these are hypotheses, not validated requirements.
+
+## Implementation category
+
+Studio plugin, CLI/tool, or workflow integration (Gemini proposal); no implementation approved.
+
+## Validation notes
+
+- **Plan / checks:** Review the exact source event; check the current tool list/version for playtest-stop and edit-during-play behavior; test whether queued/staged edits solve the reported issue without losing test state; separate this from publishing/inviting a collaborator.
+- **Results:** No source footage, MCP tool call, Studio session, or build was independently checked.
+
+## Outstanding research questions
+
+- Does the relevant Studio MCP version expose a reliable stop-playtest operation, and with what permissions?
+- Was Studio actually in Play mode when the edit failed, and what happened after the prompt?
+- Can edits be safely queued/applied without interrupting playtest or losing state?
+- Is the desired workflow playtest interruption handling, human/agent edit isolation, or collaborator publishing?
+- What existing Studio controls, plugins, and collaboration workflows already address this?
+
+## Decision history
+
+| Date (UTC) | Status or decision | Rationale and evidence references |
+|---|---|---|
+| 2026-12-18 | DISCOVERED; UNVALIDATED | Imported source ID OPP-202. The report describes a blocker, but exact tool limits and a broader gap remain unverified. |

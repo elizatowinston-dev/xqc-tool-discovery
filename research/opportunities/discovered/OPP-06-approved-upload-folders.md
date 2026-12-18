@@ -40,6 +40,13 @@ Roblox's Studio MCP Open Cloud documentation confirms that permissions are per g
 - Is Blender export path synchronization a recurring problem across users, or a one-time configuration mismatch?
 - What official or third-party tools already validate upload permissions and paths?
 
+## Additional report-only evidence — STREAM-002
+
+- **Observations:** OBS-201 and OBS-205 report re-approving `C:\Users\xQC\Desktop\ROTRUN` and changing the MCP access-level setting after a new-PC migration. The report's Part 3 reuses source ID `OPP-06` for the approved-folder/`asset:write` concern.
+- **STREAM-002 proposal and estimates (Gemini):** MCP Permission Validator / Configurator that reads local permission state and identifies the missing toggle or folder path. Intended users: xQc and Roblox technical artists. Gemini labels it CONFIRMED; estimates High impact, Low complexity, repeated. The exact settings/API capability was not tested.
+- **Evidence status:** Report-only. No UI, account, settings persistence, migration cause, or exact Studio/MCP version was independently checked. A repeated configuration event does not establish that settings reset generally.
+- **Cross-stream note:** The report's composite OPP-01 also includes folder setup; keep it related, not merged. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

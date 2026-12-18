@@ -37,7 +37,15 @@ A narrow first-party documentation check found Roblox Studio's built-in MCP Quic
 - Which Roblox Studio and Claude Code/Desktop versions and connection path were actually in use?
 - Would current Quick Connect or Roblox's official setup plugin have handled this exact Windows workflow at the time?
 - Which step remained confusing after the instructions, and do target users still need a separate wizard?
+- Which local configurations were actually missing after the STREAM-002 PC change, and can MCP config be exported/imported without transferring account permissions or approved-folder state?
 - What comparable third-party onboarding tools exist, and what gaps remain after using the first-party flow?
+
+## Additional report-only evidence — STREAM-002
+
+- **Observation:** OBS-201 reports new-PC re-authentication and reconfiguration at `00:00`–`00:08`, `08:18`–`10:48`, and `13:52`–`14:20`. The report's Part 3 reuses source ID `OPP-01` for a broader migration/bootstrap idea.
+- **STREAM-002 proposal and estimates (Gemini):** Portable AI Dev Environment Bootstrapper CLI/desktop executable to export/import MCP configuration, install Git for Windows, restore/approve workspace folders, and verify connectivity. Intended users: xQc, multi-PC developers, creators. Gemini labels it CONFIRMED; estimates High impact, Low complexity, repeated across the two reports. These remain unvalidated estimates and a broad composite proposal.
+- **Evidence status:** Report-only. The video, transcript, and migration outcome were not independently checked. The report's selected visual windows cover only portions of these ranges.
+- **Cross-stream distinction:** Git Bash setup is also related to existing OPP-03, and approved upload folders to OPP-06. These concerns remain separate; no duplicate `OPP-01` record or merge was created. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
 ## Decision history
 

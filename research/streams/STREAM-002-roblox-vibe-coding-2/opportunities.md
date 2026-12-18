@@ -1,0 +1,21 @@
+# Opportunities linked from STREAM-002
+
+The source report lists 11 Part 3 opportunity rows. Five source IDs already have canonical records from STREAM-001 and are linked to those records here; no duplicate records were created. Six new source IDs `OPP-201`–`OPP-206` have individual records. All opportunities remain `DISCOVERED` / `UNVALIDATED`; Part 2 observations are report-only.
+
+| Source opportunity ID | Related observation(s) | Evidence timestamps as listed in Part 3 | Canonical record / handling |
+|---|---|---|---|
+| [OPP-01](../../opportunities/discovered/OPP-01-roblox-studio-mcp-onboarding.md) | OBS-201 | `#1: 02:40`–`03:40`, `17:10`; `#2: 00:00`, `08:20`–`10:25`, `13:53`–`14:13` | Existing canonical OPP-01. The bootstrap claim is composite; see related [OPP-03](../../opportunities/discovered/OPP-03-windows-agent-preflight.md) and [OPP-06](../../opportunities/discovered/OPP-06-approved-upload-folders.md). |
+| [OPP-02](../../opportunities/discovered/OPP-02-ai-session-cost-monitor.md) | OBS-207 | `#1: 15:30`, `01:01:28`, `01:03:54`; `#2: 08:28`, `20:38`, `21:16`, `44:38` | Existing canonical OPP-02; STREAM-002 evidence appended. |
+| [OPP-04](../../opportunities/discovered/OPP-04-map-annotation-bridge.md) | OBS-206 | `#1: 26:40`–`33:30`; `#2: 53:05`–`55:42` | Existing canonical OPP-04; repeated report-only workflow appended. |
+| [OPP-05](../../opportunities/discovered/OPP-05-roblox-checkpoint-and-playtest.md) | OBS-209 | `#1: 28:45`; `#2: 31:06`–`53:34` | Existing composite canonical OPP-05; new save prompt/title claim appended. Related to [OPP-202](../../opportunities/discovered/OPP-202-playtest-safe-ai-edits.md) and [OPP-206](../../opportunities/discovered/OPP-206-private-playtest-collaboration.md), not merged. |
+| [OPP-06](../../opportunities/discovered/OPP-06-approved-upload-folders.md) | OBS-201, OBS-205 | `#1: 48:46`–`49:53`; `#2: 13:53`–`14:13` | Existing canonical OPP-06; new-PC permission report appended. |
+| [OPP-201](../../opportunities/discovered/OPP-201-mcp-session-lock-coordinator.md) | OBS-210 | `#2: 45:11`–`45:45`, `53:05` | New record; possible relation to [OPP-10](../../opportunities/discovered/OPP-10-spatial-agent-dashboard.md) (agent/spatial visibility), distinct pending review. |
+| [OPP-202](../../opportunities/discovered/OPP-202-playtest-safe-ai-edits.md) | OBS-204, OBS-208 | `#2: 31:06`, `36:50` | New record; related to [OPP-05](../../opportunities/discovered/OPP-05-roblox-checkpoint-and-playtest.md)'s playtest/QA aspect, not assumed duplicate. |
+| [OPP-203](../../opportunities/discovered/OPP-203-image-to-3d-asset-bridge.md) | OBS-202, OBS-203 | `#1: 11:12`; `#2: 01:30`–`01:55`, `10:55`–`11:45` | New record; related to [OPP-11](../../opportunities/discovered/OPP-11-3d-asset-catalog.md) asset discovery, distinct from finding/indexing existing assets. |
+| [OPP-204](../../opportunities/discovered/OPP-204-game-economy-wave-balance.md) | OBS-212 | `#2: 40:10`–`44:15`, `51:10`–`51:30` | New record; possible relation to [OPP-07](../../opportunities/discovered/OPP-07-map-scope-guardrails.md) planning/scope, but different problem. |
+| [OPP-205](../../opportunities/discovered/OPP-205-lighting-atmosphere-presets.md) | OBS-211 | `#1: 28:45`, `01:07:02`, `01:10:50`; `#2: 46:53`–`47:15` | New record; related to [OPP-09](../../opportunities/discovered/OPP-09-roblox-scene-quality-checks.md) scene quality and [OPP-05](../../opportunities/discovered/OPP-05-roblox-checkpoint-and-playtest.md) lighting access; not merged. |
+| [OPP-206](../../opportunities/discovered/OPP-206-private-playtest-collaboration.md) | OBS-208 | `#2: 30:25`–`31:05` | New record for tester/collaboration workflow; distinct from [OPP-202](../../opportunities/discovered/OPP-202-playtest-safe-ai-edits.md)'s playtest edit blocker. |
+
+The source report's Part 3 uses `OPP-01`, `OPP-02`, `OPP-04`, `OPP-05`, and `OPP-06` as cross-stream IDs. The canonical records retain their original statuses and history. The report discusses a Git Bash recurrence under its composite `OPP-01`; the repository also cross-references the existing `OPP-03` record without inventing or duplicating a source ID.
+
+[Open the central opportunity register](../../opportunities/opportunity-register.md).

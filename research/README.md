@@ -9,8 +9,8 @@ Keep observations traceable to their source. A Gemini analysis is a lead for hum
 ## Research workflow
 
 1. **Register a stream.** Check the existing stream directories, assign the next unused `STREAM-NNN` ID, and create `research/streams/STREAM-NNN-short-name/`. Start from the stream template. Record the YouTube URL, verified metadata, review dates, coverage ranges, and gaps. Use `Unknown` or `Not verified` rather than guessing.
-2. **Archive the analysis.** Save the original Gemini report as `gemini-raw-analysis.md` without editing its text or formatting. Record a known model in `metadata.md`. Do not treat the report as verified findings.
-3. **Verify findings.** Review the source stream at the cited offsets and record direct quotes or observable actions, context, and what remains uncertain in `verified-findings.md`. Keep observed facts distinct from interpretation.
+2. **Archive the analysis.** Save the original Gemini report as `gemini-raw-analysis.md` without editing its text or formatting. Record a known model in `metadata.md`. If the original attachment is unavailable or format conversion prevents exact comparison, state that limitation. Do not treat the report as verified findings.
+3. **Separate claims from verification.** Use an optional `findings.md` for structured report-only claims when useful; label them clearly as unverified. Only record items in `verified-findings.md` after checking the source stream at cited offsets, with direct quotes or observable actions, context, and uncertainty. Keep observation distinct from interpretation.
 4. **Track unique opportunities.** Search the register and existing records before assigning an ID. Add a new, distinct candidate once in `opportunities/discovered/`; link its exact source stream IDs and timestamps. If another stream supports the same problem, add evidence to that existing opportunity and link its ID from the new stream—do not create a duplicate.
 5. **Validate and decide.** Record validation work, frequency, impact, complexity, existing solutions investigated, and decision rationale. Keep the canonical opportunity record in the folder matching its current lifecycle status and update the register link when it changes status. Preserve its ID and decision history.
 6. **Plan approved opportunities.** Only an explicitly approved opportunity can become a project. Create a project record from the project template and link the approved opportunity record(s). Implementation, including applications and AI skills, belongs in a separate repository; record its URL here when one exists.
@@ -25,8 +25,11 @@ research/
 ├── streams/
 │   ├── README.md
 │   └── STREAM-NNN-short-name/
+│       ├── README.md (optional overview)
 │       ├── metadata.md
 │       ├── gemini-raw-analysis.md
+│       ├── analysis-review.md (optional desk review)
+│       ├── findings.md (optional report-only claims)
 │       ├── verified-findings.md
 │       └── opportunities.md
 ├── opportunities/

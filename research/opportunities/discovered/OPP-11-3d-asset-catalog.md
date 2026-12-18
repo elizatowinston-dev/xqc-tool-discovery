@@ -40,6 +40,10 @@ The official Roblox Studio MCP documentation describes `search_asset` across Cre
 - Which existing marketplaces, catalogues, plugins, or asset-management tools already solve parts of this?
 - Is there demand beyond this stream, and who would maintain the catalog?
 
+## Related opportunity — STREAM-002
+
+New STREAM-002 record OPP-203 concerns generating/importing custom 3D assets from references. It is related to asset discovery but differs from finding and indexing existing Creator Store or purchased assets. Keep the records separate pending evidence review; no merge is implied. See [OPP-203](OPP-203-image-to-3d-asset-bridge.md) and [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

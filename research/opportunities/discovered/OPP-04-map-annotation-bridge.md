@@ -40,6 +40,13 @@ The official Studio MCP documentation describes viewport capture and game intera
 - Which existing image, diagram, level-design, or Roblox Studio tools already cover parts of the workflow?
 - Do other designers share the problem and would they adopt a dedicated bridge?
 
+## Additional report-only evidence — STREAM-002
+
+- **Observation:** OBS-206 reports another MS Paint circular-layout sketch at `53:05`–`55:42`; the Part 3 register reuses source ID `OPP-04` and cites STREAM-001 `26:40`–`33:30`.
+- **STREAM-002 proposal and estimates (Gemini):** Spatial Layout & District Designer for concentric rings, plots, bridges, rivers, and labeled zones, exporting JSON and Roblox stud coordinates. Intended users: xQc, level designers, Roblox developers. Gemini labels it OBSERVED; estimates High impact, Medium complexity, repeated across the two reports. These are not validated user requirements.
+- **Evidence status:** Report-only. The later interval is within a stated sample window; the additional `16:25`–`16:55` timestamp in OBS-206 is outside the stated visual windows. No footage, time cost, or need for structured export was independently checked.
+- **Cross-stream note:** Two reports from the same creator may indicate a repeated workflow for this person, not broader demand. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |
