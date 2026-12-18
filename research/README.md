@@ -1,0 +1,79 @@
+# Stream Research System
+
+## Purpose and scope
+
+This directory is the canonical home for evidence-led research on xQc and a_developer's streams, software opportunities found during that research, and planning for opportunities that are approved to become projects. It is for **research, evidence, opportunity tracking, and project planning only**. Build applications and AI skills in separate implementation repositories; do not put their source code here or create those repositories as part of research setup.
+
+Keep observations traceable to their source. A Gemini analysis is a lead for human review, not verified evidence by itself.
+
+## Research workflow
+
+1. **Register a stream.** Check the existing stream directories, assign the next unused `STREAM-NNN` ID, and create `research/streams/STREAM-NNN-short-name/`. Start from the stream template. Record the YouTube URL, verified metadata, review dates, coverage ranges, and gaps. Use `Unknown` or `Not verified` rather than guessing.
+2. **Archive the analysis.** Save the original Gemini report as `gemini-raw-analysis.md` without editing its text or formatting. Record a known model in `metadata.md`. Do not treat the report as verified findings.
+3. **Verify findings.** Review the source stream at the cited offsets and record direct quotes or observable actions, context, and what remains uncertain in `verified-findings.md`. Keep observed facts distinct from interpretation.
+4. **Track unique opportunities.** Search the register and existing records before assigning an ID. Add a new, distinct candidate once in `opportunities/discovered/`; link its exact source stream IDs and timestamps. If another stream supports the same problem, add evidence to that existing opportunity and link its ID from the new stream—do not create a duplicate.
+5. **Validate and decide.** Record validation work, frequency, impact, complexity, existing solutions investigated, and decision rationale. Keep the canonical opportunity record in the folder matching its current lifecycle status and update the register link when it changes status. Preserve its ID and decision history.
+6. **Plan approved opportunities.** Only an explicitly approved opportunity can become a project. Create a project record from the project template and link the approved opportunity record(s). Implementation, including applications and AI skills, belongs in a separate repository; record its URL here when one exists.
+
+Rejected opportunities remain documented with a reason. If an already-numbered record is later found to duplicate another, keep its permanent ID, mark it rejected as a duplicate, and cross-link the canonical opportunity rather than deleting or reusing the ID.
+
+## Directory structure
+
+```text
+research/
+├── README.md
+├── streams/
+│   ├── README.md
+│   └── STREAM-NNN-short-name/
+│       ├── metadata.md
+│       ├── gemini-raw-analysis.md
+│       ├── verified-findings.md
+│       └── opportunities.md
+├── opportunities/
+│   ├── opportunity-register.md
+│   ├── discovered/
+│   ├── validated/
+│   ├── approved/
+│   └── rejected/
+├── projects/
+│   ├── README.md
+│   └── PROJECT-NNN-short-name.md
+└── templates/
+    ├── stream-template.md
+    ├── opportunity-template.md
+    └── project-template.md
+```
+
+## IDs, timestamps, and statuses
+
+- **Streams:** `STREAM-001`, `STREAM-002`, and so on. Use one directory per stream. IDs are permanent and never reused.
+- **Opportunities:** `OP-001`, `OP-002`, and so on. One ID represents one distinct problem; it remains the same when more streams add evidence. Search first and assign the next unused ID only to a distinct candidate.
+- **Projects:** `PROJECT-001`, `PROJECT-002`, and so on. Create a project record only for approved opportunities. A project may cover one or more related approved opportunity IDs.
+- **Dates:** use ISO `YYYY-MM-DD` (UTC where a timezone applies). Stream timestamps are elapsed offsets in `HH:MM:SS`; link to the source video where possible. Label an approximate offset as approximate—never present it as exact.
+
+Use these stream analysis statuses consistently: `PLANNED`, `IN_PROGRESS`, `PARTIAL`, `COMPLETE`, or `BLOCKED`. `COMPLETE` means the stated review scope is complete, not necessarily that every minute of the stream was covered; document the actual intervals and gaps.
+
+Opportunity lifecycle status is separate from classification and validation status:
+
+- `DISCOVERED` — a distinct candidate has been recorded with its available evidence.
+- `VALIDATED` — the cited evidence and problem interpretation have been independently reviewed and the validation work is documented.
+- `APPROVED` — an explicit decision has authorized project planning; it does not mean implementation has started.
+- `REJECTED` — the opportunity will not proceed, with the reason retained in its decision history.
+
+The canonical opportunity file belongs in the matching `discovered/`, `validated/`, `approved/`, or `rejected/` directory. Move the same record on a status change; preserve the filename/ID, update the register link, and do not keep active duplicate copies. Validation status is recorded separately as `NOT_STARTED`, `IN_PROGRESS`, `VALIDATED`, `NOT_VALIDATED`, or `NOT_APPLICABLE`.
+
+## Opportunity classifications
+
+- **CONFIRMED:** the source explicitly states the problem or directly demonstrates the problem or its impact. Cite the exact evidence.
+- **OBSERVED:** relevant behavior or context is directly visible, but the problem itself is not stated or demonstrated; an interpretation is still needed.
+- **INFERRED:** the need is a hypothesis drawn from context without direct evidence of the problem. Mark the uncertainty and define how it could be validated.
+
+Classification describes the strength/type of evidence, not whether the opportunity is approved. Keep frequency tied to an observed count and coverage window. Explain impact and complexity estimates; use `Unknown` when they have not been assessed. List alternatives actually investigated—do not claim that no existing solution exists without checking.
+
+## Validation and approval
+
+Validation should re-check the source at exact timestamps, separate direct evidence from interpretation, and assess whether the problem is distinct, recurring, consequential, and insufficiently served by existing solutions. Record gaps and uncertainty rather than filling them with assumptions. A validated opportunity is **not automatically approved**. Approval is a separate, explicit decision to allocate project-planning effort; record the date and rationale in `Decision history` before moving the record to `approved/`. Rejection is also a documented decision, not deletion.
+
+## Maintenance and implementation boundary
+
+Use the templates in `templates/` and relative Markdown links between records. The central opportunity register is an index; the canonical opportunity file holds the detailed evidence and decision history. Preserve archived Gemini reports unchanged after capture. Check documents for secrets or credentials before adding them; never commit secrets. This repository does not contain application or AI-skill implementation.
