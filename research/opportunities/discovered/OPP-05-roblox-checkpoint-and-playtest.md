@@ -1,0 +1,47 @@
+# OPP-05 — Roblox place checkpoints and playtest QA
+
+- **Opportunity ID:** OPP-05 (source-assigned ID; preserved)
+- **Original observation:** OBS-05
+- **Source stream:** [STREAM-001 metadata](../../streams/STREAM-001-roblox-vibe-coding-1/metadata.md)
+- **Lifecycle status:** DISCOVERED
+- **Evidence classification (Gemini):** OBSERVED
+- **Validation status:** UNVALIDATED
+- **Frequency (Gemini estimate):** Repeated
+- **Initial impact (Gemini estimate):** High
+- **Initial complexity (Gemini estimate):** Medium
+
+## Problem
+
+The source report combines three distinct concerns: (1) the place reportedly had not been saved, (2) a script reportedly could not set `Lighting.Technology` to `Future`, and (3) walkability/clearance/driveability had not been tested. These are not one demonstrated product gap. Keep OPP-05 intact as the original source ID, but validate checkpointing, playtest/QA, and lighting access separately before deciding whether they are one opportunity or distinct problems.
+
+## Intended users (Gemini proposal)
+
+Roblox developers using AI agents.
+
+## Evidence timestamps and source
+
+- **Part 2 observation:** `28:45` (visual, per Gemini; a Claude-generated summary is quoted).
+- **Part 3 register:** `28:45`, `52:28`, `01:07:10`.
+- **Evidence status:** The quoted summary is a secondary report inside Gemini's analysis, not direct confirmation of the save state, API limitation, or absence of tests. Later timestamps are not all within the stated visual windows.
+
+## Proposed solution (Gemini; not validated)
+
+Auto-snapshot / git-like backup hook for `.rbxl`/`.rbxlx` before an AI run, plus a reusable playtest QA script/skill that tests walkability, doorway and roof clearance, road continuity, and bridges. The original also proposes a lighting-related fix, but no solution is established for that claim.
+
+## Existing solutions investigated
+
+Roblox's current Studio MCP documentation describes `save_place`, playtest controls, and character navigation; it notes that a place that has never been saved must first be saved manually. Roblox Version History provides saved/published checkpoints, and `StudioTestService` supports plugin-driven test/run automation. These existing capabilities narrow the claim but do not prove automated pre-run snapshots or generic map-clearance tests are available. The exact `Lighting.Technology` permission remains unresolved. See [analysis-review.md](../../streams/STREAM-001-roblox-vibe-coding-1/analysis-review.md).
+
+## Outstanding research questions
+
+- Was this a local `.rbxl`/`.rbxlx` file or a cloud place, and what does “never been saved” mean in that context?
+- Does the current `save_place` flow meet the need for an automatic checkpoint before agent edits? How do cloud Version History and local-file backups differ?
+- Which playtest controls and APIs can be used to automate walkability/clearance checks, and how reliably can a bot/vehicle exercise the map?
+- Can the three concerns be separated into distinct opportunities after evidence review? Do not create replacement IDs in this import.
+- Can a Studio Plugin or MCP tool write `Lighting.Technology`, or is it restricted to UI/manual editing? See unresolved question 4 in the stream review.
+
+## Decision history
+
+| Date (UTC) | Decision | Rationale |
+|---|---|---|
+| 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | The source observation is composite. Existing save/playtest facilities were checked, but the exact footage, technical limits, and user need are not validated. |

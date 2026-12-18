@@ -47,7 +47,7 @@ research/
 ## IDs, timestamps, and statuses
 
 - **Streams:** `STREAM-001`, `STREAM-002`, and so on. Use one directory per stream. IDs are permanent and never reused.
-- **Opportunities:** `OP-001`, `OP-002`, and so on. One ID represents one distinct problem; it remains the same when more streams add evidence. Search first and assign the next unused ID only to a distinct candidate.
+- **Opportunities:** New records use `OP-001`, `OP-002`, and so on. Preserve source-issued IDs from imported records verbatim (including `OPP-01`–`OPP-12`); do not renumber or reuse either form. One ID represents one distinct problem and remains the same when more streams add evidence. Search first and assign the next unused ID only to a distinct candidate.
 - **Projects:** `PROJECT-001`, `PROJECT-002`, and so on. Create a project record only for approved opportunities. A project may cover one or more related approved opportunity IDs.
 - **Dates:** use ISO `YYYY-MM-DD` (UTC where a timezone applies). Stream timestamps are elapsed offsets in `HH:MM:SS`; link to the source video where possible. Label an approximate offset as approximate—never present it as exact.
 
@@ -60,7 +60,7 @@ Opportunity lifecycle status is separate from classification and validation stat
 - `APPROVED` — an explicit decision has authorized project planning; it does not mean implementation has started.
 - `REJECTED` — the opportunity will not proceed, with the reason retained in its decision history.
 
-The canonical opportunity file belongs in the matching `discovered/`, `validated/`, `approved/`, or `rejected/` directory. Move the same record on a status change; preserve the filename/ID, update the register link, and do not keep active duplicate copies. Validation status is recorded separately as `NOT_STARTED`, `IN_PROGRESS`, `VALIDATED`, `NOT_VALIDATED`, or `NOT_APPLICABLE`.
+The canonical opportunity file belongs in the matching `discovered/`, `validated/`, `approved/`, or `rejected/` directory. Move the same record on a status change; preserve the filename/ID, update the register link, and do not keep active duplicate copies. Validation status is recorded separately as `UNVALIDATED` (no independent validation completed), `IN_PROGRESS`, `VALIDATED`, `NOT_VALIDATED`, or `NOT_APPLICABLE`.
 
 ## Opportunity classifications
 

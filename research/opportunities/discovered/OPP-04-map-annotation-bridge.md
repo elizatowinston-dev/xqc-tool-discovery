@@ -1,0 +1,47 @@
+# OPP-04 — Map annotation workflow
+
+- **Opportunity ID:** OPP-04 (source-assigned ID; preserved)
+- **Original observation:** OBS-04
+- **Source stream:** [STREAM-001 metadata](../../streams/STREAM-001-roblox-vibe-coding-1/metadata.md)
+- **Lifecycle status:** DISCOVERED
+- **Evidence classification (Gemini):** OBSERVED
+- **Validation status:** UNVALIDATED
+- **Frequency (Gemini estimate):** Repeated
+- **Initial impact (Gemini estimate):** High
+- **Initial complexity (Gemini estimate):** Medium
+
+## Problem
+
+Gemini reports that xQc annotated a screenshot of a top-down Roblox map in MS Paint and then explained the colored marks to Claude. This supports a manual annotation workflow in this instance if the report is accurate. It does not establish that no integrated canvas exists or that structured JSON/AI export is needed.
+
+## Intended users (Gemini proposal)
+
+xQc, game designers, and Roblox developers.
+
+## Evidence timestamps and source
+
+- **Part 2 observation:** `26:40`–`30:55`; the report separately places the verbal re-explanation at `30:55`–`33:30`.
+- **Part 3 register:** `26:40`–`33:30`.
+- **Evidence status:** The Paint sequence is reported inside a visual window; the longer verbal explanation is transcript-only according to the coverage report. No source material was independently inspected.
+
+## Proposed solution (Gemini; not validated)
+
+Web/Canvas map annotation or a Roblox Studio plugin with labeled zone/road polygons and structured layout JSON plus an AI prompt payload.
+
+## Existing solutions investigated
+
+The official Studio MCP documentation describes viewport capture and game interaction, but this import did not survey design canvases, image-annotation products, Roblox plugins, or existing spatial interchange formats. Availability of an annotation feature and the need for machine-readable output remain open. See [analysis-review.md](../../streams/STREAM-001-roblox-vibe-coding-1/analysis-review.md).
+
+## Outstanding research questions
+
+- Was the manual method materially slow or inaccurate, and how much time did it take?
+- Does xQc or another designer want annotation alone, structured export, or agent-specific prompt generation? These are separate hypotheses.
+- What coordinate system, scale, elevation semantics, and round-trip behavior would be required?
+- Which existing image, diagram, level-design, or Roblox Studio tools already cover parts of the workflow?
+- Do other designers share the problem and would they adopt a dedicated bridge?
+
+## Decision history
+
+| Date (UTC) | Decision | Rationale |
+|---|---|---|
+| 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Preserve the observed workflow claim; JSON export, integration, reuse, and product demand are proposed rather than evidenced. |
