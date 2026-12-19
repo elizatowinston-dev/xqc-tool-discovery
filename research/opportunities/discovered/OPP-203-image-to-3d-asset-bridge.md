@@ -80,3 +80,7 @@ New [OPP-403](OPP-403-blender-hard-edge-smoothing-export.md) proposes Blender sh
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Imported source ID OPP-203. The report describes interest and friction, but API capabilities, quality, cost, rights, and demand are untested. |
 | 2026-12-18 | Added related mapping note; status unchanged | Cross-referenced STREAM-006 OBS-602 as a possible overlap only; did not add it to the evidence table or create/merge a canonical opportunity. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Adjacent: [OPP-1103](OPP-1103-modular-character-rigging-sanity-checker.md) (character rigging and skin-tone checks; [STREAM-008 OBS-1104](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1104)) and [OPP-1104](OPP-1104-visual-style-extractor-prompt-compiler.md) (reference-image specifications; [STREAM-008 OBS-1105](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1105)). Not merged.

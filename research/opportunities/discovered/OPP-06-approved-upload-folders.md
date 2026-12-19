@@ -61,3 +61,7 @@ Roblox's Studio MCP Open Cloud documentation confirms that permissions are per g
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Official folder-approval controls exist. The reported failure and any remaining product gap need exact-version testing. |
 | 2026-12-18 | Added related mapping note; status unchanged | Linked the narrow STREAM-006 wrong-folder/path claim to OPP-06 without adding the composite `OPP-06 (v2)` row as corroborating evidence or merging its other components. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1003](OPP-1003-editor-agent-workspace-path-preflight.md) (editor and agent project-path mismatch; [STREAM-008 OBS-1004](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1004)). The report cites `#6: 32:46` for OPP-1003, which matches this record's path issue. The workspace mismatch in STREAM-008 is a different problem and is not merged.

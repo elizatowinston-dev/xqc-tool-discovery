@@ -68,3 +68,7 @@ Packaged Studio asset/workflow (Gemini proposal); the report also mentions an AI
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Imported source ID OPP-205 and Gemini's CONFIRMED label. The report's broader “bad defaults” and product-gap claims exceed the supplied evidence description. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Possible relationship: [OPP-1104](OPP-1104-visual-style-extractor-prompt-compiler.md) (reference-image to lighting and post-process specification, from [STREAM-008 OBS-1105](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1105)). Both concern lighting presets; the STREAM-008 problem is prompting skill and reference translation. Not merged.

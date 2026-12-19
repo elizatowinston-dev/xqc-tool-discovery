@@ -53,3 +53,7 @@ New STREAM-002 record OPP-201 concerns coordinating concurrent sessions with pos
 | Date (UTC) | Decision | Rationale |
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Retained as an explicitly inferred opportunity; absence of controls and user demand are not established. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md) (status and context budget panel; [STREAM-008 OBS-1002](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1002)) and [OPP-1002](OPP-1002-hierarchical-studio-coordinator-tree.md) (hierarchy tree; [STREAM-008 OBS-1003](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1003)). Not merged.

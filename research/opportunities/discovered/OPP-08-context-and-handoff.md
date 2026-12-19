@@ -52,3 +52,7 @@ Current Claude Code documentation describes `/context`, manual and automatic com
 | Date (UTC) | Decision | Rationale |
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Context usage is reported; the missing-handoff claim and proposed automation remain hypotheses. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1105](OPP-1105-selective-context-reset-asset-pinning.md) (selective reset of rejected assets; [STREAM-008 OBS-1106](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1106)) and [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md) (context-budget display; [STREAM-008 OBS-1002](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1002)). Not merged.

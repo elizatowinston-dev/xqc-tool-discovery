@@ -80,3 +80,7 @@ Studio plugin, CLI/tool, or workflow integration (Gemini proposal); no implement
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Imported source ID OPP-202. The report describes a blocker, but exact tool limits and a broader gap remain unverified. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OP-004](OP-004-post-playtest-audio-state-qa-checklist.md) (post-playtest audio and pause-state checks; [STREAM-008 OBS-1107](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1107)). Not merged.

@@ -53,3 +53,7 @@ New [OPP-403](OPP-403-blender-hard-edge-smoothing-export.md) concerns a relayed 
 | Date (UTC) | Decision | Rationale |
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | The request is reported, but current search tools and asset-management products may cover parts of the proposed solution. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1104](OPP-1104-visual-style-extractor-prompt-compiler.md) (reference-based asset specifications, including named asset packs; [STREAM-008 OBS-1105](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1105)). Not merged.

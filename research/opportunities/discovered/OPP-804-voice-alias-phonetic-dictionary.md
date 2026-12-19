@@ -46,3 +46,9 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-007 report; no independent footage or technical verification. |
+
+## STREAM-008 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-008](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/README.md), report Part 2 OBS-1008 (Video 10 `37:20`–`37:40`, audio): `load it up on the live server` meant opening the local UE5 build; the agent asked for a remote address.
+- **Mapping caveat:** The report places this in a combined Part 3 row with speech-to-text errors (`OPP-804` + `OPP-604`). The desk review considers a terminology-to-action mapping distinct from transcription errors. Not merged; decision pending. OPP-604 is mapped to [OP-001](OP-001-cross-session-prompt-aliases.md) in the repository.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only.

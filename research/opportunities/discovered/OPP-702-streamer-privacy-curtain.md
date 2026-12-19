@@ -69,3 +69,10 @@ OBS plugin / desktop utility (Gemini proposal); no application or implementation
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-702 and Gemini's CONFIRMED / Medium / Medium labels. The claimed email exposure, extent of disclosure, and broader user need have not been independently verified. |
+
+## STREAM-008 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-008](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/README.md), report Part 2 OBS-1103 (Video 11 `22:55`–`23:50`, `32:40`–`34:00`). Chat posts `LEAKED` / `SENSITIVE INFO` at `33:32`–`33:57` during an ElevenLabs OAuth flow. The report says whether any sensitive value was visible is **unknown** (Part 5, Q2).
+- **Part 3 composite:** `OPP-702` + `OPP-1102`. OPP-1102 has no standalone definition and is mapped here; no separate record is created.
+- **Report-to-report check:** `#7: 19:20` matches the existing STREAM-006 record. Report claims only.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only.

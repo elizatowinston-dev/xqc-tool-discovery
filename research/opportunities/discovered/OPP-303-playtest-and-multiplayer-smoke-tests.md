@@ -81,3 +81,7 @@ Studio test automation / CLI / workflow coordination (Gemini proposal); no imple
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-303. Part 3 combines a reported spawn-test issue with playtest contention and pairs the new ID with existing OPP-202; no equivalence or unified need is established. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OP-004](OP-004-post-playtest-audio-state-qa-checklist.md) (post-playtest audio and pause-state checklist; [STREAM-008 OBS-1107](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1107)). Not merged.

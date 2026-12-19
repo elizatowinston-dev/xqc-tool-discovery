@@ -78,3 +78,7 @@ Desktop application / local web UI / workflow wrapper (Gemini proposal); no impl
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-302. The report gives several one-session confusion examples, but general UI absence and demand remain unverified. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1002](OPP-1002-hierarchical-studio-coordinator-tree.md) (hierarchy and ownership view; from [STREAM-008 OBS-1003](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1003)). OPP-302 concerns wrong-chat routing; OPP-1002 concerns hierarchy display and scheduling. Distinct; not merged.

@@ -93,3 +93,9 @@ Official Claude Code documentation describes `/usage` session token counts and e
 STREAM-007 report-only: OBS-806/OBS-909 report visual usage-overlay values and multi-provider/asset-credit context. Amounts are not verified charges; see STREAM-007 findings. Status remains DISCOVERED / UNVALIDATED.
 
 [STREAM-007 findings](../../streams/STREAM-007-roblox-vibe-coding-8-and-9/findings.md).
+
+## STREAM-008 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-008](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/README.md), report Part 2 OBS-1009 (Video 10, visual overlay sampled at `14:35`, `24:26`, `28:03`, `39:17`). The overlay reads `$8,703.74` / `$8,708`, with itemised `Claude: $8,231.74` and `ChatGPT: $532.00`. The report's own headline-vs-component difference (`$60`) is recorded as unreconciled (see [analysis review T-13](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/analysis-review.md)).
+- **Part 3 references without an observation block:** `#11: 33:07`.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Overlay values are unverified displays, not charges.

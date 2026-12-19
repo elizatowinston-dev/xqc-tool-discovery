@@ -45,3 +45,7 @@ No review of stream chat moderation, clipping, Q&A, or suggestion-aggregation to
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED | Imported from the supplied report; no independent validation or approval. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Possible relationship: [OP-005](OP-005-viewer-suggestion-intake-triage.md) (viewer suggestion intake and triage into specs, from [STREAM-008 OBS-1007](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1007)). OP-005 concerns structuring suggestions into specifications; this record concerns filtering conflicting advice. Overlap possible; neither record is merged, and no status change is made.

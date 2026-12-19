@@ -78,3 +78,7 @@ CLI / local coordination tool / workflow integration (Gemini proposal); no appli
 STREAM-007 report-only: OBS-810 describes a cross-vendor voice handoff and wrong-window capture. It may broaden the existing task-bus/handoff concept; no equivalence is assumed and status remains DISCOVERED / UNVALIDATED.
 
 [STREAM-007 findings](../../streams/STREAM-007-roblox-vibe-coding-8-and-9/findings.md).
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1002](OPP-1002-hierarchical-studio-coordinator-tree.md) (work-stealing and straggler re-dispatch). [STREAM-008 OBS-1102](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1102) is proposed in report Part 2 as an extension of this record, but Part 3 maps the same evidence to OPP-1002. The mapping is unresolved; this record is not changed.
