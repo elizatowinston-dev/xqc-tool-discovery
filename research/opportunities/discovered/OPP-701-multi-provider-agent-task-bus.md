@@ -71,3 +71,10 @@ CLI / local coordination tool / workflow integration (Gemini proposal); no appli
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-701 and the different Part 2/Part 3 classifications. The report gives a proposed bridge, but its message/task failures, shared cause, feasibility, and user demand remain unverified. |
+
+
+## Additional report-only evidence — STREAM-007
+
+STREAM-007 report-only: OBS-810 describes a cross-vendor voice handoff and wrong-window capture. It may broaden the existing task-bus/handoff concept; no equivalence is assumed and status remains DISCOVERED / UNVALIDATED.
+
+[STREAM-007 findings](../../streams/STREAM-007-roblox-vibe-coding-8-and-9/findings.md).

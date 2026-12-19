@@ -86,3 +86,10 @@ Official Claude Code documentation describes `/usage` session token counts and e
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Spoken spend statements are not verified invoices or usage records. Existing provider controls and feasibility require further investigation. |
 | 2026-12-18 | Added report-only evidence; status unchanged | Added STREAM-006 OBS-608 / OBS-707 and source Part 3 references to the existing record. The amounts remain widget/spoken report claims; billing, account context, and provider comparison are unverified. |
+
+
+## Additional report-only evidence — STREAM-007
+
+STREAM-007 report-only: OBS-806/OBS-909 report visual usage-overlay values and multi-provider/asset-credit context. Amounts are not verified charges; see STREAM-007 findings. Status remains DISCOVERED / UNVALIDATED.
+
+[STREAM-007 findings](../../streams/STREAM-007-roblox-vibe-coding-8-and-9/findings.md).
