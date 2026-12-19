@@ -78,3 +78,7 @@ The custom patterns are a reasonable lead for reusable test infrastructure. The 
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-010 OBS-1308 and Part 3 OPP-1304. Report-only workflow; no UE5 or footage testing. |
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1505 at 00:15:20–00:15:50 and 00:46:50; debug overlay proposal is related to the existing audio/lighting test strip, not identical.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

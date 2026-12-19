@@ -79,3 +79,11 @@ The report provides a clear lead for human verification, but its strongest evide
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-010 OBS-1302 and Part 3 OPP-1301. Report-only evidence; no footage, documentation, or product validation. |
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1503 at 00:21:06–00:22:13; UI palette complaint, related to but distinct from buzzword linting.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.
+
+## STREAM-012 report-only reference (2026-12-19)
+
+[OBS-1602 at 00:01:25–00:02:08, 00:07:25–00:07:40; placeholder audit, related to buzzword linting.](../../streams/STREAM-012-video-16/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

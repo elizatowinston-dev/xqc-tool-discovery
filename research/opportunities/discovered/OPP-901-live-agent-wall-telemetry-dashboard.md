@@ -68,3 +68,7 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 - Part 3 claims recurrence across `#9`–`#13`; only the Video 13 observation is added here, and earlier recurrence remains unverified.
 - **Related records:** [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md), [OPP-10](OPP-10-spatial-agent-dashboard.md), and [OPP-802](OPP-802-headless-cli-usage-visibility.md); none merged.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-012 report-only reference (2026-12-19)
+
+[OBS-1608 at 00:53:03–00:53:20 and 00:54:20–00:54:45; reported stopped/pending jobs and request for parallel work.](../../streams/STREAM-012-video-16/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

@@ -91,3 +91,11 @@ STREAM-007 report-only: OBS-801 describes crash recovery, `0.6 GB` free of `96 G
 - **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), Part 3's composite `OPP-601 + OPP-701` row cites `#13: 45:20`. OBS-1305 at that time concerns chat feedback and checkpoint-queued work, which Part 2 maps to OPP-701 / OPP-1001.
 - No RAM, USB, host-load, or resource-governor event is supplied by OBS-1305. The #13 citation is therefore **not** appended as new OPP-601 evidence; see [OPP-701](OPP-701-multi-provider-agent-task-bus.md).
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1510 at 00:45:00 and 00:49:35; lag is reported but background causation is not demonstrated.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.
+
+## STREAM-012 report-only reference (2026-12-19)
+
+[OBS-1604 at 00:28:35–00:28:55, 00:39:15–00:39:35; reported lag and background workers, causation unmeasured.](../../streams/STREAM-012-video-16/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

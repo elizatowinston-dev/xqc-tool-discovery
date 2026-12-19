@@ -89,3 +89,7 @@ Data or automation tool (proposal only). Implementation would belong in a separa
 - Part 3 uses the malformed row **`OPP-1103 + OBS-1310`** at `#13: 02:10:00–02:13:20`; Part 2 instead proposes enhancing **OPP-902**. Both mappings are preserved, and no `OPP-1310` opportunity ID is created.
 - The report also places the self-audit claim at `02:11:15` and xQc's quote at `02:10:55`; Part 1 mentions a `V5` note while Part 5 leaves the final `V6` outcome unknown. These are not reconciled.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only; no anatomy, footage, or pipeline verification.
+
+## STREAM-012 report-only reference (2026-12-19)
+
+[OBS-1605 at 00:29:55–00:31:35; reported character defect/version regression, not proof of an overwrite.](../../streams/STREAM-012-video-16/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

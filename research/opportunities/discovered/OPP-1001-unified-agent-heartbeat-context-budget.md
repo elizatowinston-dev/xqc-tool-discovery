@@ -83,3 +83,7 @@ Desktop or IDE UI feature (proposal only). Implementation would belong in a sepa
 - **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1305 at `41:08`, `45:20`–`45:45` (audio) names OPP-1001 as a possible location for **Queued Feedback Mode (`Wait Until Checkpoint`)**.
 - This is a solution reference for [OPP-701](OPP-701-multi-provider-agent-task-bus.md), not new evidence of idle-state ambiguity, context-budget visibility, or restart behaviour in this record. No equivalence is assumed.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1501 at 00:02:53–00:03:20; apparent draft loss; permanent loss not established.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

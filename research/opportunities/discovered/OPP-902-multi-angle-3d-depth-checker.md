@@ -56,3 +56,7 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 - **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1310 at `02:09:10`–`02:14:00` (mixed). Part 2 proposes hand/finger landmark and silhouette validation with MediaPipe/OpenPose and an adversarial critic.
 - This is a related 3D-QA extension, not independent evidence of the record's original flat/slab defect. Part 3 instead uses the malformed `OPP-1103 + OBS-1310` row; see [OPP-1103](OPP-1103-modular-character-rigging-sanity-checker.md). The mapping conflict remains unresolved.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1503 at 00:21:06–00:22:13, 00:31:50–00:32:00, 00:51:05–00:51:12; reported rig complaints; this record is a depth checker, not an existing dedicated hand checker.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

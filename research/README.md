@@ -82,3 +82,7 @@ Validation should re-check the source at exact timestamps, separate direct evide
 ## Maintenance and implementation boundary
 
 Use the templates in `templates/` and relative Markdown links between records. The central opportunity register is an index; the canonical opportunity file holds the detailed evidence and decision history. Preserve archived Gemini reports unchanged after capture. Check documents for secrets or credentials before adding them; never commit secrets. This repository does not contain application or AI-skill implementation.
+
+## STREAM-011 and STREAM-012 import
+
+[STREAM-011](streams/STREAM-011-video-15/README.md) covers Video 15; [STREAM-012](streams/STREAM-012-video-16/README.md) covers Video 16, per the user mapping. Each archives the same combined report unchanged and separates its own report-only observations. Eight source-issued opportunities OPP-1501–1504 and OPP-1601–1604 remain DISCOVERED / UNVALIDATED. No video footage or transcripts were independently reviewed; source rankings are not adopted.

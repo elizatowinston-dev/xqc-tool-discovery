@@ -97,3 +97,7 @@ STREAM-007 report-only: OBS-810 describes a cross-vendor voice handoff and wrong
 - Part 3's composite `OPP-601 + OPP-701` row cites `#13: 45:20`; only the queued-feedback aspect belongs to OPP-701. **No new RAM/USB/resource evidence is attributed to OPP-601.**
 - **Related records:** [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md) (solution reference only) and [OPP-302](OPP-302-multi-agent-session-router.md) (chat routing; not merged).
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-012 report-only reference (2026-12-19)
+
+[OBS-1608 at 00:53:03–00:53:20 and 00:54:20–00:54:45; reported stopped/pending jobs and request for parallel work.](../../streams/STREAM-012-video-16/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.
