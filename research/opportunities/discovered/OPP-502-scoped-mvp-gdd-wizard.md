@@ -71,3 +71,7 @@ Web application or AI skill/workflow (Gemini proposal); no implementation approv
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-502 and Gemini's `INFERRED` classification. One report-described brainstorming episode and a chat suggestion do not establish a market gap, token waste, or a need for a new product. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1101](OPP-1101-explicit-tech-stack-build-target-lock.md) (explicit engine and build-target lock; [STREAM-008 OBS-1101](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1101)). Both concern agent scope decisions; the problems are distinct.

@@ -53,3 +53,7 @@ New STREAM-002 record OPP-204 concerns game-economy and wave-balance modeling. I
 | Date (UTC) | Decision | Rationale |
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Repeated changes are reported; an ideal-map formula and demand for a calculator are not established. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1101](OPP-1101-explicit-tech-stack-build-target-lock.md) (explicit engine choice; [STREAM-008 OBS-1101](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1101)) and [OPP-1005](OPP-1005-game-economy-progression-simulator.md) (economy simulation). Distinct problems; not merged.

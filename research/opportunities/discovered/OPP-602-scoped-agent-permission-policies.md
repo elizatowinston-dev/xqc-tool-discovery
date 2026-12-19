@@ -70,3 +70,7 @@ Security policy / local agent tooling (Gemini proposal); no implementation was c
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-602 and Gemini's CONFIRMED / High / Medium labels. The expressed fear is report-only; no unsafe action, actual permission boundary, or product gap was checked. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1106](OPP-1106-untrusted-prompt-skill-sandbox-scanner.md) (pasting unverified prompts into privileged agents; [STREAM-008 OBS-1108](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1108)). The Part 3 timestamp `#6: 31:35` cited for OPP-1106 is recorded in this record's range; the two problems are distinct and are not merged.

@@ -71,3 +71,7 @@ CLI / workflow tooling (Gemini proposal). No implementation, AI skill, or separa
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-404 and Gemini's CONFIRMED / Medium / Low labels. The report describes context concerns and compaction guidance, not a demonstrated decision loss, missing feature, or validated product gap; possible overlap with OPP-08 remains open. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Possible relationship: [OPP-1105](OPP-1105-selective-context-reset-asset-pinning.md) (selective context reset; [STREAM-008 OBS-1106](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1106)). OPP-404 concerns threshold handoff and decision logs; OPP-1105 concerns stale asset context. Distinct; not merged.

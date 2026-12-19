@@ -79,3 +79,7 @@ AI skill / workflow / command configuration (Gemini proposal); no implementation
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Assigned repository ID OP-001 to the distinct STREAM-005 Part 2 candidate because it has a problem, cited exchange, and proposed response and no matching record was found. STREAM-005 did not assign a source `OPP-*` ID. Recurrence, impact, and product need remain unverified. |
 | 2026-12-18 | Added report-only evidence; status unchanged | Mapped STREAM-006 source ID OPP-604 / OBS-604 to the existing alias candidate. The report's Medium/Low estimates are retained separately from prior estimates; no validation or merge was made. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OP-005](OP-005-viewer-suggestion-intake-triage.md) (viewer suggestion intake; [STREAM-008 OBS-1007](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1007)) and the STREAM-008 colloquial-term observation [OBS-1008](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1008), which the report maps to OPP-804 + OPP-604. OBS-1008 is a terminology-to-action mismatch, which may overlap with this alias record. Not merged.

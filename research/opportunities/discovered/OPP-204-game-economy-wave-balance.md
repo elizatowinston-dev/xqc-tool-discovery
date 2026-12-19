@@ -68,3 +68,7 @@ Web application or game-design tool (Gemini proposal); no implementation approve
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Imported source ID OPP-204. The report labels the opportunity inferred; a dedicated product need and feasibility are not established. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Possible relationship: [OPP-1005](OPP-1005-game-economy-progression-simulator.md) (game economy and progression simulator, from [STREAM-008 OBS-1001](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1001)). Both concern economy or balance math; the STREAM-008 evidence is one creator's remark about one prior game. Not merged.

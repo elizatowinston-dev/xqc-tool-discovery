@@ -46,3 +46,10 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-007 report; no independent footage or technical verification. |
+
+## STREAM-008 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-008](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/README.md), report Part 2 OBS-1005 (Video 10 `27:00`–`28:03`; `33:57` flagged as outside the visual window, see [T-3](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/analysis-review.md)). Report Part 3 also cites `#11: 32:55`, which has no Video 11 observation block.
+- **Proposed upgrade (report only):** an optional "Virtual Studio Floor" view. Not evaluated.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only; not verified.
+- **Related new record:** [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md) (status and context panel). Related only; not merged.

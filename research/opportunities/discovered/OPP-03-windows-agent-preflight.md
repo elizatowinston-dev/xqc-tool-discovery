@@ -50,3 +50,7 @@ The report itself quotes Claude Code's Git for Windows/PATH remediation suggesti
 | Date (UTC) | Decision | Rationale |
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | The visible warning is a specific reported event; silent failure and cross-user prevalence are not established. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Related: [OPP-1003](OPP-1003-editor-agent-workspace-path-preflight.md) (editor and agent workspace path check; [STREAM-008 OBS-1004](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1004)). Both concern preflight checks; neither is merged.

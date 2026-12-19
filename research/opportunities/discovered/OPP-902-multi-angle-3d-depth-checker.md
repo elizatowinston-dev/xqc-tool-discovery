@@ -46,3 +46,7 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-007 report; no independent footage or technical verification. |
+
+## STREAM-008 cross-reference (added 2026-12-19)
+
+- Adjacent: [OPP-1103](OPP-1103-modular-character-rigging-sanity-checker.md) (3D character pipeline checks; [STREAM-008 OBS-1104](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1104)). Distinct problem; not merged.
