@@ -9,6 +9,7 @@
 - **Frequency (Gemini estimate):** Repeated
 - **Initial impact (Gemini estimate):** High
 - **Initial complexity (Gemini estimate):** Low
+- **Related or potentially related opportunity IDs:** OP-003 (pre-upload asset QA/staging), which is distinct from approved-folder/path configuration; no merge is assumed.
 
 ## Problem
 
@@ -47,8 +48,16 @@ Roblox's Studio MCP Open Cloud documentation confirms that permissions are per g
 - **Evidence status:** Report-only. No UI, account, settings persistence, migration cause, or exact Studio/MCP version was independently checked. A repeated configuration event does not establish that settings reset generally.
 - **Cross-stream note:** The report's composite OPP-01 also includes folder setup; keep it related, not merged. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
+## Related report-only mapping — STREAM-006
+
+- **Observation / Part 3 label:** OBS-606 reports that an incorrect folder (`C:\Users\xQC\Desktop\garbage\cloud_layout\models`) appeared in the approved-directory list rather than the current project `models` folder (`32:46`–`33:03`, visual + audio per Gemini). The Part 3 register labels its composite row `OPP-06 (v2)` and combines this path issue with permanent-asset, import scale/color, and OBS/file-dialog concerns.
+- **Narrow relationship:** The wrong-folder detail is related to approved upload-path configuration, but it does not establish the earlier OPP-06 permission/visibility failure or prove that a new folder-synchronization tool is needed. Only this subcomponent is cross-referenced here; do not treat the other composite components as evidence for OPP-06.
+- **Canonical split:** The separate pre-upload QA/staging candidate is recorded as repository-assigned [OP-003](OP-003-roblox-asset-upload-preflight.md). OP-003 does not replace, merge, or change this source-assigned OPP-06 record. The source label `OPP-06 (v2)` is preserved in the [STREAM-006 mapping](../../streams/STREAM-006-roblox-vibe-coding-6-and-7/opportunities.md).
+- **Evidence status:** Report-only; the folder list, project path, permissions, visual state, and source timestamps were not independently checked. No lifecycle or validation status change is made.
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Official folder-approval controls exist. The reported failure and any remaining product gap need exact-version testing. |
+| 2026-12-18 | Added related mapping note; status unchanged | Linked the narrow STREAM-006 wrong-folder/path claim to OPP-06 without adding the composite `OPP-06 (v2)` row as corroborating evidence or merging its other components. |

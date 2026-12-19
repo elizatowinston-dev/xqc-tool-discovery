@@ -6,7 +6,7 @@
 - **Lifecycle status:** DISCOVERED
 - **Evidence classification (Gemini):** CONFIRMED
 - **Validation status:** UNVALIDATED
-- **Frequency (Gemini estimate):** Repeated
+- **Frequency (Gemini estimate):** Repeated; STREAM-006 Part 3 claims recurrence across `#1`–`#7`. All are same-creator report claims, not independent-user or market evidence.
 - **Initial impact (Gemini estimate):** High
 - **Initial complexity (Gemini estimate):** Medium
 
@@ -71,8 +71,18 @@ Official Claude Code documentation describes `/usage` session token counts and e
 - **Frequency / market note:** The Part 3 row claims repeated cost/model issues across `#1`–`#5`. This is a same-creator report series, not independent market validation. The specific #5 model-routing and failure claims are not a verified recurrence count.
 - See the [STREAM-005 opportunity mapping](../../streams/STREAM-005-roblox-vibe-coding-5/opportunities.md) and [desk review](../../streams/STREAM-005-roblox-vibe-coding-5/analysis-review.md).
 
+## Additional report-only evidence — STREAM-006
+
+- **Video 6 / OBS-608:** The report lists `Total Spend` widget readings of `$3,509` (`12:42`), `$3,578` (`25:12`), `$3,584` (`26:02`), `$3,618` (`31:40`), `$3,628` (`33:03`), and `$3,642` (`34:10`). Part 2 OBS-608 lists `25:50`–`26:02` and `31:23`–`34:10`; the report's Part 1 visual windows also include `12:42`–`13:45` and `25:12`–`26:15`. Part 3 OPP-02 highlights `#6:34:10`. Preserve these source ranges; no billing period or relation to charges is established.
+- **Video 7 / OBS-707:** The report lists `Total Spend` widget readings of `$4,713` (`15:25`), `$4,771` (`19:17`), `$4,805` (`21:25`), and `$4,887` (`25:00`). It separately mentions an OpenAI/Codex subscription and a spoken `$500+` credit reload/top-up at `24:25`; their relationship and amounts are not established. The attachment says no OpenAI billing screenshot was captured; no invoice, account context, provider balance, or cross-provider total was checked.
+- **Source classifications / estimates (Gemini):** OBS-608 is `OBSERVED`; OBS-707 and the Part 3 OPP-02 row are `CONFIRMED`. Part 3 proposes a multi-provider monitor, labels impact High and complexity Medium, and claims recurrence across `#1`–`#7`. Keep the source-label difference. The `Total Spend` strings are widget readings as reported, not verified charges; the spoken OpenAI reload and subscription statements are not assumed to be comparable to them.
+- **Evidence status:** Report-only; the cited intervals are within claimed visual windows but no source frame, usage panel, provider account, or billing record was independently examined. The report's Part 4 “validated” wording is not validation. Same-creator recurrence is not market validation.
+- **Related candidate:** OPP-701's task-bus proposal includes a unified-billing phrase, but billing visibility is tracked here under OPP-02; the task-routing problem remains distinct.
+- See the [STREAM-006 opportunity mapping](../../streams/STREAM-006-roblox-vibe-coding-6-and-7/opportunities.md) and [desk review](../../streams/STREAM-006-roblox-vibe-coding-6-and-7/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |
 |---|---|---|
 | 2026-12-18 | Imported as DISCOVERED; UNVALIDATED | Spoken spend statements are not verified invoices or usage records. Existing provider controls and feasibility require further investigation. |
+| 2026-12-18 | Added report-only evidence; status unchanged | Added STREAM-006 OBS-608 / OBS-707 and source Part 3 references to the existing record. The amounts remain widget/spoken report claims; billing, account context, and provider comparison are unverified. |

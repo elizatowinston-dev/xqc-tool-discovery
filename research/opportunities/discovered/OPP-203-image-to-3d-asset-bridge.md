@@ -10,7 +10,7 @@
 - **Frequency (Gemini estimate):** OBS-202 says repeated; OBS-203 says occasional. No consistent frequency estimate is established.
 - **Initial impact (Gemini estimate):** Medium
 - **Initial complexity (Gemini estimate):** High
-- **Related or potentially related opportunity IDs:** OPP-11 (asset search/catalog); related but distinct from generating new 3D assets from references.
+- **Related or potentially related opportunity IDs:** OPP-11 (asset search/catalog); STREAM-006 OBS-602 (possible overlap with provider/API aggregation, mapping-only); OPP-403 (Blender export cleanup). Adjacent pipeline stages; no merge or additional corroboration is assumed.
 
 ## Problem
 
@@ -67,8 +67,16 @@ CLI/tool or integration middleware (Gemini proposal); no implementation approved
 
 New [OPP-403](OPP-403-blender-hard-edge-smoothing-export.md) proposes Blender shading/normal post-processing based on one relayed developer tip. It concerns cleanup of models, not image/text-to-3D generation or Studio import, and STREAM-004 provides no new evidence for OPP-203. Keep both IDs pending review; no shared demand or merge is assumed. See the [STREAM-004 opportunity mapping](../../streams/STREAM-004-roblox-vibe-coding-4/opportunities.md).
 
+## Related report-only candidate — STREAM-006 OBS-602
+
+- **Mapping:** STREAM-006 Part 2 OBS-602 describes interest in connecting external 3D-generation services, comparing providers, and moving output through a Blender-to-Roblox workflow. Its Part 3 has no discrete row or source ID.
+- **Relationship:** This resembles OPP-203's existing image/text-to-3D provider adapter and Studio import proposal. The precise scope may differ (provider aggregation / Blender pipeline versus reference-based asset generation / import), but the supplied report does not define a sufficiently distinct requirement to justify a second canonical record.
+- **Evidence treatment:** Cross-reference only; not added to OPP-203's evidence table and not counted as corroboration. No source video, transcript, provider API, or integration was independently checked. No merge or status change is implied.
+- See the [STREAM-006 opportunity mapping](../../streams/STREAM-006-roblox-vibe-coding-6-and-7/opportunities.md) and [desk review](../../streams/STREAM-006-roblox-vibe-coding-6-and-7/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Imported source ID OPP-203. The report describes interest and friction, but API capabilities, quality, cost, rights, and demand are untested. |
+| 2026-12-18 | Added related mapping note; status unchanged | Cross-referenced STREAM-006 OBS-602 as a possible overlap only; did not add it to the evidence table or create/merge a canonical opportunity. |
