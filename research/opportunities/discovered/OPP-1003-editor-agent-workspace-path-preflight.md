@@ -70,3 +70,10 @@ CLI or preflight tool (proposal only). Implementation would belong in a separate
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1004). No footage or product verification. |
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 row `OPP-1003`, citing `#12: 35:00` alongside carried-forward `#6`/`#10` references.
+- **`#12: 35:00` is not supported by any Video 12 observation**: OBS-1202 ends at `34:55`, and the report declares `35:01`–`39:16` transcript-only. `35:00` is exactly the boundary of the visual window `33:32`–`35:00`, which suggests a window edge was read as a finding (desk review T-9).
+- No new attribution is made from this citation. The `#6: 32:46` relation noted in this record remains unconfirmed.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

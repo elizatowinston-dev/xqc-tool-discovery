@@ -46,3 +46,10 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-007 report; no independent footage or technical verification. |
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 row `OPP-801`, citing `#12: 01:01:35`; the corresponding Part 2 block is OBS-1208 (`01:01:35`–`01:02:15`).
+- OBS-1208 records a **request** for four sequential style variants (cell shaded, photorealistic, cyberpunk, clay animation). The report states in Part 5 that the video ends as the request is made, so no variant and no comparison exist to evaluate.
+- The report pairs the new proposal [OPP-1206](OPP-1206-sequential-style-variant-batch-runner.md) with this record ("feeds `OPP-801`") but provides no comparison evidence. Related only; not merged.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

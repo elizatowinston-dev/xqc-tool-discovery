@@ -68,3 +68,10 @@ Workflow or configuration guard (proposal only). Implementation would belong in 
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1101). No footage or instruction-history verification. |
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 row `OPP-1101`, citing `#11: 15:50` and `#12: 25:55`–`26:25`.
+- OBS-1204 (`#12: 25:55`–`26:25`, audio) records xQc finding that a quickly "completed" replication scene is a static picture with no playable camera. The report folds this into two extensions of this record: a **Playable Camera / Control Smoke Test** and a **Capability Warning Matrix** (e.g. flag human-face generation, recommend MetaHuman).
+- `#11: 15:50` has **no observation behind it**; STREAM-008's OBS-1101 covers `15:25`–`17:15` and its record cites `15:25`–`16:52` (desk review T-8).
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

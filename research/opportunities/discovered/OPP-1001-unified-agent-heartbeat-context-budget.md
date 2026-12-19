@@ -70,3 +70,10 @@ Desktop or IDE UI feature (proposal only). Implementation would belong in a sepa
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1002). No footage or product verification. |
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report OBS-1203, Video 12 `05:50`–`06:25` (audio only; transcript-only interval). Part 3 carries `#10: 14:35`–`17:20` forward from STREAM-008.
+- The observation records xQc unable to open a chat that is not attached to a project (`"how do I open a chat that's standalone by itself?"`) and Lauren walking him through the project selector. The report proposes a `+ Standalone Chat` vs `+ Project Sub-Chat` toolbar affordance and labels impact Low / complexity Low.
+- No visual verification: the interval is outside every visual window, and the project selector itself is not shown in a sampled frame.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

@@ -78,3 +78,10 @@ Desktop utility / local automation (Gemini proposal); no application or implemen
 STREAM-007 report-only: OBS-801 describes crash recovery, `0.6 GB` free of `96 GB`, peripheral dropouts, and a request for gradual startup. The supplied report labels OBS-801 OBSERVED and proposes staggered ramp-up. No telemetry or footage independently checked; status remains DISCOVERED / UNVALIDATED.
 
 [STREAM-007 findings](../../streams/STREAM-007-roblox-vibe-coding-8-and-9/findings.md).
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 row `OPP-601`, which cites `#12: 35:15`–`36:55` alongside the carried-forward `#4`–`#9` ranges.
+- `35:15`–`36:55` appears **only inside OBS-1209's prose** (a claim that cloud coding VMs lack GPUs for Unreal), not in that observation's timestamp line, and it straddles the visual-window boundary at `35:00` (desk review T-6).
+- Video 12 provides no local memory, CPU, or GPU telemetry. The sampled window `33:32`–`35:00` shows a `Ridge Rush` scene and the `AI Stats` overlay, not a resource monitor.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). No STREAM-009 evidence is attributed beyond this unsupported citation.
