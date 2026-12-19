@@ -62,6 +62,15 @@ Official Claude Code documentation describes `/usage` session token counts and e
 - **STREAM-004 proposal and estimates (Gemini):** Per-session cost attribution, `$/min` projections, delta alerts, and a circuit breaker / automatic pause. Impact `High`, complexity `Medium`; frequency `Repeated` across `#1`–`#4` per Gemini. These are unvalidated estimates and proposals, not demonstrated billing controls.
 - **Cross-stream note:** Four reports from one creator are not market validation. The displayed total does not establish billed charges or the amount any individual agent used. See [STREAM-004 review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
 
+## Additional report-only evidence — STREAM-005
+
+- **Observation:** OBS-504 reports a model-routing concern at `28:48`, `Total Spend` widget readings of `$2,693` at `13:36`, `$2,949` at `28:36`, `$3,020` at `30:22`, and `$3,112` at `31:06`, plus a `Settings → Usage` value of `$23.29 remaining` at `30:22`. A `30:44` toast is reported as saying Fast mode is off and Blender hangar/plaza props failed until the monthly limit is raised and Fast mode is turned back on. Part 3 reuses OPP-02 and attributes the `#5:30:22–31:06` readings to a `+$92` change in 44 seconds. Its composite row also mentions a wrong card, but OBS-504 supplies no matching #5 wrong-card observation; do not attribute that detail to STREAM-005.
+- **Source classification / estimates (Gemini):** `CONFIRMED`; impact `High`, complexity `Medium`, frequency `Repeated` across `#1`–`#5`. These are report-level labels/estimates, not validated metrics.
+- **Evidence status:** Report-only; no source video, transcript, billing record, account mode, or model configuration was independently checked. The $92 difference is arithmetic on the report's displayed values only if comparable; the relation between the `Total Spend` widget and `$23.29 remaining` is not established. The report does not establish that either widget reading is a charge, what billing period/account they represent, or the final invoice total.
+- **Distinct proposed controls:** OBS-504 combines (1) model-tier policy for coordinator/workers and (2) a queue/checkpoint mechanism for failed jobs. These are separate proposed controls bundled under the source's existing OPP-02 ID. The report names “fable” / Fable / Opus but does not verify models, prices, or tier hierarchy. The toast reports failed tasks; Part 5 says whether they resumed cleanly is `UNKNOWN`. Do not treat Part 4's “aborted” wording or the proposed retry queue as a verified job outcome.
+- **Frequency / market note:** The Part 3 row claims repeated cost/model issues across `#1`–`#5`. This is a same-creator report series, not independent market validation. The specific #5 model-routing and failure claims are not a verified recurrence count.
+- See the [STREAM-005 opportunity mapping](../../streams/STREAM-005-roblox-vibe-coding-5/opportunities.md) and [desk review](../../streams/STREAM-005-roblox-vibe-coding-5/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

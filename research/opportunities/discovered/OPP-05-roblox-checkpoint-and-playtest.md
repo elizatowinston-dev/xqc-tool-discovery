@@ -62,6 +62,14 @@ Roblox's current Studio MCP documentation describes `save_place`, playtest contr
 - **Evidence status:** Report-only. No local/cloud save state, autosave, backup, Version History, actual data loss, or merge behavior was checked. The notice is not proof of absent backups or an unsaved canonical place.
 - **STREAM-004 proposal and estimates (Gemini):** Automated `.rbxl` snapshots before mutation batches and temporary test clones. Part 2 labels the observation `OBSERVED` and estimates High impact / Low complexity; the Part 3 row calls the place unsaved across four streams. Retain these report claims and estimates without upgrading this record's validation status.
 
+## Additional report-only evidence — STREAM-005
+
+- **Observation:** OBS-505 says the Roblox Studio title bar read `Untitled Experience` from `13:36`–`31:28` and generalizes that the game was never saved to disk or cloud across all five videos. Part 3 reuses OPP-05 for a five-video auto-snapshot proposal.
+- **Coverage limitation:** Part 1 reports only sparse visual samples at `13:36`–`14:10`, `28:36`–`29:18`, and `30:22`–`31:28`; the title-bar state was not continuously inspected through the full OBS-505 interval. The report does not establish save state, local/cloud status, absence of backups, or data loss. The cross-video claim was not independently checked.
+- **Source classification / estimates (Gemini):** `OBSERVED`; impact `High`, complexity `Low`, frequency `Repeated` across `#1`–`#5`. These are report-level estimates and the recurrence is a same-creator claim.
+- **Evidence status:** Report-only. Keep OBS-505's source label and estimates without changing this record's validation status or reconciling earlier estimates. A title-bar string alone does not validate the proposed backup watchdog.
+- See the [STREAM-005 opportunity mapping](../../streams/STREAM-005-roblox-vibe-coding-5/opportunities.md) and [desk review](../../streams/STREAM-005-roblox-vibe-coding-5/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |
