@@ -60,3 +60,11 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 - The report describes a `Review reel` storyboard strip listing `Cast Accessories`, `14 Morrow Hall`, `13 Walk Home`, `12 Exam Tomorrow`, `11 Eric`, `10 Crossing`, and states that the `Review reel` / `Cast` outputs were missed by earlier visual sampling.
 - The archived STREAM-008 report contains no mention of a `Review reel` (checked by text search), so this is new report-only material rather than a restatement. The window holds roughly 13 sampled frames for five separate claims (desk review T-5).
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-010 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1303 at `12:46`–`14:10` (visual + audio; inside the report's first Video 13 visual window at `0.06` fps).
+- The report describes a bespoke `MDR · Production monitor` at `127.0.0.1:4761` with `Active 4 | Done 1 | Blocked 0 | Queued 0`, asset cards, Blender previews, and an activity feed. This is another reported custom-dashboard example, not independent verification or proof that native alternatives are absent.
+- Part 3 claims recurrence across `#9`–`#13`; only the Video 13 observation is added here, and earlier recurrence remains unverified.
+- **Related records:** [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md), [OPP-10](OPP-10-spatial-agent-dashboard.md), and [OPP-802](OPP-802-headless-cli-usage-visibility.md); none merged.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

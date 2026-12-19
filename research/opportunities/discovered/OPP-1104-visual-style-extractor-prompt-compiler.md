@@ -68,3 +68,9 @@ Web application (proposal only). Implementation would belong in a separate repos
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1105). No footage or tool verification. |
+
+## STREAM-010 related-only mapping (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1302 concerns fake/obsolete rendering buzzwords and proposes [OPP-1301](OPP-1301-engine-aware-prompt-buzzword-reality-check-linter.md), an extension related to [OPP-1202](OPP-1202-casual-to-pro-prompt-translator-glossary.md).
+- This is a possible prompt-translation/style overlap for human dedupe review, not evidence that this record's original style-extractor problem recurred or that the records are identical.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

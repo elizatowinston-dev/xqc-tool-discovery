@@ -46,3 +46,9 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-007 report; no independent footage or technical verification. |
+
+## STREAM-010 related-only mapping (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1309 at `01:22:00`–`01:23:40` (audio) proposes integrating a Model Version Gallery with this content-hash manifest record and OPP-603.
+- The related repository-assigned candidate is [OP-007](OP-007-model-version-gallery-and-rollback.md). No duplicate upload, diverged file, or upload failure is inferred from this observation.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

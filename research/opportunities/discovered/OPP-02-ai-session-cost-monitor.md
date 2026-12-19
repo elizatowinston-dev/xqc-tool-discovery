@@ -107,3 +107,12 @@ STREAM-007 report-only: OBS-806/OBS-909 report visual usage-overlay values and m
 - `49:31` is the timestamp of the Thariq X-post screenshot in OBS-1206. No observation reports an overlay reading there (desk review T-12).
 - Part 5 notes that the `#12` total (`$8,249`) is **lower** than the `#10`/`#11` total (`$8,708`) while the ChatGPT percentage is higher, and offers billing-window or manual-edit explanations. Unreconciled; all values are overlay displays, not charges.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-010 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1301 at `00:00`–`00:08`, `11:30`–`11:48`, `02:20:15`–`02:20:35` (audio), and OBS-1401 at `02:00`–`03:20` (Video 14; `02:00`–`02:21` is transcript-only under the report's coverage plan).
+- OBS-1301 reports a spend-notification policy (`Silent` / `Digest` / `Warn` / `Hard-Stop`); OBS-1401 reports a Kling credit error and `10s 480p = 20 credits`, `45s 1080p = 450 credits`, `470 credits total`. These are report claims, not invoices or verified USD prices.
+- Part 3's consolidated OPP-02 row cites `#13: 00:00` and `#14: 02:22–03:20` and repeats the `$8,708+` / credit framing. The actual cumulative total and provider/account context remain unknown (Part 5).
+- **Estimate discrepancy retained:** OBS-1301 is `Medium` impact / `Low` complexity, while the consolidated OPP-02 row is `High` / `Medium`.
+- **Related new records:** [OPP-1401](OPP-1401-async-video-render-job-pre-flight-remote-cancel-guard.md) and [OPP-1402](OPP-1402-ai-video-storyboard-splitter-shot-reroll-studio.md). These are related cost/workflow candidates, not merged.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only; no billing or footage verification.

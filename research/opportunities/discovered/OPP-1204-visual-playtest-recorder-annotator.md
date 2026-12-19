@@ -76,3 +76,9 @@ The underlying behaviour is visible: an expert recommends visual feedback and th
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from the STREAM-009 report (OBS-1206); report-only evidence. Possible overlap with OPP-401 recorded, not merged. |
+
+## STREAM-010 mapping note — no new evidence asserted (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), Part 3 cites `#13: 01:18:00` for OPP-1204. That anchor aligns with OBS-1304's z-fighting discussion, not an OBS-1308 visual-playtest-recorder observation.
+- The citation is retained as an unresolved mapping discrepancy in the [STREAM-010 desk review](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/analysis-review.md). It is **not** appended as corroborating evidence for this record.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

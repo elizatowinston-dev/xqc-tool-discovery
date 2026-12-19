@@ -77,3 +77,9 @@ Desktop or IDE UI feature (proposal only). Implementation would belong in a sepa
 - The observation records xQc unable to open a chat that is not attached to a project (`"how do I open a chat that's standalone by itself?"`) and Lauren walking him through the project selector. The report proposes a `+ Standalone Chat` vs `+ Project Sub-Chat` toolbar affordance and labels impact Low / complexity Low.
 - No visual verification: the interval is outside every visual window, and the project selector itself is not shown in a sampled frame.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-010 related-only mapping (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1305 at `41:08`, `45:20`–`45:45` (audio) names OPP-1001 as a possible location for **Queued Feedback Mode (`Wait Until Checkpoint`)**.
+- This is a solution reference for [OPP-701](OPP-701-multi-provider-agent-task-bus.md), not new evidence of idle-state ambiguity, context-budget visibility, or restart behaviour in this record. No equivalence is assumed.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

@@ -78,3 +78,10 @@ CLI or tool (proposal only). Implementation would belong in a separate repositor
 - At `48:03` the report describes a UE5 `Missing Project Settings!` toast naming `r.Substrate` and `r.MegaLights` with `Enable Missing` / `Dismiss` actions. This extends the record's scope from crashes and import prompts to a **project-settings preflight**.
 - Desk-review external context (secondary, not verification): `r.MegaLights` is a real console-variable family — experimental in UE 5.5, beta in 5.7, production-ready in UE 5.8 (June 2026), enabled via Project Settings → Rendering → Direct Lighting — so a preflight prompt of this form is plausible. `r.Substrate` was not checked. The report's own Part 5, Q4 asks for the full flag list to be verified against UE 5.9 documentation.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-010 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1306 at `50:50`–`55:00`; a Windows Defender Firewall popup is reported at `51:15` for `Macrodata Refinement / Sift Studios`.
+- Part 2 proposes a local **Dev-Firewall / Launch Preflight** check inside this record. This is a related launch-preflight lead, not evidence of a UE5 crash, import failure, or a shared cause with the reset issue in [OPP-1203](OPP-1203-f5-live-physics-gameplay-tuner.md).
+- **Related record:** [OPP-03](OPP-03-windows-agent-preflight.md) (Windows preflight context only).
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only; no Windows, UE5, or footage testing.
