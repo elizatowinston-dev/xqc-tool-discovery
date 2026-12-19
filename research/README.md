@@ -86,3 +86,8 @@ Use the templates in `templates/` and relative Markdown links between records. T
 ## STREAM-011 and STREAM-012 import
 
 [STREAM-011](streams/STREAM-011-video-15/README.md) covers Video 15; [STREAM-012](streams/STREAM-012-video-16/README.md) covers Video 16, per the user mapping. Each archives the same combined report unchanged and separates its own report-only observations. Eight source-issued opportunities OPP-1501–1504 and OPP-1601–1604 remain DISCOVERED / UNVALIDATED. No video footage or transcripts were independently reviewed; source rankings are not adopted.
+
+
+## STREAM-013 import
+
+[STREAM-013](streams/STREAM-013-xqc-video-17/README.md) imports the attached Video 17 report. The attachment/user label said STREAM-008, but that permanent ID is already assigned to Videos 10 and 11; the supplied URLs also differ from the report URL. Five new source IDs OPP-1701–OPP-1705 remain DISCOVERED / UNVALIDATED. See its desk review for source identity, scope and evidence limitations. No source footage was independently reviewed.

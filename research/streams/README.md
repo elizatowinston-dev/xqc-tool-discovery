@@ -29,5 +29,6 @@ Record the actual reviewed ranges and any skipped or unavailable segments. A `CO
 
 | STREAM-011 | Video 15 (supplied title in record) | Shared report imported; desk-audited; footage unverified | [Overview](STREAM-011-video-15/README.md) · [Metadata](STREAM-011-video-15/metadata.md) · [Desk review](STREAM-011-video-15/analysis-review.md) |
 | STREAM-012 | Video 16 (supplied title in record) | Shared report imported; desk-audited; footage unverified | [Overview](STREAM-012-video-16/README.md) · [Metadata](STREAM-012-video-16/metadata.md) · [Desk review](STREAM-012-video-16/analysis-review.md) |
+| STREAM-013 | Video 17: *xQc Is Vibe Coding 3 Games at the SAME TIME...* (report title; supplied URL conflict unresolved) | Gemini report imported; desk-audited; source footage unverified | [Overview](STREAM-013-xqc-video-17/README.md) · [Findings](STREAM-013-xqc-video-17/findings.md) · [Desk review](STREAM-013-xqc-video-17/analysis-review.md) |
 
 No stream analysis is performed by the existence of this structure. Add a stream directory only when its source and research record are ready.
