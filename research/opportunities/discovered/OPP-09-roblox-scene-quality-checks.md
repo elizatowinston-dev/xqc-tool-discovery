@@ -48,6 +48,12 @@ New OPP-304 groups reported vegetation performance/LOD concerns with biome and r
 
 New STREAM-002 record OPP-205 concerns lighting/atmosphere presets. It overlaps only with the lighting portion of this broader scene-quality candidate; applying a preset differs from detecting geometry, collision, or visual defects. Keep the records distinct pending evidence review. See [OPP-205](OPP-205-lighting-atmosphere-presets.md) and [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
+## Related opportunities — STREAM-004
+
+- New [OPP-401](OPP-401-voice-to-spatial-playtest-bug-reporting.md) proposes spatially tagged voice feedback during playtesting. It concerns issue capture/triage, not the static or runtime scene checks proposed here; no duplicate or merge is assumed.
+- New [OPP-402](OPP-402-ui-zone-state-visibility-matrix.md) concerns UI visibility across game zones/states. It is adjacent to scene QA but has a distinct state/behavior focus. No STREAM-004 source-footage verification or code review was performed.
+- STREAM-004 Part 3 carries OPP-09-related context only through the new IDs; it supplies no direct new OPP-09 evidence. See the [STREAM-004 opportunity mapping](../../streams/STREAM-004-roblox-vibe-coding-4/opportunities.md) and [review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

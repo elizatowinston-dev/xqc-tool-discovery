@@ -40,6 +40,13 @@ Current Claude Code documentation describes `/context`, manual and automatic com
 - What durable information must a game-build handoff capture, and how would it be verified?
 - Is there demand beyond this single stream, and what privacy implications arise from automatically collecting project state?
 
+## Additional report-only evidence — STREAM-004
+
+- **Observation:** OBS-406 reports questions about repeated context/history consumption, chat guidance to compact around 50% context, and a concern that context alone loses decisions (`32:58`–`34:45`, `44:10`–`44:35`, `50:15`–`50:28`, `52:58`). Part 3 reuses this context/handoff theme for new source ID OPP-404 and also cites `53:00`; the Part 2 header/body timestamp difference is retained in the [STREAM-004 review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
+- **Evidence status:** Audio claims per Gemini; no transcript or client was independently checked. The report does not demonstrate a specific lost decision, failed session handoff, or absence of built-in compaction/resume features.
+- **Related opportunity:** New [OPP-404](OPP-404-context-threshold-decision-log-handoff.md) proposes threshold-triggered decision logs and fresh-session handoff. It may overlap this existing context visibility/project handoff record. Preserve both IDs and their separate report claims; scope distinction and duplication remain unresolved. No merge or status change is implied.
+- **Cross-stream note:** The repeated references are reports about the same creator, not independent market validation.
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

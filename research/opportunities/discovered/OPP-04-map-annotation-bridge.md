@@ -54,6 +54,10 @@ The official Studio MCP documentation describes viewport capture and game intera
 - **Evidence distinction:** The earlier OPP-04 is map annotation/structured-layout workflow; a scale/traversal calculator may be related to existing OPP-07 map-scope planning, but is not assumed to be the same problem. Keep source OPP-04 and OPP-07 distinct pending review.
 - **Coverage note:** The report labels OBS-302 visual + audio, but most scale changes are outside the four sample windows; `02:40` is the clearest overlap. See [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
 
+## Related opportunity — STREAM-004
+
+New [OPP-401](OPP-401-voice-to-spatial-playtest-bug-reporting.md) proposes capturing voice feedback with spatial context during a playtest. That is an adjacent feedback-capture workflow, not the map annotation/structured-layout task described here. STREAM-004 supplies no new evidence for OPP-04; no duplication or merge is assumed. See the [STREAM-004 opportunity mapping](../../streams/STREAM-004-roblox-vibe-coding-4/opportunities.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

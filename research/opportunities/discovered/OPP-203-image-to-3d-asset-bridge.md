@@ -63,6 +63,10 @@ CLI/tool or integration middleware (Gemini proposal); no implementation approved
 - Could an existing import/search workflow meet the need with fewer steps?
 - Is this need distinct from OPP-11's discovery/indexing of existing assets, and does it recur with other creators?
 
+## Related opportunity — STREAM-004
+
+New [OPP-403](OPP-403-blender-hard-edge-smoothing-export.md) proposes Blender shading/normal post-processing based on one relayed developer tip. It concerns cleanup of models, not image/text-to-3D generation or Studio import, and STREAM-004 provides no new evidence for OPP-203. Keep both IDs pending review; no shared demand or merge is assumed. See the [STREAM-004 opportunity mapping](../../streams/STREAM-004-roblox-vibe-coding-4/opportunities.md).
+
 ## Decision history
 
 | Date (UTC) | Status or decision | Rationale and evidence references |
