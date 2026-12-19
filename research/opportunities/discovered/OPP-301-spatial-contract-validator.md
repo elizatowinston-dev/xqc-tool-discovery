@@ -69,6 +69,12 @@ CLI / MCP hook / workflow tooling (Gemini proposal); no implementation approved.
 - Is this distinct from OPP-201's more general concurrent-session coordination need?
 - Does any existing Studio, source-control, or agent orchestration workflow already provide adequate conflict detection?
 
+## Related report-only mapping — STREAM-004
+
+- STREAM-004 Part 3 carries OPP-301 forward and cites `#4:48:15` under “Cross-session spatial/UI conflicts & uncoordinated live edits,” with classification `OBSERVED`.
+- The supplied Part 2 does not describe a spatial/UI conflict at that time. OBS-401 maps `48:10`–`48:45` to playtest contention; OBS-407 lists `48:15` in its header but describes unsaved-place notices only at `27:30`–`27:38`. No matching OPP-301 event is identified in the report-only findings.
+- **Handling:** Preserve the source row and its timestamp as an unresolved mismatch, but do not add `48:15` as corroborating spatial-conflict evidence or update OPP-301's evidence-based classification. No new OPP-301 record is created. See the [STREAM-004 opportunity mapping](../../streams/STREAM-004-roblox-vibe-coding-4/opportunities.md) and [desk review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Status or decision | Rationale and evidence references |

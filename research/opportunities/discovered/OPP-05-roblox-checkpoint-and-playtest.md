@@ -55,6 +55,13 @@ Roblox's current Studio MCP documentation describes `save_place`, playtest contr
 - **STREAM-003 proposal and estimates (Gemini):** Automated local `.rbxl` snapshots before large AI rebuilds; Part 2 estimates High impact / Low complexity. This is an estimate and proposal, not a demonstrated gap. Retain prior STREAM-001 Medium and STREAM-002 Low complexity estimates without reconciling them.
 - **Related opportunity:** New OPP-303 combines playtest coordination and multiplayer spawn/plot smoke testing. It is related to OPP-05's QA aspect but is not assumed to be the same problem or a replacement ID. See [OPP-303](OPP-303-playtest-and-multiplayer-smoke-tests.md) and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
 
+## Additional report-only evidence — STREAM-004
+
+- **Observation:** OBS-407 reports `The place is not saved.` notices in `MAIN` and `ISLAND` panes at `27:30`–`27:38`; Part 3 reuses OPP-05 for `#4:27:30`.
+- **Evidence coverage:** Those moments are inside the report's claimed `27:13`–`27:46` sample window. The OBS-407 header also lists `48:15`, but its evidence description does not identify a save-state event there; Part 3 instead assigns `#4:48:15` to OPP-301's spatial/UI-conflict row. This mismatch is documented in the [STREAM-004 review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
+- **Evidence status:** Report-only. No local/cloud save state, autosave, backup, Version History, actual data loss, or merge behavior was checked. The notice is not proof of absent backups or an unsaved canonical place.
+- **STREAM-004 proposal and estimates (Gemini):** Automated `.rbxl` snapshots before mutation batches and temporary test clones. Part 2 labels the observation `OBSERVED` and estimates High impact / Low complexity; the Part 3 row calls the place unsaved across four streams. Retain these report claims and estimates without upgrading this record's validation status.
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

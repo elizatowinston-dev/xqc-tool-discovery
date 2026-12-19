@@ -55,6 +55,13 @@ Official Claude Code documentation describes `/usage` session token counts and e
 - **STREAM-003 proposal and estimates (Gemini):** AI Spend Monitor & Circuit Breaker showing active billing profile, `$/min`, and auto-pause thresholds; Part 3 says High impact / Medium complexity. These remain unvalidated. The observed Usage panel does not establish that no cost visibility exists elsewhere in the client/account.
 - **Cross-stream note:** Three reports from one creator do not prove a universal pain point or market demand. See [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
 
+## Additional report-only evidence — STREAM-004
+
+- **Observation:** OBS-404 reports a `Claude Usage` widget showing `Extra Spend: $1,783.23` at `22:21`, `$2,533` at `52:10`, and `$2,583` at `53:10`; it also reports Fast mode auto-disabling at `54:31`. Part 1 separately says `Settings → Usage` showed `$788.57` remaining in the `22:13`–`22:46` window, while OBS-404 places the `$1,783.23` `Extra Spend` widget reading at `22:21`. The report does not establish exact simultaneity or explain how the remaining-balance figure relates to the `Extra Spend` total. The two Extra Spend snapshots differ by `$799.77` arithmetically if comparable, while OBS-404 refers to `$800`; no billing equivalence is established. The STREAM-004 Part 3 row reuses OPP-02 and Part 4 describes this as validating demand for attribution and controls.
+- **Evidence status:** The report claims the widget was visible in two sampled visual windows; the Fast-mode statement is audio per the report. No account mode, invoice, charge, billing period, spend interval, relationship between the two displayed values, per-agent attribution, or stop-control behavior was independently checked. The report labels OBS-404 and its Part 3 row `OBSERVED`; Part 4's “validated demand” language is not established by the report alone.
+- **STREAM-004 proposal and estimates (Gemini):** Per-session cost attribution, `$/min` projections, delta alerts, and a circuit breaker / automatic pause. Impact `High`, complexity `Medium`; frequency `Repeated` across `#1`–`#4` per Gemini. These are unvalidated estimates and proposals, not demonstrated billing controls.
+- **Cross-stream note:** Four reports from one creator are not market validation. The displayed total does not establish billed charges or the amount any individual agent used. See [STREAM-004 review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

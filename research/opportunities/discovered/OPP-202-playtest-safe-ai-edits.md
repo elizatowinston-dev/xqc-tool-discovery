@@ -69,6 +69,12 @@ Studio plugin, CLI/tool, or workflow integration (Gemini proposal); no implement
 - This is related playtest friction but may be work sequencing or shared-resource contention, not the STREAM-002 request to stop Play mode before applying edits. Do not count it as proof that the same MCP action is missing or merge OPP-303 into OPP-202.
 - New OPP-303 also includes a separate multi-player plot/spawn smoke-test proposal from OBS-304. See [OPP-303](OPP-303-playtest-and-multiplayer-smoke-tests.md) and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
 
+## Related report-only evidence — STREAM-004
+
+- STREAM-004 Part 3 reuses OPP-303 for reported Studio Play-mode contention and a proposed queue/delta-sync runner; OBS-401 includes agents reportedly blaming one another for holding Play mode at `02:51` and copied Studio windows later in the report.
+- This is related playtest/coordination friction but does not show that Studio failed to apply an edit while Play mode was active, which is the narrower OPP-202 claim. No missing stop-playtest control, queue, or lock was independently checked.
+- Keep OPP-303 and OPP-202 separate pending validation; see [OPP-303](OPP-303-playtest-and-multiplayer-smoke-tests.md) and the [STREAM-004 review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Status or decision | Rationale and evidence references |

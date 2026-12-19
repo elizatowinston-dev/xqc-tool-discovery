@@ -44,6 +44,10 @@ The official Roblox Studio MCP documentation describes `search_asset` across Cre
 
 New STREAM-002 record OPP-203 concerns generating/importing custom 3D assets from references. It is related to asset discovery but differs from finding and indexing existing Creator Store or purchased assets. Keep the records separate pending evidence review; no merge is implied. See [OPP-203](OPP-203-image-to-3d-asset-bridge.md) and [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
+## Related opportunity — STREAM-004
+
+New [OPP-403](OPP-403-blender-hard-edge-smoothing-export.md) concerns a relayed Blender shading/normal-processing tip. That is an asset preparation/cleanup topic, not discovery or indexing of existing assets; STREAM-004 supplies no new evidence for OPP-11. Keep the records separate pending review. See the [STREAM-004 opportunity mapping](../../streams/STREAM-004-roblox-vibe-coding-4/opportunities.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

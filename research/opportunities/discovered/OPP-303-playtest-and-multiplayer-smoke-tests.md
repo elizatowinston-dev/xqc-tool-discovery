@@ -11,7 +11,7 @@
 - **Frequency (Gemini estimate):** Mixed within this composite: OBS-304 is `Occasional`; playtest contention is `Repeated` across reports `#2` and `#3`. No single recurrence estimate is established for both components.
 - **Initial impact (Gemini estimate):** High (Part 3 composite estimate); OBS-304's Part 2 estimate is Medium.
 - **Initial complexity (Gemini estimate):** `Med–High` in Part 3; OBS-304 is Medium and OBS-307 High in Part 2. These estimates are not reconciled.
-- **Related or potentially related opportunity IDs:** Existing OPP-202 (reported inability to apply edits while Play mode is active) and OPP-05 (broader playtest/QA). Related workflow areas only; no duplicate or merge is assumed.
+- **Related or potentially related opportunity IDs:** Existing OPP-202 (reported inability to apply edits while Play mode is active), OPP-05 (broader playtest/QA), and OPP-201 (concurrent Studio-session coordination). Related workflow areas only; no duplicate or merge is assumed.
 
 ## Problem description
 
@@ -27,6 +27,7 @@ xQc and an unidentified off-stream friend in the reported Team Test; Roblox deve
 |---|---|---|---|---|
 | STREAM-003 | OBS-304: `09:51`–`10:35` (audio); Part 3: `09:51`–`10:35` | Wrong house plot at `09:55`, un-interactable plots at `10:08`, repeated test stop/restart at `10:31`, per report. | Audio-only by report; no listed visual window covers it. Friend is off-stream and unidentified. | [Report-only findings](../../streams/STREAM-003-roblox-vibe-coding-3/findings.md) |
 | STREAM-003 | OBS-307: `49:40`–`50:15` (audio); Part 3: `49:40`–`50:15` | xQc reportedly says playtest is unavailable while the island team works on the forest. | Audio-only by report; no listed visual window covers it. This may be deliberate sequencing rather than a software mutex/deadlock. | [Report-only findings](../../streams/STREAM-003-roblox-vibe-coding-3/findings.md) |
+| STREAM-004 | OBS-401: `02:40`–`03:18`, `48:10`–`48:45`, `49:20`–`50:00`, `52:10`–`53:10`; Part 3: `#4:02:51`, `52:10`–`53:10` | Agents reportedly blame one another for holding Studio Play Mode at `02:51`; the report describes temporary `GardenTest3.rbxl` / `GardenTest4.rbxl` copies, `CARS` waiting `5–10+` minutes, and PC load during multiple Studio windows. | OBS-401 is visual + audio per report, but only the last interval overlaps a listed visual window. The timestamp claims, lock cause, resource impact, and copy state were not independently checked. | [Report-only findings](../../streams/STREAM-004-roblox-vibe-coding-4/findings.md) |
 | STREAM-002 (related record only) | `30:25`–`31:15` (OBS-208); Part 3 anchor `31:06` | Existing OPP-202 records a report that Studio asked the user to stop Play mode before applying changes. | Prior report-only claim, not independently checked. Different stated situation; not merged with OPP-303. | [Existing OPP-202](OPP-202-playtest-safe-ai-edits.md) |
 
 ## Frequency
@@ -67,6 +68,13 @@ Studio test automation / CLI / workflow coordination (Gemini proposal); no imple
 - Are spawn assignment and playtest scheduling separate opportunities? Which one does the source's OPP-303 intend to represent?
 - Is OPP-303 distinct from OPP-202's edit-during-Play-mode blocker and OPP-05's existing QA record?
 - What existing Studio test facilities can cover the specific multiplayer checks?
+
+## Additional report-only evidence — STREAM-004
+
+- **Observation / mapping:** OBS-401 reports Play-mode contention, temporary copies `GardenTest3.rbxl` / `GardenTest4.rbxl`, and multiple full Studio windows. Part 3 reuses OPP-303 and proposes a “Playtest FIFO Queue & Delta-Sync Runner.” Gemini labels OBS-401 and the Part 3 row `CONFIRMED`, with High impact and High complexity; it calls frequency `Repeated` across `#2`, `#3`, and `#4`.
+- **Coverage and uncertainty:** The report claims visual + audio evidence, but only `52:10`–`53:10` overlaps a stated visual window; earlier events are transcript-only by the claimed method. No Studio lock, copy state, actual resource usage, drift, or technical cause was independently checked. Same-creator repetition is not market validation.
+- **Scope note:** This extends the existing source-assigned OPP-303 composite from STREAM-003's reported plot/spawn test and playtest scheduling to a parallel-runner / multiple-Studio-window proposal. Preserve the shared source ID as supplied, but do not assume one root cause or validated product. OPP-202's edit-during-Play blocker, OPP-201's concurrent-session coordination, and OPP-05's checkpoint/QA concern remain distinct; no merge is implied.
+- See the [STREAM-004 opportunity mapping](../../streams/STREAM-004-roblox-vibe-coding-4/opportunities.md) and [desk review](../../streams/STREAM-004-roblox-vibe-coding-4/analysis-review.md).
 
 ## Decision history
 

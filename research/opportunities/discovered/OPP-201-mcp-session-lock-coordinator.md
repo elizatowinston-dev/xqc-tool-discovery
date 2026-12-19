@@ -10,7 +10,7 @@
 - **Frequency (Gemini estimate):** Repeated; only one concurrent-session episode is described in this video
 - **Initial impact (Gemini estimate):** High
 - **Initial complexity (Gemini estimate):** Medium
-- **Related or potentially related opportunity IDs:** OPP-10 (concurrent-agent visibility/control); OPP-202 (playtest-safe edits). Related themes only; no equivalence or merge assumed.
+- **Related or potentially related opportunity IDs:** OPP-10 (concurrent-agent visibility/control); OPP-202 (playtest-safe edits); OPP-303 (playtest coordination and parallel testing). Related themes only; no equivalence or merge assumed.
 
 ## Problem
 
