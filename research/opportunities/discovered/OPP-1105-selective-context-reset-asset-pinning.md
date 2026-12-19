@@ -68,3 +68,9 @@ Workflow or tool feature (proposal only). Implementation would belong in a separ
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1106). No footage or context-behaviour verification. |
+
+## STREAM-010 related-only mapping (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1309 at `01:22:00`–`01:23:40` (audio) concerns preserving intermediate character versions for comparison.
+- This is related to asset versioning/pinning and the repository-assigned [OP-007](OP-007-model-version-gallery-and-rollback.md), but it does not show rejected assets being reused or a selective context reset failing.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

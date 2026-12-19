@@ -81,3 +81,9 @@ The stated confusion is plausible and directly evidenced by one quote; the "non-
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from the STREAM-009 report (OBS-1201); report-only evidence, no footage or product verification. |
+
+## STREAM-010 mapping note — no new evidence asserted (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), Part 3's composite `OPP-1201 + OPP-1205` row cites `#13: 01:22:00`. OBS-1309 at that time concerns model-version galleries, not loop/skill installation.
+- The conflicting reference is preserved in the [STREAM-010 mapping](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/opportunities.md) and related to [OP-007](OP-007-model-version-gallery-and-rollback.md). It is **not** appended as corroborating evidence for this record.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

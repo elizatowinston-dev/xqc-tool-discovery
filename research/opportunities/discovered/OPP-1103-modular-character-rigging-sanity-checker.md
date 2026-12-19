@@ -82,3 +82,10 @@ Data or automation tool (proposal only). Implementation would belong in a separa
 - `48:20`: the report claims a **visual** confirmation of the mismatched skin tone (dark face, pale hands). The spoken defect in STREAM-008 is at `48:50`, 30 s later, and STREAM-008 explicitly recorded the defect as unverified visually. A colour judgement on one sampled compressed frame is weak evidence (T-5). The report's statement that this "previously relied on audio alone" does match STREAM-008's record.
 - Neither claim carries an observation ID, so neither is addressable in the report's Part 2.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-010 report-only evidence and mapping conflict (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1310 at `02:09:10`–`02:14:00` (mixed). The report describes Glock/hand anatomy defects and an agent self-audit claim; the visual window ends at `02:13:20`, leaving the header's tail transcript-only.
+- Part 3 uses the malformed row **`OPP-1103 + OBS-1310`** at `#13: 02:10:00–02:13:20`; Part 2 instead proposes enhancing **OPP-902**. Both mappings are preserved, and no `OPP-1310` opportunity ID is created.
+- The report also places the self-audit claim at `02:11:15` and xQc's quote at `02:10:55`; Part 1 mentions a `V5` note while Part 5 leaves the final `V6` outcome unknown. These are not reconciled.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only; no anatomy, footage, or pipeline verification.

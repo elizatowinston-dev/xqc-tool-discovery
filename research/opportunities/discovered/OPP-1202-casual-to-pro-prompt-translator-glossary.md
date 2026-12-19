@@ -78,3 +78,9 @@ The "side-by-side visual examples" idea also implies a licensing question for an
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from the STREAM-009 report (OBS-1202); report-only evidence. Possible duplicate relationship with OPP-1104 recorded, not merged. |
+
+## STREAM-010 related-only mapping (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1302 at `06:40`–`08:50`, `23:40`–`24:15`, `36:20`–`37:45`, `43:10`–`44:45` (audio) explicitly names this record as an extension target for the new [OPP-1301](OPP-1301-engine-aware-prompt-buzzword-reality-check-linter.md).
+- Part 3's broad `#8`–`#13` citation supplies no distinct new #13 observation for OPP-1202. Treat this as a related prompt-translation relationship, not new corroboration or a merge with [OPP-1104](OPP-1104-visual-style-extractor-prompt-compiler.md).
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

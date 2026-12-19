@@ -74,3 +74,11 @@ The clearest, most concrete workflow improvement in this stream, and the one lea
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from the STREAM-009 report (OBS-1205); report-only evidence, no footage verification. |
+
+## STREAM-010 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1306 at `50:50`–`55:00` (inside the report's second Video 13 visual window at `0.04` fps). The reset/default-state aspect is reported at `54:50`–`55:00` with the quote *"reset all didn't reset it to the correct value"*.
+- The report proposes snapshot/restore-defaults verification in this record. No before/after slider-state test is supplied, so the reset bug is not independently established.
+- **Classification discrepancy retained:** Part 2 labels OBS-1306 `OBSERVED`, impact `Medium`; Part 3 labels the combined OPP-1203 row `CONFIRMED`, impact `High`.
+- The same observation's Windows Firewall popup at `51:15` is a separate lead mapped to [OPP-1004](OPP-1004-ue5-live-coding-crash-recovery-wrapper.md), not merged into this tuner record.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

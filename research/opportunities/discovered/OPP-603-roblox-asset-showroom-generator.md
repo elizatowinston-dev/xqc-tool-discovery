@@ -69,3 +69,9 @@ Roblox Studio plugin / Luau automation (Gemini proposal); no implementation was 
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-603 and Gemini's CONFIRMED / Medium / Low labels. The source describes a request, but no repeated need, failure, quality impact, or existing workflow was verified. |
+
+## STREAM-010 related-only mapping (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1309 at `01:22:00`–`01:23:40` (audio) proposes integrating a Model Version Gallery into this showroom record and OPP-904.
+- The related repository-assigned candidate is [OP-007](OP-007-model-version-gallery-and-rollback.md). The observation is a request for version comparison/rollback, not evidence that this showroom failed to populate or that assets were overwritten.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

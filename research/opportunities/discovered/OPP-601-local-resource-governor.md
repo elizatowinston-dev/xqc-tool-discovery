@@ -85,3 +85,9 @@ STREAM-007 report-only: OBS-801 describes crash recovery, `0.6 GB` free of `96 G
 - `35:15`–`36:55` appears **only inside OBS-1209's prose** (a claim that cloud coding VMs lack GPUs for Unreal), not in that observation's timestamp line, and it straddles the visual-window boundary at `35:00` (desk review T-6).
 - Video 12 provides no local memory, CPU, or GPU telemetry. The sampled window `33:32`–`35:00` shows a `Ridge Rush` scene and the `AI Stats` overlay, not a resource monitor.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED). No STREAM-009 evidence is attributed beyond this unsupported citation.
+
+## STREAM-010 mapping note — no new resource evidence (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), Part 3's composite `OPP-601 + OPP-701` row cites `#13: 45:20`. OBS-1305 at that time concerns chat feedback and checkpoint-queued work, which Part 2 maps to OPP-701 / OPP-1001.
+- No RAM, USB, host-load, or resource-governor event is supplied by OBS-1305. The #13 citation is therefore **not** appended as new OPP-601 evidence; see [OPP-701](OPP-701-multi-provider-agent-task-bus.md).
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

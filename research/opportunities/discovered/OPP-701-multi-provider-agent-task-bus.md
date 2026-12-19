@@ -89,3 +89,11 @@ STREAM-007 report-only: OBS-810 describes a cross-vendor voice handoff and wrong
 - `#12: 02:13` is the start of the report's first visual window. Part 1 describes a two-worker file-conflict log there (`"Two tests also confirmed that two workers can't claim the same file"`), but **no observation timestamp includes `02:13`** (desk review T-11), so the claim has no addressable record.
 - `#11: 24:22` belongs to the new Video 11 window and is recorded against [OPP-1002](OPP-1002-hierarchical-studio-coordinator-tree.md); it is not task-bus evidence.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-010 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1305 at `41:08`, `45:20`–`45:45` (audio). The report quotes concern that feedback to one chat can distract it from finishing tasks and proposes **Queued Feedback Mode (`Wait Until Checkpoint`)** inside OPP-701 / OPP-1001.
+- This is a report-only task-queue/feedback lead. It does not show a checkpoint, message log, or reproduced interruption.
+- Part 3's composite `OPP-601 + OPP-701` row cites `#13: 45:20`; only the queued-feedback aspect belongs to OPP-701. **No new RAM/USB/resource evidence is attributed to OPP-601.**
+- **Related records:** [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md) (solution reference only) and [OPP-302](OPP-302-multi-agent-session-router.md) (chat routing; not merged).
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).
