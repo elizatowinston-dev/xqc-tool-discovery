@@ -53,3 +53,10 @@ A hypothesis from one creator’s reported experience. Estimates and audience fr
 - **Proposed upgrade (report only):** an optional "Virtual Studio Floor" view. Not evaluated.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only; not verified.
 - **Related new record:** [OPP-1001](OPP-1001-unified-agent-heartbeat-context-budget.md) (status and context panel). Related only; not merged.
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 row `OPP-901`, citing `#11: 46:40`. That timestamp lies inside this report's **new** Video 11 visual window `45:16`–`48:53` (0.06 fps).
+- The report describes a `Review reel` storyboard strip listing `Cast Accessories`, `14 Morrow Hall`, `13 Walk Home`, `12 Exam Tomorrow`, `11 Eric`, `10 Crossing`, and states that the `Review reel` / `Cast` outputs were missed by earlier visual sampling.
+- The archived STREAM-008 report contains no mention of a `Review reel` (checked by text search), so this is new report-only material rather than a restatement. The window holds roughly 13 sampled frames for five separate claims (desk review T-5).
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

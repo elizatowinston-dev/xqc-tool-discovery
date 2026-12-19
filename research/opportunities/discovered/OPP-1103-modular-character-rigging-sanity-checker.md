@@ -74,3 +74,11 @@ Data or automation tool (proposal only). Implementation would belong in a separa
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1104). No footage or Epic-policy verification. |
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), Video 11 addendum bullets (no observation IDs) at `46:06` and `48:20`, both inside the new window `45:16`–`48:53` (0.06 fps). Part 3 cites the same two timestamps.
+- `46:06`: a verbatim MetaHuman error is reported — `"The first local MetaHuman export failed on a missing animated-skin file for Sam... The full facial rig still needs Epic sign-in, which I've kept in a separate setup chat."` This record quotes the same error at `46:08` from STREAM-008 (2 s difference; desk review T-13).
+- `48:20`: the report claims a **visual** confirmation of the mismatched skin tone (dark face, pale hands). The spoken defect in STREAM-008 is at `48:50`, 30 s later, and STREAM-008 explicitly recorded the defect as unverified visually. A colour judgement on one sampled compressed frame is weak evidence (T-5). The report's statement that this "previously relied on audio alone" does match STREAM-008's record.
+- Neither claim carries an observation ID, so neither is addressable in the report's Part 2.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

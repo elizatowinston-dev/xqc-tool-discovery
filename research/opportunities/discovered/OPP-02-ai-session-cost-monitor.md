@@ -99,3 +99,11 @@ STREAM-007 report-only: OBS-806/OBS-909 report visual usage-overlay values and m
 - **Source:** [STREAM-008](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/README.md), report Part 2 OBS-1009 (Video 10, visual overlay sampled at `14:35`, `24:26`, `28:03`, `39:17`). The overlay reads `$8,703.74` / `$8,708`, with itemised `Claude: $8,231.74` and `ChatGPT: $532.00`. The report's own headline-vs-component difference (`$60`) is recorded as unreconciled (see [analysis review T-13](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/analysis-review.md)).
 - **Part 3 references without an observation block:** `#11: 33:07`.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED). Overlay values are unverified displays, not charges.
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 row `OPP-02`, which cites `#12: 33:32` and `#12: 49:31`. There is **no Video 12 observation block** for this record.
+- `33:32` is the start of the report's second visual window (`33:32`–`35:00`, 0.08 fps). Part 1 records an `AI Stats` overlay reading `$8,249` / `Claude 100%` / `ChatGPT 62%` in that window.
+- `49:31` is the timestamp of the Thariq X-post screenshot in OBS-1206. No observation reports an overlay reading there (desk review T-12).
+- Part 5 notes that the `#12` total (`$8,249`) is **lower** than the `#10`/`#11` total (`$8,708`) while the ChatGPT percentage is higher, and offers billing-window or manual-edit explanations. Unreconciled; all values are overlay displays, not charges.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

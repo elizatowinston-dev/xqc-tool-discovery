@@ -70,3 +70,10 @@ Desktop or web dashboard feature, plus scheduling logic (proposal only). Impleme
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1003, OBS-1102). No footage or product verification. |
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 composite row `OPP-701` + `OPP-1002`, citing `#11: 24:22`.
+- The new Video 11 window `23:57`–`25:12` (0.08 fps) is reported to show a `Context automatically compacted` banner at `24:22`–`24:47` immediately before a straggler delay. STREAM-008's Part 3 cited `#11: 24:20` for the same claim (2 s difference; desk review T-10). Neither report contains a Video 11 observation block for it.
+- `#12: 02:13` from the same composite row is recorded against [OPP-701](OPP-701-multi-provider-agent-task-bus.md) and has no observation timestamp (T-11).
+- **Status:** unchanged (DISCOVERED / UNVALIDATED). Report-only; no frame was reviewed here.

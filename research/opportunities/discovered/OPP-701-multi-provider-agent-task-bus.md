@@ -82,3 +82,10 @@ STREAM-007 report-only: OBS-810 describes a cross-vendor voice handoff and wrong
 ## STREAM-008 cross-reference (added 2026-12-19)
 
 - Related: [OPP-1002](OPP-1002-hierarchical-studio-coordinator-tree.md) (work-stealing and straggler re-dispatch). [STREAM-008 OBS-1102](../../streams/STREAM-008-unreal-engine-5-vibe-coding-10-and-11/findings.md#obs-1102) is proposed in report Part 2 as an extension of this record, but Part 3 maps the same evidence to OPP-1002. The mapping is unresolved; this record is not changed.
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 composite row `OPP-701` + `OPP-1002`, citing `#12: 02:13` and `#11: 24:22`.
+- `#12: 02:13` is the start of the report's first visual window. Part 1 describes a two-worker file-conflict log there (`"Two tests also confirmed that two workers can't claim the same file"`), but **no observation timestamp includes `02:13`** (desk review T-11), so the claim has no addressable record.
+- `#11: 24:22` belongs to the new Video 11 window and is recorded against [OPP-1002](OPP-1002-hierarchical-studio-coordinator-tree.md); it is not task-bus evidence.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).

@@ -71,3 +71,10 @@ CLI or tool (proposal only). Implementation would belong in a separate repositor
 | Date (UTC) | Status / decision | Basis |
 |---|---|---|
 | 2026-12-19 | DISCOVERED / UNVALIDATED | Imported from STREAM-008 report (OBS-1006). No footage or crash-log verification. |
+
+## STREAM-009 report-only evidence (added 2026-12-19)
+
+- **Source:** [STREAM-009](../../streams/STREAM-009-unreal-engine-5-vibe-coding-12-and-11-addendum/README.md), report Part 3 row `OPP-1004`, citing `#11: 48:03` (inside this report's new Video 11 window `45:16`–`48:53`, 0.06 fps) plus the carried-forward `#10: 39:02`–`40:14`.
+- At `48:03` the report describes a UE5 `Missing Project Settings!` toast naming `r.Substrate` and `r.MegaLights` with `Enable Missing` / `Dismiss` actions. This extends the record's scope from crashes and import prompts to a **project-settings preflight**.
+- Desk-review external context (secondary, not verification): `r.MegaLights` is a real console-variable family — experimental in UE 5.5, beta in 5.7, production-ready in UE 5.8 (June 2026), enabled via Project Settings → Rendering → Direct Lighting — so a preflight prompt of this form is plausible. `r.Substrate` was not checked. The report's own Part 5, Q4 asks for the full flag list to be verified against UE 5.9 documentation.
+- **Status:** unchanged (DISCOVERED / UNVALIDATED).
