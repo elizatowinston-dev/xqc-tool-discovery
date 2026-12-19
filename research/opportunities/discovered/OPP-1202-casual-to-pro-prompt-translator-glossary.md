@@ -84,3 +84,11 @@ The "side-by-side visual examples" idea also implies a licensing question for an
 - **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), OBS-1302 at `06:40`–`08:50`, `23:40`–`24:15`, `36:20`–`37:45`, `43:10`–`44:45` (audio) explicitly names this record as an extension target for the new [OPP-1301](OPP-1301-engine-aware-prompt-buzzword-reality-check-linter.md).
 - Part 3's broad `#8`–`#13` citation supplies no distinct new #13 observation for OPP-1202. Treat this as a related prompt-translation relationship, not new corroboration or a merge with [OPP-1104](OPP-1104-visual-style-extractor-prompt-compiler.md).
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1503 at 00:21:06–00:22:13; UI palette complaint, related to but distinct from prompt translation.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.
+
+## STREAM-012 report-only reference (2026-12-19)
+
+[OBS-1602 at 00:01:25–00:02:08, 00:07:25–00:07:40; placeholder text and voices, related to prompt translation.](../../streams/STREAM-012-video-16/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

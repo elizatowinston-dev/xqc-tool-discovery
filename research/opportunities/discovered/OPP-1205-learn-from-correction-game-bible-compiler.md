@@ -81,3 +81,7 @@ A recurring theme in the register (cross-session memory), restated with fresh te
 - **Source:** [STREAM-010](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/README.md), Part 3's composite `OPP-1201 + OPP-1205` row cites `#13: 01:22:00`. OBS-1309 at that time concerns model-version galleries, not forgotten corrections or a Game Bible.
 - The conflicting reference is preserved in the [STREAM-010 mapping](../../streams/STREAM-010-xqc-vibe-coding-13-and-14/opportunities.md) and related to [OP-007](OP-007-model-version-gallery-and-rollback.md). It is **not** appended as corroborating evidence for this record.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1509 at 00:38:25–00:44:25, 00:48:30–00:48:45, 00:51:30–00:51:50; reported spec changes and HUD request.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

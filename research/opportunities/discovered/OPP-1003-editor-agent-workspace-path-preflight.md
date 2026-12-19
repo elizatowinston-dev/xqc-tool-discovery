@@ -77,3 +77,7 @@ CLI or preflight tool (proposal only). Implementation would belong in a separate
 - **`#12: 35:00` is not supported by any Video 12 observation**: OBS-1202 ends at `34:55`, and the report declares `35:01`–`39:16` transcript-only. `35:00` is exactly the boundary of the visual window `33:32`–`35:00`, which suggests a window edge was read as a finding (desk review T-9).
 - No new attribution is made from this citation. The `#6: 32:46` relation noted in this record remains unconfirmed.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-012 report-only reference (2026-12-19)
+
+[OBS-1605 at 00:29:55–00:31:35; character version regression is related to workspace path preflight, not established as the same problem.](../../streams/STREAM-012-video-16/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.

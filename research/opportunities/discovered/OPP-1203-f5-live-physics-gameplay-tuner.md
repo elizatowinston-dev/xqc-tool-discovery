@@ -82,3 +82,7 @@ The clearest, most concrete workflow improvement in this stream, and the one lea
 - **Classification discrepancy retained:** Part 2 labels OBS-1306 `OBSERVED`, impact `Medium`; Part 3 labels the combined OPP-1203 row `CONFIRMED`, impact `High`.
 - The same observation's Windows Firewall popup at `51:15` is a separate lead mapped to [OPP-1004](OPP-1004-ue5-live-coding-crash-recovery-wrapper.md), not merged into this tuner record.
 - **Status:** unchanged (DISCOVERED / UNVALIDATED).
+
+## STREAM-011 report-only reference (2026-12-19)
+
+[OBS-1502 at 00:05:31–00:06:50 and OBS-1505 at 00:15:20–00:15:50, 00:46:50; tuning/debug requests.](../../streams/STREAM-011-video-15/opportunities.md) This is an unverified source claim or related mapping; it does not change this record’s status.
