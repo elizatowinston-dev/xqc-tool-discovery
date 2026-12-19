@@ -1,13 +1,13 @@
 # Stream metadata — STREAM-003
 
 - **Stream ID:** STREAM-003
-- **YouTube URL supplied in task instructions:** https://youtu.be/0uW7fX9J38Y?si=GdeMUnCG-xScZar4 — its video ID is `0uW7fX9J38Y`, which is already recorded for STREAM-002. This conflicts with the report's video ID below; the correct STREAM-003 URL is unresolved. Do not treat the supplied URL as confirmed for this report.
-- **Video ID (as stated in report):** `1ZkOhe8zYQw` (not independently checked)
-- **Canonical URL matching the report's ID:** Unknown; not supplied or independently checked.
-- **Stream title (as stated in report):** *xQc DRAINS OCEANS with his Vibe Coded Roblox Game #3* (not independently checked)
-- **Channel (as stated in report):** `xQc` (not independently checked)
-- **Published (as stated in report):** 2026-12-10 (not independently checked)
-- **Duration (as stated in report):** `1:01:45` (`3,705` seconds; not independently checked)
+- **YouTube video ID (canonical):** `1ZkOhe8zYQw`
+- **YouTube URL (canonical):** https://www.youtube.com/watch?v=1ZkOhe8zYQw
+- **Stream title (canonical):** *xQc DRAINS OCEANS with his Vibe Coded Roblox Game #3*
+- **Channel (canonical):** `xQc`
+- **Published (canonical):** 2026-12-10
+- **Duration (canonical):** `1:01:45` (`3,705` seconds)
+- **Identity provenance:** Confirmed by the Project Director on 2026-12-19 based on the original Gemini report (Part 1), which states the same ID, title, channel, publication date, and duration. The URL previously supplied in task instructions, https://youtu.be/0uW7fX9J38Y?si=GdeMUnCG-xScZar4, has video ID `0uW7fX9J38Y`, which is recorded for STREAM-002, and is incorrect for STREAM-003. The identity fields are report-derived; source footage has not been independently reviewed.
 - **Analysis/import date (UTC):** 2026-12-18. The Gemini analysis date/model were not supplied.
 - **Analysis status:** PARTIAL — report imported and desk-audited; source verification pending.
 - **Gemini model (if known):** Not stated in the supplied report
@@ -39,14 +39,14 @@ The following is the report's coverage description, not an independently confirm
 - [Independent verification status](verified-findings.md)
 - [Opportunity mapping](opportunities.md)
 
-## Unresolved questions — all OPEN
+## Unresolved questions
 
-These reproduce the substance of the supplied report's Part 5. They remain unresolved by this import and desk review.
+Questions 1–3 reproduce the substance of the supplied report's Part 5 and remain OPEN. Question 4 was resolved on 2026-12-19 (see below).
 
 1. **Identity of `a_developer`:** Across all three videos (`uaCyO5FRyyo`, `0uW7fX9J38Y`, and `1ZkOhe8zYQw`), does `a_developer` appear in a later video (`#4+`) or an unedited Kick VOD? The report says only Victor (`Vic`) is referenced off-stream.
 2. **Exact total bill across `#1`–`#3`:** The report claims two balance snapshots in Video #3, `$877.26` at `02:33` and `$617.53` at `16:17`; total invoices across all three sessions remain unknown. These are report claims, not amounts independently verified here.
 3. **Final Playtest Deadlock / Multi-Instance Feasibility:** Can Roblox Studio MCP reliably drive two isolated Studio instances (one building, one playtesting) to solve OPP-303 without manual intervention? The report says current Studio MCP specifications and practical testing are needed.
-4. **Source identity:** Which video does STREAM-003 refer to? The task-supplied URL points to STREAM-002's ID, while the report gives `1ZkOhe8zYQw`. Confirm before treating any source location as authoritative.
+4. **Source identity — RESOLVED (2026-12-19):** The Project Director confirmed the canonical source for STREAM-003 as video ID `1ZkOhe8zYQw` (https://www.youtube.com/watch?v=1ZkOhe8zYQw), *xQc DRAINS OCEANS with his Vibe Coded Roblox Game #3*, published 2026-12-10, duration `1:01:45`, based on the original Gemini report. The previously supplied URL pointing at STREAM-002's video is incorrect for this stream. Independent footage verification of the confirmed source is still outstanding.
 
 ## Import boundary
 
