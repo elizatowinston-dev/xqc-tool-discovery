@@ -63,6 +63,12 @@ CLI/tool or workflow middleware (Gemini proposal); no implementation approved.
 - Do current source-control or agent orchestration tools already provide adequate isolation?
 - Is the problem recurring outside this single reported stream episode?
 
+## Related report-only evidence — STREAM-003
+
+- The consolidated Part 3 row pairs existing OPP-201 with new source ID OPP-301. OBS-306 reports an agent warning about a spatial-spec conflict despite multiple `CONTRACT*.md` files (`35:20`–`36:35`; Part 3 `35:50`–`36:35`; warning anchor `35:58`).
+- This may be related to concurrent-session coordination but is not assumed to demonstrate the same problem as OPP-201, actual conflicting writes, overwrite damage, or a need for locks. OPP-301 is preserved as a separate discovered record pending human/source review.
+- The stated visual window covers only `35:50`–`36:31`; no place, contract file, or agent write was checked. See [OPP-301](OPP-301-spatial-contract-validator.md) and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Status or decision | Rationale and evidence references |

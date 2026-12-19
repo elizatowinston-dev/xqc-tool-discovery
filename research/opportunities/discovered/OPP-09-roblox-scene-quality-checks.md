@@ -40,6 +40,10 @@ Roblox APIs provide DataModel enumeration and spatial-query building blocks; Stu
 - What quality tools/plugins already exist, and what do they detect reliably?
 - Is the Lighting issue caused by a restricted property, a deprecated setting, a version change, or a different failure?
 
+## Related opportunity — STREAM-003
+
+New OPP-304 groups reported vegetation performance/LOD concerns with biome and root-clearance validation. These relate to scene quality but include distinct performance and placement tasks; they are not assumed to duplicate OPP-09's reported geometry/lighting/clearance checks. See [OPP-304](OPP-304-studio-performance-biome-validator.md) and [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Related opportunity — STREAM-002
 
 New STREAM-002 record OPP-205 concerns lighting/atmosphere presets. It overlaps only with the lighting portion of this broader scene-quality candidate; applying a preset differs from detecting geometry, collision, or visual defects. Keep the records distinct pending evidence review. See [OPP-205](OPP-205-lighting-atmosphere-presets.md) and [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).

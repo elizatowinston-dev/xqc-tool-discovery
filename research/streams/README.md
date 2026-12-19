@@ -18,5 +18,6 @@ Record the actual reviewed ranges and any skipped or unavailable segments. A `CO
 |---|---|---|---|
 | STREAM-001 | *xQc Tries Vibe Coding a Roblox Game #1* | Gemini report imported; awaiting validation | [Metadata](STREAM-001-roblox-vibe-coding-1/metadata.md) · [Desk review](STREAM-001-roblox-vibe-coding-1/analysis-review.md) |
 | STREAM-002 | *xQc spent THOUSANDS Vibe Coding a Roblox Game.. #2* | Gemini report imported; awaiting validation | [Overview](STREAM-002-roblox-vibe-coding-2/README.md) · [Metadata](STREAM-002-roblox-vibe-coding-2/metadata.md) · [Desk review](STREAM-002-roblox-vibe-coding-2/analysis-review.md) |
+| STREAM-003 | *xQc DRAINS OCEANS with his Vibe Coded Roblox Game #3* | Gemini report imported and desk-audited; source ID/URL conflict unresolved, footage unverified | [Overview](STREAM-003-roblox-vibe-coding-3/README.md) · [Metadata](STREAM-003-roblox-vibe-coding-3/metadata.md) · [Desk review](STREAM-003-roblox-vibe-coding-3/analysis-review.md) |
 
 No stream analysis is performed by the existence of this structure. Add a stream directory only when its source and research record are ready.

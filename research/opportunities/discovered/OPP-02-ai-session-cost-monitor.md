@@ -48,6 +48,13 @@ Official Claude Code documentation describes `/usage` session token counts and e
 - **Evidence status:** Report-only; the report says the `$170` figure was checked off-screen or briefly shown outside the sampled frames. No invoice, billing dashboard, provider mode, or per-model/subagent breakdown was independently checked. Do not treat these numbers as verified charges.
 - **Cross-stream note:** The second report is another account from the same creator, not market validation. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
+## Additional report-only evidence — STREAM-003
+
+- **Observation:** OBS-301 reports Settings → Usage balances of `$877.26` at `02:33` and `$617.53` at `16:17` (a report-supplied difference of `$259.73`), remarks about Fast mode and per-minute cost, a wrong-card statement at `02:50`, and a further `$1,000` credit pack at `52:22`. The STREAM-003 Part 3 row reuses OPP-02.
+- **Evidence coverage:** Only the balance moments at `02:33` and `16:17` overlap stated sample windows. The `$1,000` event and other cited anchors are outside those windows. No billing record, account mode, payment method, or invoice was independently checked.
+- **STREAM-003 proposal and estimates (Gemini):** AI Spend Monitor & Circuit Breaker showing active billing profile, `$/min`, and auto-pause thresholds; Part 3 says High impact / Medium complexity. These remain unvalidated. The observed Usage panel does not establish that no cost visibility exists elsewhere in the client/account.
+- **Cross-stream note:** Three reports from one creator do not prove a universal pain point or market demand. See [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |

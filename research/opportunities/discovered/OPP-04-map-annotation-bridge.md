@@ -47,6 +47,13 @@ The official Studio MCP documentation describes viewport capture and game intera
 - **Evidence status:** Report-only. The later interval is within a stated sample window; the additional `16:25`–`16:55` timestamp in OBS-206 is outside the stated visual windows. No footage, time cost, or need for structured export was independently checked.
 - **Cross-stream note:** Two reports from the same creator may indicate a repeated workflow for this person, not broader demand. See [STREAM-002 review](../../streams/STREAM-002-roblox-vibe-coding-2/analysis-review.md).
 
+## Additional report-only evidence — STREAM-003
+
+- **Observation:** OBS-302 reports reusing the STREAM-002 MS Paint screenshot and changing world scale at several times. The Part 3 row reuses OPP-04 for a “Spatial Map Sketch & Traversal-Time Calculator.”
+- **STREAM-003 proposal and estimates (Gemini):** World Scale & Traversal Time Calculator with walk/bike/car travel-time, density, and stud dimensions; Part 2 estimates High impact / Low complexity and Part 3 Low–Med complexity. No travel-time measurement, scale model, credit waste, or rebuild count was checked.
+- **Evidence distinction:** The earlier OPP-04 is map annotation/structured-layout workflow; a scale/traversal calculator may be related to existing OPP-07 map-scope planning, but is not assumed to be the same problem. Keep source OPP-04 and OPP-07 distinct pending review.
+- **Coverage note:** The report labels OBS-302 visual + audio, but most scale changes are outside the four sample windows; `02:40` is the clearest overlap. See [STREAM-003 review](../../streams/STREAM-003-roblox-vibe-coding-3/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Decision | Rationale |
