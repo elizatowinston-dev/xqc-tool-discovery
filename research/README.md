@@ -4,7 +4,7 @@
 
 This directory is the canonical home for evidence-led research on xQc and a_developer's streams, software opportunities found during that research, and planning for opportunities that are approved to become projects. It is for **research, evidence, opportunity tracking, and project planning only**. Build applications and AI skills in separate implementation repositories; do not put their source code here or create those repositories as part of research setup.
 
-Keep observations traceable to their source. A Gemini analysis is a lead for human review, not verified evidence by itself. The current stream inventory and import status are indexed in [streams/README.md](streams/README.md).
+Keep observations traceable to their source. A Gemini analysis is a lead for human review, not verified evidence by itself. The current stream inventory and import status are indexed in [streams/README.md](streams/README.md). STREAM-007 is recorded as two videos (#8 and #9); its report-only claims are not independently verified and all new opportunities remain DISCOVERED / UNVALIDATED.
 
 ## Research workflow
 

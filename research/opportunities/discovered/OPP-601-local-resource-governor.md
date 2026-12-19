@@ -71,3 +71,10 @@ Desktop utility / local automation (Gemini proposal); no application or implemen
 | Date (UTC) | Status or decision | Rationale and evidence references |
 |---|---|---|
 | 2026-12-18 | DISCOVERED; UNVALIDATED | Preserved source ID OPP-601 and source labels/estimates. Resource pressure and reported instability are not independently verified; causal mechanism and broader need remain unknown. |
+
+
+## Additional report-only evidence — STREAM-007
+
+STREAM-007 report-only: OBS-801 describes crash recovery, `0.6 GB` free of `96 GB`, peripheral dropouts, and a request for gradual startup. The supplied report labels OBS-801 OBSERVED and proposes staggered ramp-up. No telemetry or footage independently checked; status remains DISCOVERED / UNVALIDATED.
+
+[STREAM-007 findings](../../streams/STREAM-007-roblox-vibe-coding-8-and-9/findings.md).
