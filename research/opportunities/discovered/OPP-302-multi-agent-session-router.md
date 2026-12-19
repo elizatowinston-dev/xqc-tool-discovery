@@ -65,6 +65,14 @@ Desktop application / local web UI / workflow wrapper (Gemini proposal); no impl
 - Do other parallel-session users experience the same issue, and do existing UI controls suffice?
 - How does this differ from OPP-10's spatial agent status/ownership dashboard?
 
+## Related report-only evidence — STREAM-005 (Part 2 reference only)
+
+- **Observation:** OBS-506 reports xQc asking “wait how do you go back to main?” at `31:20`–`31:35` while navigating between projects, folders, and background agent panes. Part 2 explicitly proposes a lightweight session-switcher / dashboard launcher and tags it `(OPP-302)`.
+- **Part 3 discrepancy:** STREAM-005 Part 3 does not include OPP-302. Preserve the Part 2 reference and omission; do not create a Part 3 row or treat the source's five-video register as mapping this ID.
+- **Source classification / estimates (Gemini):** OBS-506 is `INFERRED`, with Low impact, Occasional frequency, and Low complexity. These labels apply to the report's navigation-switcher candidate, not as a revised estimate for OPP-302's existing wrong-chat/ownership problem.
+- **Scope/evidence status:** Audio claim per Gemini; no source, transcript, or client UI was independently checked. This is a navigation question and may be adjacent to the existing multi-session routing problem, but it does not show a wrong-chat send, forgotten ownership, misclick, or missing built-in session control. It is not counted as corroborating evidence for OPP-302's existing problem statement, and no frequency/classification/status change is made.
+- See the [STREAM-005 opportunity mapping](../../streams/STREAM-005-roblox-vibe-coding-5/opportunities.md) and [desk review](../../streams/STREAM-005-roblox-vibe-coding-5/analysis-review.md).
+
 ## Decision history
 
 | Date (UTC) | Status or decision | Rationale and evidence references |
