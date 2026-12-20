@@ -8,7 +8,7 @@
 - **Published (as supplied; not independently checked):** 2026-12-10
 - **Duration (as supplied; not independently checked):** 55:53 (`3,353` seconds)
 - **Analysis/import date (UTC):** 2026-12-18. The Gemini analysis date itself was not supplied.
-- **Analysis status:** ANALYSIS IMPORTED — AWAITING VALIDATION
+- **Analysis status:** PARTIAL — report imported and desk-audited; source verification pending (documented status vocabulary per research/README.md).
 - **Gemini model (if known):** Not stated in the supplied report
 
 ## Coverage report as stated by Gemini

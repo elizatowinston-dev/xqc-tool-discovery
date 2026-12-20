@@ -90,4 +90,4 @@ Use the templates in `templates/` and relative Markdown links between records. T
 
 ## STREAM-013 import
 
-[STREAM-013](streams/STREAM-013-xqc-video-17/README.md) imports the attached Video 17 report. The attachment/user label said STREAM-008, but that permanent ID is already assigned to Videos 10 and 11; the supplied URLs also differ from the report URL. Five new source IDs OPP-1701–OPP-1705 remain DISCOVERED / UNVALIDATED. See its desk review for source identity, scope and evidence limitations. No source footage was independently reviewed.
+[STREAM-013](streams/STREAM-013-xqc-video-17/README.md) imports the attached Video 17 report. The attachment/user label said STREAM-008, but that permanent ID is already assigned to Videos 10 and 11; the supplied URLs also differ from the report URL, and the canonical identity (`JkJC8FTo0NQ`) was confirmed by the Project Director on 2026-12-19 (see its metadata). Five new source IDs OPP-1701–OPP-1705 remain DISCOVERED / UNVALIDATED. See its desk review for source identity, scope and evidence limitations. No source footage was independently reviewed.

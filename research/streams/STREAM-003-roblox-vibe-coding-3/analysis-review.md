@@ -2,8 +2,8 @@
 
 > **Review boundary:** This is a desk audit of the supplied Gemini report, not a review of the source video. I did not watch the footage, inspect frames, or receive a separate transcript. Quotes, balances, UI states, gameplay defects, and coverage descriptions remain report-level claims. This review does not validate billing, demand, technical feasibility, or a product gap.
 
-- **Report title / video ID:** *xQc DRAINS OCEANS with his Vibe Coded Roblox Game #3* (`1ZkOhe8zYQw`), as supplied in Part 1.
-- **URL supplied outside the report:** `https://youtu.be/0uW7fX9J38Y?si=GdeMUnCG-xScZar4`; this ID is already used by STREAM-002. The report's own video ID differs. The correct source URL is unresolved; no URL was guessed or substituted.
+- **Canonical title / video ID:** *xQc DRAINS OCEANS with his Vibe Coded Roblox Game #3* (`1ZkOhe8zYQw`), confirmed by the Project Director on 2026-12-19 based on the original Gemini report.
+- **Canonical URL:** `https://www.youtube.com/watch?v=1ZkOhe8zYQw`. The URL supplied outside the report (`https://youtu.be/0uW7fX9J38Y?si=GdeMUnCG-xScZar4`) has the video ID `0uW7fX9J38Y`, which is recorded for STREAM-002, and is incorrect for STREAM-003; the identity conflict recorded at import is resolved.
 - **Review date:** 2026-12-18 (UTC).
 - **Archived report:** [gemini-raw-analysis.md](gemini-raw-analysis.md), transcribed from inline text. No separate attachment was available for byte-for-byte comparison.
 - **Status vocabulary:** “PARTIALLY SUPPORTED” means the report offers an internally plausible, timestamped account of a narrow event if accurate; it is not independent verification. “INFERRED” marks a product-gap or causal hypothesis. “REQUIRES VERIFICATION” marks a claim that cannot be assessed from the supplied report alone. No source event is accepted as verified evidence.
@@ -25,9 +25,9 @@ The report claims sparse visual sampling in four windows:
 
 The report says it did not frame-inspect `00:00`–`02:25`, `03:14`–`16:16`, `17:25`–`35:49`, `36:32`–`52:20`, or `53:04`–`01:01:45`. Those are long spans; most observation timestamps fall there or only partly overlap a sample window. Sparse frames also leave gaps inside each window, so they cannot establish a continuous UI state, performance trend, or interaction sequence. Calling a transcript “100%” does not convert transcript-only claims into visual evidence.
 
-### URL and identity conflict
+### URL and identity conflict (resolved)
 
-The task's Stream Information gives the STREAM-002 URL/video ID `0uW7fX9J38Y`; Part 1 of the supplied report identifies Video #3 as `1ZkOhe8zYQw`. No canonical URL matching the report's ID was supplied. This is a blocking provenance question for source verification and should be confirmed by the project director before anyone opens a video link as STREAM-003. The title, channel, publication date, and duration are report-supplied, not verified metadata. The report also states the same publication date as STREAM-002; that is not enough to resolve identity.
+At import, the task's Stream Information gave the STREAM-002 URL/video ID `0uW7fX9J38Y`, while Part 1 of the supplied report identifies Video #3 as `1ZkOhe8zYQw`. On 2026-12-19 the Project Director confirmed the report identity as canonical for STREAM-003: video ID `1ZkOhe8zYQw`, URL `https://www.youtube.com/watch?v=1ZkOhe8zYQw`, title *xQc DRAINS OCEANS with his Vibe Coded Roblox Game #3*, channel `xQc`, published 2026-12-10, duration `1:01:45`. The conflict is therefore closed for documentation purposes, and the STREAM-002 URL is not used anywhere for STREAM-003. The title, channel, publication date, and duration remain report-supplied values that have not been verified against source footage. The report also states the same publication date as STREAM-002; that coincidence does not affect the confirmed mapping.
 
 The report was pasted inline, with no separate attachment file. The archive preserves the supplied content as transcribed, but exact byte equivalence to a separate original cannot be established.
 
@@ -136,7 +136,7 @@ The three questions below reproduce the report's Part 5 in substance; all remain
 2. **Exact total bill across `#1`–`#3`:** The report says two balance snapshots were captured in #3, `$877.26` at `02:33` and `$617.53` at `16:17`; full invoice totals remain unknown. No invoice or balance was verified in this review.
 3. **Final Playtest Deadlock / Multi-Instance Feasibility:** Can the current Roblox Studio MCP reliably drive two isolated Studio instances (one building, one playtesting) to solve OPP-303 without manual intervention? The report says this requires current-spec review and testing.
 
-Separately, the STREAM-003 source URL/video-ID conflict must be resolved before footage verification.
+Separately, the STREAM-003 source URL/video-ID conflict recorded at import was resolved by the Project Director on 2026-12-19 (canonical source `1ZkOhe8zYQw`); independent footage verification of the confirmed source remains outstanding.
 
 ## Review disposition
 

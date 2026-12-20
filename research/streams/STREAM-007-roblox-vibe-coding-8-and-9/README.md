@@ -11,6 +11,7 @@ The original report is preserved byte-for-byte in [gemini-raw-analysis.md](gemin
 
 ## Records
 
+- [Metadata](metadata.md)
 - [Report-only findings](findings.md)
 - [Independent desk review](analysis-review.md)
 - [Opportunity mapping](opportunities.md)
