@@ -212,7 +212,7 @@ These principles are **[EST]** — each is traceable to an approved statement �
 | A three-valued verdict vocabulary and a machine-readable report | **[PROP]** |
 | A check-provider architecture with per-check isolation | **[PROP]** |
 | A policy/profile layer with declarative, non-executable configuration | **[PROP]** |
-| Initial implementation slice (which components/checks in, which out) and its provisional status relative to `PC-01.3` | **[PROP]** — requires `DD-01` and `DD-11` |
+| Initial implementation slice (which components/checks in, which out) and its provisional status relative to `PC-01.3` | **[PROP]** — requires `DD-01`; completion of `PC-01.3` additionally requires `DD-11` and `DD-06` |
 | Whether clients/editors expose open-project path, approved-folder lists or MCP routing health | **[UNRES]** — `UD-01`, `UD-03`, `UD-04` |
 | Whether an agent would honour a `target_engine` manifest | **[UNRES]** — `UD-05` |
 | Platform scope (Windows only vs Windows + macOS) | **[UNRES]** — `UD-09` |
@@ -868,7 +868,7 @@ The table records what the slice delivers component by component, and — for th
 
 **Completion criterion for `PC-01.3`, stated once.** `PC-01.3` is complete only when both legs operate on read facts: the editor's open-project path (`UD-01`, `CHK-07`) and the agent's actual write target (`UD-02`, `CHK-06` in its read form). Any single-legged or fully declared form is interim, is labelled interim, and does not satisfy the essential capability.
 
-**Provisional status.** The slice is conditional with respect to `PC-01.3` and proceeds only on that understanding. If `MS-1` shows either interface unavailable, `DD-11` decides whether `PC-01` proceeds as specified, proceeds with a documented partial capability the Director has explicitly approved, or stops (F5). Nothing in the slice pre-empts any of those outcomes, and the slice's existence is not evidence that any of them has been decided.
+**Provisional status.** The slice is conditional with respect to `PC-01.3` and proceeds only on that understanding. It may begin before `DD-11` is answered, because nothing in it depends on the interfaces `MS-1` investigates (G2, G3; starting conditions in I4.2); it may not be treated as a completed `PC-01` while the capability it is missing remains incomplete. If `MS-1` shows either interface unavailable, `DD-11` decides whether `PC-01` proceeds as specified, proceeds with a documented partial capability the Director has explicitly approved, or stops (F5). Nothing in the slice pre-empts any of those outcomes, and the slice's existence is not evidence that any of them has been decided.
 
 Initial-slice check inventory: `CHK-01`, `CHK-02`, `CHK-03` (limited), `CHK-04`, `CHK-05`, `CHK-06` (declaration comparison only — `UD-02` unresolved), `CHK-08`, `CHK-09`, `CHK-13`, `CHK-14`, `CHK-15`. Eleven checks: eight across the three components plus three self-integrity checks.
 
@@ -922,7 +922,7 @@ Enhancements are grouped by what must be true before they can start, not by desi
 
 ### F5. Capability-dependent paths and stop conditions if probes fail
 
-Because the essential capability `PC-01.3` depends on interfaces nobody has verified, the plan states in advance what happens if they do not exist. Two rules govern every row: the slice stays provisional until `DD-11` is answered, and no row authorises a reduced-scope product. This is not pessimism; it prevents a plan that quietly turns into a different product.
+Because the essential capability `PC-01.3` depends on interfaces nobody has verified, the plan states in advance what happens if they do not exist. Two rules govern every row: the slice stays provisional until `DD-11` is answered — it may begin before then, because no milestone in the interface-independent slice depends on these interfaces — and no row authorises a reduced-scope product. This is not pessimism; it prevents a plan that quietly turns into a different product.
 
 | Probe outcome | Effect on the product | Required action |
 |---|---|---|
@@ -970,7 +970,7 @@ Completion criteria are written as observable conditions that a reviewer can che
 #### `MS-0` — Decision resolution and authorisation
 
 - **Purpose:** convert proposals in this plan into decisions, and confirm that implementation is authorised at all.
-- **Work:** resolve `DD-01`…`DD-04`, `DD-09`; identify the separate implementation repository and the `PROJECT-NNN` record (`DD-12`); confirm that no untracked scope has entered the plan.
+- **Work:** resolve `DD-01`…`DD-04` and `DD-07`…`DD-09`; identify the separate implementation repository and the `PROJECT-NNN` record (`DD-12`); confirm that no untracked scope has entered the plan. `DD-05`, `DD-06` and `DD-11` are recorded as deferred to after `MS-1`, with the milestones they gate named.
 - **Entry condition:** this document reviewed by the Project Director.
 - **Completion criteria:** every decision in Section H7 is either resolved or explicitly deferred with a named owner and a stated consequence for the milestones it blocks; a written authorisation to begin `MS-1`/`MS-2` exists.
 - **If not met:** no build work begins. This is a hard gate, not a formality.
@@ -980,7 +980,7 @@ Completion criteria are written as observable conditions that a reviewer can che
 - **Purpose:** replace five unresolved interface assumptions with facts, before any capability depends on them.
 - **Work:** a documented, read-only investigation of what the supported clients and editors actually expose for: open-project path (`UD-01`), agent write target (`UD-02`), connector reachability (`UD-03`), approved-folder enumeration (`UD-04`), pre-run hook and exit-status handling (`UD-05`), and install detection depth (`CHK-03`). The deliverable is a written capability report with per-version evidence, not an implementation. Any executable probing beyond documentation reading requires its own approval, and produces no product code.
 - **Entry condition:** `MS-0` complete.
-- **Completion criteria:** for each of the six items, a documented finding of `available`, `unavailable` or `undetermined` with the source of that conclusion; an explicit Project Director decision under `DD-11` if any item is unavailable — the slice is never rescoped implicitly and `PC-01` is never redefined by the investigation; `DD-11` answered on the basis of the report.
+- **Completion criteria:** for each of the six items, a documented finding of `available`, `unavailable` or `undetermined` with the source of that conclusion; the report stated as the input to a `DD-11` decision, which is required before any capability-dependent work begins — the slice is never rescoped implicitly and `PC-01` is never redefined by the investigation.
 - **Note:** `MS-1` may run in parallel with `MS-2`, because the foundation depends on none of these interfaces.
 
 #### `MS-2` — Foundation: verdict, configuration and reporting spine
@@ -1120,7 +1120,7 @@ No delivery dates, durations, sprint counts, team sizes, budgets, cost estimates
 
 | ID | Risk | Why it is plausible (basis) | Mitigation in this plan | Residual |
 |---|---|---|---|---|
-| `RK-T1` | The agent's write target cannot be read from any client interface, so the essential path guard loses one side of its comparison | `OPP-1003`'s complexity note says only that both values "would need to be available"; never checked | `MS-1` investigation before commitment; interim declaration comparison explicitly labelled as not completing `PC-01.3`; `DD-11` scope reconsideration trigger | **High** — a positive probe result is not guaranteed |
+| `RK-T1` | The agent's write target cannot be read from any client interface, so the essential path guard loses one side of its comparison | `OPP-1003`'s complexity note says only that both values "would need to be available"; never checked | `MS-1` investigation before any capability-dependent commitment (the interface-independent slice may run in parallel); interim declaration comparison explicitly labelled as not completing `PC-01.3`; `DD-11` scope reconsideration trigger | **High** — a positive probe result is not guaranteed |
 | `RK-T2` | The editor's open-project path requires an editor plugin, which then becomes per-engine maintenance | Phase 5D records exposure as unresolved for both editor kinds | `MOD-11` isolation; `MS-11` gated on `MS-1`; cannot-verify fallback | Medium |
 | `RK-T3` | An agent ignores the target manifest, so the check verifies a declaration nobody honours | `OPP-1101`: "Would a manifest prevent the failure, or would the agent ignore it?" — untested | Output states declaration-consistency only; `SAF-04`; no enforcement claim | **High** — cannot be mitigated by PC-01 alone |
 | `RK-T4` | Connector health and folder enumeration do not exist as readable interfaces | `OPP-501` and `OPP-06` both record the interface question as unresolved | `PC-01.2` outside the initial slice; `MS-9`/`MS-10` gated | **High** for `PC-01.2`; no effect on the initial slice |
@@ -1273,7 +1273,7 @@ Readiness is assessed item by item rather than summarised as a single verdict, b
 | Implementation location | **Not ready** — no project record; research repo cannot host code | `DD-12` |
 | Distribution and integrity story | **Not ready** — required before release only | `DD-10`, `MS-12` |
 
-**Assessment.** This plan is complete as a plan and is ready for Project Director review. It is **not** ready for implementation, and does not claim to be: three substantive gates stand in front of any build work — authorisation (`DD-01`, `DD-12`), the technical decisions this plan refuses to take arbitrarily (`DD-04`, `DD-07`), and the capability facts that determine whether the essential half of `PC-01` is achievable at all (`MS-1`, then `DD-11`).
+**Assessment.** This plan is complete as a plan and is ready for Project Director review. It is **not** ready for implementation, and does not claim to be. The gates are graduated rather than uniform (I4): any implementation needs authorisation (`DD-01`) and an implementation location (`DD-12`); the interface-independent slice then needs only its own decisions (`DD-04`, `DD-07`, `DD-08`); and capability-dependent work — including completion of `PC-01.3` — needs the `MS-1` findings plus the `DD-06`/`DD-11` decisions. `MS-1` therefore runs alongside the slice rather than before it.
 
 Two different states must not be read as one. The **initial slice** is specified well enough to start: it delivers `PC-01.4` in full, `PC-01.1` in full for the named tooling set, and an interim subset of `PC-01.3`. **Completion of `PC-01.3`** is a separate matter and cannot be made ready by planning: it needs both external interfaces, the `MS-1` findings, a `DD-06` decision on integration approach and a `DD-11` decision on scope, and it is delivered only by `MS-11`. The honest reading of the research is that `PC-01.4` and `PC-01.1` are buildable now, while `PC-01.3` is buildable only as an interim declaration comparison until the editor and agent interfaces are shown to exist.
 
@@ -1281,18 +1281,40 @@ Authorising the slice is therefore **not** a decision to ship `PC-01` without it
 
 ### I4. Conditions to proceed
 
-Before any implementation begins, all of the following must be true:
+The conditions are **graduated**, not uniform. Interface-independent work and capability-dependent work have different prerequisites, and conflating them would require the capability investigation to finish before any work at all — which would contradict `MS-1` running in parallel with `MS-2` (G2) and `MS-2` depending only on `MS-0` (G3).
 
-1. The Project Director has resolved or explicitly deferred `DD-01`…`DD-04` and `DD-09`, and has authorised work in writing. The authorisation must state that the initial slice is **provisional with respect to `PC-01.3`** and that it does not reduce `PC-01`'s approved scope.
-2. A separate implementation repository exists and a `PROJECT-NNN` record links this plan to the six opportunity records (`DD-12`). Nothing is built in this research repository.
-3. The capability investigation (`MS-1`) has produced a written finding for `UD-01`…`UD-05`, and the Project Director has answered `DD-11` on the basis of it.
-4. The technology and surface decisions (`DD-07`, `DD-08`) are recorded, so that `MS-2` does not begin under an unstated assumption.
-5. The plan's exclusions (Section B4, Section F3) are restated in the authorisation, so that scope drift is a reviewable event rather than a matter of memory.
-6. Completion of `PC-01.3` is tracked as outstanding in the project record until `MS-11` closes it, so the capability cannot quietly disappear from the definition of done.
+#### I4.1 Prerequisites for any implementation at all
 
-If any of conditions 1–5 is missing, the correct outcome is to pause, not to begin under an assumption.
+Both must hold before any build work starts, interface-independent or otherwise:
 
-**If `UD-01` and `UD-02` both resolve negatively**, no build work proceeds beyond the slice already authorised, and the scope question returns to the Project Director for an explicit decision. A reduced-scope product is not built by default, `PC-01` is not silently redefined, and the outstanding `PC-01.3` completion item stays outstanding until that decision is recorded.
+1. **`MS-0` is complete**, meaning every decision in Section H7 is resolved or explicitly deferred with a named owner and a stated consequence for the milestones it blocks, and the Project Director has authorised work in writing. The authorisation must state that the initial slice is **provisional with respect to `PC-01.3`** and does not reduce `PC-01`'s approved scope.
+2. **A separate implementation repository exists** and a `PROJECT-NNN` record links this plan to the six opportunity records (`DD-12`). Nothing is built in this research repository.
+
+If either is missing, the correct outcome is to pause.
+
+#### I4.2 Conditions for starting the authorised, interface-independent slice
+
+Once I4.1 holds, the initial slice (`MS-2`…`MS-8`, including the interface-independent parts of `MS-3`, `MS-4` and `MS-5`) may begin as soon as the decisions its own work needs are recorded:
+
+3. The configuration and manifest authority decisions (`DD-04`) are recorded for `MS-3` and `MS-6`, and the technology and surface decisions (`DD-07`, `DD-08`) for `MS-2`, so that no build milestone begins under an unstated assumption.
+4. The plan's exclusions (Section B4, Section F3) are restated in the authorisation, so that scope drift is a reviewable event rather than a matter of memory.
+5. Completion of `PC-01.3` is tracked as outstanding in the project record from the start, so the capability cannot quietly disappear from the definition of done.
+
+**`MS-1` is not a prerequisite for this slice.** It may run in parallel with the authorised interface-independent work (G2), because no milestone in `MS-2`…`MS-8` depends on the client or editor interfaces `MS-1` investigates (G3). The slice proceeds while the investigation runs, and it remains provisional throughout (`F2`).
+
+#### I4.3 Conditions for capability-dependent work
+
+None of the following may start, or continue, before its own investigation finding and decision exist:
+
+6. **`MS-11`, which completes `PC-01.3`,** requires the `MS-1` findings for `UD-01` and `UD-02`, a `DD-06` decision on integration approach, and a `DD-11` decision on scope.
+7. **`MS-9`** requires the `MS-1` finding for `UD-03` and `DD-01` authorising `PC-01.2`; **`MS-10`** requires the `MS-1` finding for `UD-04`.
+8. **Any use of a connector or client-hook channel** (`UD-05`) requires the `MS-1` finding and a `DD-05` decision.
+
+**`PC-01.3` remains incomplete until the `MS-11` completion criteria are met exactly** — both legs reading facts, as stated once in F2. No slice milestone, no partial probe result and no accumulating code closes it early.
+
+#### I4.4 Stop rule on negative probe results
+
+If **both `UD-01` and `UD-02` resolve negatively**, the affected work stops at the boundary of I4.2: no capability-dependent work proceeds, the authorised slice is not extended in lieu of the missing capability, and the scope question returns to the Project Director for an explicit decision under `DD-11`. A reduced-scope product is not built by default, `PC-01` is not silently redefined, and the outstanding `PC-01.3` completion item stays outstanding until that decision is recorded.
 
 ### I5. Completion statement
 
