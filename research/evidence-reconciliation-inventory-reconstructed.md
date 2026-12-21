@@ -29,16 +29,15 @@
 
 ## Relationship reconciliation and pair-count audit
 
-Relationship labels were reconstructed from the canonical records’ related/overlap/cross-reference annotations and checked against the stream mapping documents and archived report context. Each pair is symmetrized, and the source-only OPP-604 label is normalized to its repository-mapped canonical record, OP-001. Related-only and possible-overlap wording remains intact in the underlying records; a pair does not imply equivalence.
+Relationship counting rule: for each canonical record, take its filename ID as the owner; on lines explicitly marked as related, overlap, cross-reference, duplicate, adjacent, or complementary, form undirected owner-to-ID pairs for the other opportunity labels on that line, then deduplicate. This counts annotated pair references, not duplicate findings or equivalence. The report-only source label OPP-604 is kept literal in the raw count and mapped to canonical OP-001 only for the normalized count.
 
-- Canonical record-annotated pairs before alias normalization and self-pair removal: **179**.
+- **What 179 means:** applying that rule to the canonical record annotations yields **179 unique raw undirected pair references before alias normalization and self-pair removal**. This literal set includes the noncanonical source-label pairs OP-001—OPP-604 and OPP-1205—OPP-604; 179 is an intermediate raw count, not a count of 179 distinct canonical-opportunity relationships.
 
-- Distinct normalized canonical ID pairs after alias normalization, self-pair removal, and symmetrization: **177**.
+- **Canonical normalization:** map OPP-604 to OP-001. The pair OPP-1205—OPP-604 then duplicates the already-recorded OP-001—OPP-1205 pair, reducing 179 to **178**; OP-001—OPP-604 becomes a self-pair and is excluded, leaving **177 distinct normalized canonical pairs**. These include only relationships that remain represented in the canonical record annotations after normalization.
 
-- The previously expected **185** was not reproduced under this normalized canonical-pair rule. Independent comparison showed five OP-006 ↔ OP-001/OP-002/OP-003/OP-004/OP-005 pairs present only in the incomplete inventory’s overlap column and not supported by OP-006’s canonical related field or the STREAM-009 mapping; these were not carried into the reconstructed relationship set. The other three-count reduction comes from normalizing the report-only OPP-604 label to OP-001: its references to OPP-804 and OPP-1205 each collapse onto an already-counted canonical pair, and its reference to OP-001 becomes a self-reference. None counts as an additional distinct relationship between two canonical opportunities. Thus the defensible normalized count is 177, not 185. This is a documentary-reference count only, not a duplicate count.
+- **Reconciliation with 185:** the incomplete inventory’s final-column references can be recounted as **185 raw undirected pairs**. Compared with the 179 canonical-annotation set, it has six additional raw pairs: five OP-006 links to OP-001/OP-002/OP-003/OP-004/OP-005, which are absent from OP-006’s canonical related field and the STREAM-009 mapping; and OPP-604—OPP-804, a report-label pair not separately represented in the canonical annotation set. Apply normalization and exclusions to that 185 set: **185 − 2 duplicate collapses − 1 self-pair removal − 5 unsupported OP-006 links = 177**. The two duplicate collapses are OPP-1205—OPP-604 → OP-001—OPP-1205 and OPP-604—OPP-804 → OP-001—OPP-804. Thus 185 is reproducible as the incomplete inventory’s raw count, while **177** is the normalized canonical-pair count. Neither count establishes duplication or equivalence.
 
 - The source-only OPP-604 label is mapped to OP-001 in repository records; it is not an additional canonical opportunity. Any other related ID that cannot be resolved to a canonical record is flagged as an alias/unsupported reference, not silently converted.
-
 
 ## Reconstructed opportunity inventory
 
