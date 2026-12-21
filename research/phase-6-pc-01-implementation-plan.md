@@ -18,7 +18,7 @@ Phase 5E consolidated 15 product concepts into an ordered portfolio and stated e
 
 > If the Project Director approved implementation of `PC-01`, what exactly would be built, in what order, with what boundaries, and which decisions must be taken first?
 
-This document therefore defines product purpose, users and workflows, functional and non-functional requirements, safety behaviour, a conceptual architecture, an MVP cut, milestones, risks and a decision register. It is deliberately written so that the Project Director can approve, amend or reject the plan **before** any code exists.
+This document therefore defines product purpose, users and workflows, functional and non-functional requirements, safety behaviour, a conceptual architecture, an initial implementation slice (Section F), milestones, risks and a decision register. It is deliberately written so that the Project Director can approve, amend or reject the plan **before** any code exists.
 
 What this document does **not** do:
 
@@ -131,7 +131,7 @@ The six documented failure moments that define the problem — and therefore the
 
 **[EST]** Phase 5C records the honest shape of this evidence: a high-impact but narrow-evidence tip (two single episodes) above a broad, moderate tail. Planning must not smooth that into "frequently observed across users".
 
-**[EST]** Phase 5C also records where the difficulty actually lies: *"The significant complexity is not algorithmic but integration surface: each check depends on a different client/editor/OS capability."* This single observation drives the architecture (Section E) and the MVP cut (Section F) more than any other input.
+**[EST]** Phase 5C also records where the difficulty actually lies: *"The significant complexity is not algorithmic but integration surface: each check depends on a different client/editor/OS capability."* This single observation drives the architecture (Section E) and the slice definition (Section F) more than any other input.
 
 ### B2. Target users and intended usage scenarios — limited to what the research supports
 
@@ -212,7 +212,7 @@ These principles are **[EST]** — each is traceable to an approved statement �
 | A three-valued verdict vocabulary and a machine-readable report | **[PROP]** |
 | A check-provider architecture with per-check isolation | **[PROP]** |
 | A policy/profile layer with declarative, non-executable configuration | **[PROP]** |
-| MVP cut (which components/checks in, which out) | **[PROP]** — requires `DD-01` |
+| Initial implementation slice (which components/checks in, which out) and its provisional status relative to `PC-01.3` | **[PROP]** — requires `DD-01` and `DD-11` |
 | Whether clients/editors expose open-project path, approved-folder lists or MCP routing health | **[UNRES]** — `UD-01`, `UD-03`, `UD-04` |
 | Whether an agent would honour a `target_engine` manifest | **[UNRES]** — `UD-05` |
 | Platform scope (Windows only vs Windows + macOS) | **[UNRES]** — `UD-09` |
@@ -254,7 +254,7 @@ Eight workflows cover every documented moment and every in-scope component. Each
 - **Output:** a match verdict naming both paths, or an explicit "cannot verify" with the reason.
 - **Blocking points:** divergence (default block — see `CFG-04`), or a policy-defined block threshold.
 - **Substrate:** workspace root (**available**, from WF-1); agent write target (**[UNRES]** `UD-02`); editor open-project path (**[UNRES]** `UD-01`).
-- **Degradation [PROP]:** if the editor path is unavailable, the check compares *declared* targets and reports the editor leg as cannot-verify. It must not silently pass, and it must not claim to have checked the editor.
+- **Degradation [PROP]:** if the editor path is unavailable, the check compares *declared* targets and reports the editor leg as cannot-verify. It must not silently pass, and it must not claim to have checked the editor. This degraded form is interim: it does not complete `PC-01.3` (completion criterion in F2).
 
 #### WF-4 — Target-lock declaration and verification (`PC-01.4`)
 
@@ -284,7 +284,7 @@ Eight workflows cover every documented moment and every in-scope component. Each
 - **Output:** a connector section with reachability, folder list (or cannot-verify), and mismatch findings.
 - **Blocking points:** policy-defined (default: warn, not block, until reachability semantics are verified).
 - **Substrate:** MCP health/reachability API (**[UNRES]** `UD-03`); approved-folder enumeration (**[UNRES]** `UD-04` — `OPP-06` records that the documentation reviewed did **not** establish whether a client can enumerate approved paths); fallback/tool-routing signal (**[UNRES]**).
-- **Conditional status:** this is the least verifiable component. Phase 5C already flags that a check "could not distinguish unavailable MCP from intentional tool selection" and that `OPP-501` does not establish that these calls exist. The plan therefore places `PC-01.2` outside the MVP (Section F).
+- **Conditional status:** this is the least verifiable component. Phase 5C already flags that a check "could not distinguish unavailable MCP from intentional tool selection" and that `OPP-501` does not establish that these calls exist. The plan therefore places `PC-01.2` outside the initial slice (Section F).
 
 #### WF-7 — Read the report and act on it
 
@@ -489,7 +489,7 @@ These are requirements on the tool itself. Adversarial protection *of the agent*
 | Error handling (`FR-ERR`) | 7 | 1 | 0 | 0 | `FR-ERR-01`…`08` |
 | Security of the tool (`SEC`) | 9 | 0 | 0 | 1 | `SEC-01`…`10` |
 
-The distribution is itself a planning finding: the MVP carries a large share of its weight in *verdict, configuration and reporting integrity* rather than in any single check. That is consistent with Phase 5C's "integration surface, not algorithmic complexity" observation, and it is why the milestone order in Section G builds the reporting and verdict spine before adding third and fourth checks.
+The distribution is itself a planning finding: the initial slice carries a large share of its weight in *verdict, configuration and reporting integrity* rather than in any single check. That is consistent with Phase 5C's "integration surface, not algorithmic complexity" observation, and it is why the milestone order in Section G builds the reporting and verdict spine before adding third and fourth checks.
 
 ---
 
@@ -681,7 +681,7 @@ Proposed providers and their checks:
 
 - **Must:** be individually optional; report unavailability as `CANNOT_VERIFY` with the adapter named; isolate all client/engine version knowledge (`NFR-13`).
 - **Must not:** exist as a hard dependency of the core; execute anything a client or editor returns (`SEC-04`); automate a UI (`SEC-10`).
-- **Boundary:** this module is where the entire `UD-01`, `UD-03`, `UD-04` risk is concentrated. Its absence must degrade the product to a smaller honest product, not break it.
+- **Boundary:** this module is where the entire `UD-01`, `UD-03`, `UD-04` risk is concentrated. Its absence must not break the core, and it must not silently shrink the product either: while it is absent, the affected capability is reported as interim or cannot-verify, and any decision to ship without it belongs to the Project Director (`DD-11`), not to this module's availability.
 
 #### `MOD-12` Packaging and distribution (post-MVP)
 
@@ -706,7 +706,7 @@ The check catalogue, with the substrate each depends on and therefore the risk e
 | `CHK-03` | Supported client/engine installation detection | Documented install locations | Partly available; version-dependent | Yes, limited |
 | `CHK-04` | Workspace identity resolution and validation | Filesystem metadata | Available | Yes |
 | `CHK-05` | Repository identification and read-only git state | git binary | Available when git present | Yes |
-| `CHK-06` | Declared target versus agent write target | Configuration-declared values | Partly: source of the write target is **unresolved** (`UD-02`) | Yes (declared-vs-declared) |
+| `CHK-06` | Declared target versus agent write target | Configuration-declared values | Partly: source of the write target is **unresolved** (`UD-02`) | Yes — declaration comparison only; does not complete `PC-01.3` |
 | `CHK-07` | Editor-open path versus workspace | Editor integration | **Unresolved** (`UD-01`) | No — `MS-11` |
 | `CHK-08` | Manifest presence and schema validity | Manifest file | Available | Yes |
 | `CHK-09` | Pinned target versus declared session target | Manifest + session declaration | Available as declaration comparison | Yes |
@@ -717,7 +717,7 @@ The check catalogue, with the substrate each depends on and therefore the risk e
 | `CHK-14` | Configuration validity and effective-config echo | Configuration | Available | Yes |
 | `CHK-15` | Manifest/policy version compatibility | Configuration | Available | Yes |
 
-Three observations follow and are load-bearing for the MVP cut:
+Three observations follow and are load-bearing for the initial slice:
 
 - Five of the fifteen checks depend on an unresolved external interface (`CHK-06` partly, `CHK-07`, `CHK-10`, `CHK-11`, `CHK-12`). The plan does not pretend otherwise.
 - The two **essential** capabilities are unevenly exposed. `PC-01.4` (`CHK-08`/`09`) needs only a file the product itself defines, and is therefore fully implementable. `PC-01.3` (`CHK-06`/`07`) needs the *other* side of the comparison — the agent's write target and the editor's open path — and that is precisely where the exposure question bites.
@@ -826,39 +826,65 @@ These are the decisions this plan deliberately does **not** take, with the infor
 
 ## F. MVP definition and exclusions
 
-### F1. MVP principle
+### F1. MVP principle: an initial slice, not a scope decision
 
-The MVP must satisfy three conditions simultaneously:
+In this document, **MVP** means the *initial implementation slice*: the first body of work that can be built and accepted without depending on unverified external interfaces. It is a work-ordering device. It is **not** a statement of approved product scope, and it does not redefine `PC-01`.
 
-1. **It must contain the essential capabilities.** Phase 5C identifies `OPP-1003` and `OPP-1101` as the only essential content and names `PC-01.3` and `PC-01.4` as the natural first slices. An MVP that omits both would not be PC-01.
-2. **It must not depend on an unproven external interface to be useful.** Phase 5C's own analysis says the complexity is integration surface, and Phase 5D says that if exposure proves impossible the *scope* needs reconsideration. An MVP built on unproven interfaces would be a bet, not a slice.
-3. **It must be honest about what it does not check.** The product's justification is that it fails loudly instead of silently; an MVP that silently omits two of four components would contradict its own premise.
+Three things are kept distinct throughout Sections F, G and I, because conflating them is the one way this plan could quietly become a different product:
 
-The cut below follows from those three conditions, not from effort estimates or delivery preference.
+| # | What it is | Status |
+|---|---|---|
+| 1 | **Initial buildable implementation slice** — the work that can proceed now | Technically buildable, subject to `DD-01`. **Provisional** with respect to `PC-01.3`. |
+| 2 | **Completion of the essential `PC-01.3` path guard** — the capability as documented in Section B3 | **Outstanding.** Requires both `UD-01` (editor-open path) and `UD-02` (agent write target) to be readable; delivered by `MS-11` under `DD-06`/`DD-11`, not by the slice. |
+| 3 | **Technical investigation (`MS-1`)** — the read-only work that determines whether item 2 is achievable | Required before item 2 can be planned; produces a written capability report and triggers `DD-11`. |
 
-### F2. MVP capability set
+The slice must satisfy four conditions simultaneously:
 
-| Capability | MVP status | What the MVP actually delivers | What it explicitly does not |
+1. **It must not weaken or redefine the approved product scope.** All four components remain in scope, and `PC-01.3` and `PC-01.4` remain essential (`[EST]`, Section B3). Phase 5C identifies `OPP-1003` and `OPP-1101` as the only essential content. A slice selects work; it never reclassifies a capability.
+2. **It must not depend on an unproven external interface for the value it claims.** Phase 5C's own analysis says the complexity is integration surface, and Phase 5D says that if exposure proves impossible the *scope* needs reconsideration. Building the whole product on unverified interfaces would be a bet; building the parts that need none is a slice.
+3. **It must contain at least one essential capability in full.** `PC-01.4` is delivered completely, which is what makes this a `PC-01` slice rather than an unrelated diagnostic tool.
+4. **It must be honest about what it does not deliver, and provisional about what it defers.** The slice delivers an *interim subset* of `PC-01.3` and must say so everywhere the subset appears. An unqualified "pass" from that subset would contradict the product's own premise.
+
+Two consequences follow, and both bind the rest of this document:
+
+- **The slice is `PC-01`'s first slice, not `PC-01`.** Where F2 says the slice delivers an interim subset of `PC-01.3`, it means exactly that and nothing more. A comparison between two user declarations is **not** equivalent to the editor-to-agent path guard, must never be presented as equivalent, and does not complete the capability (F2, F5).
+- **The slice's existence does not imply approval of a reduced product scope.** It implies only that this work can start. Whether `PC-01` may ship without the completed guard is a decision the Project Director has not taken, and this plan does not propose it; F5 states what happens if the interfaces prove unavailable.
+
+The cut below follows from those conditions, not from effort estimates or delivery preference.
+
+### F2. Initial implementation slice — capability status
+
+The table records what the slice delivers component by component, and — for the essential capability it does not complete — exactly what remains outstanding. No cell in this table changes a component's classification.
+
+| Capability | Status in the initial slice | What the slice delivers | What remains outstanding |
 |---|---|---|---|
-| `PC-01.4` Target lock | **Complete** | Manifest presence, schema validity, version compatibility, pinned target versus the session's declared target, with a blocking verdict on mismatch and a clear cannot-verify on any leg it cannot read | Any guarantee that an agent honours the pin (`RK-T3`); any detection of what the agent is actually building |
-| `PC-01.3` Path guard | **Partial — the honest maximum** | Workspace identity, repository identification, read-only git state, and comparison of the declared workspace against the declared agent write target, with blocking on verified divergence | Comparison against the editor's *open* project, which requires `UD-01`; any claim that the editor leg was checked when it was not |
-| `PC-01.1` Environment readiness | **Complete for the named tooling set** | `git`, shell/`bash`, `PATH` resolution, Node, Python: presence, resolved path, version, advisory remediation; client/engine detection limited to documented locations | Installing, repairing or reconfiguring anything; breadth beyond the named set |
-| `PC-01.2` Connector health and folders | **Deferred to post-MVP** | Nothing in the MVP | Everything: no reachability probe, no folder enumeration, no fallback inference |
-| Shared spine | **Complete** | Deterministic verdict vocabulary and exit statuses, configuration validation with a non-exemptible core, scope confinement, human and machine reports, per-check isolation and timeouts, self-confinement audit | Enforcement of an agent's behaviour; any resident service; any network access |
+| `PC-01.4` Target lock | **Delivered in full** (subject to `RK-T3`) | Manifest presence, schema validity, version compatibility, pinned target versus the session's declared target, with a blocking verdict on mismatch and a clear cannot-verify on any leg it cannot read | Nothing inside the capability's own scope. Agent compliance with the pin is not verifiable by `PC-01` at all (`RK-T3`) — a product limit, not slice debt |
+| `PC-01.3` Path guard | **Interim subset only — `PC-01.3` is not completed** | Workspace identity, repository identification, read-only git state, and a comparison of the declared workspace against the declared agent write target, blocking on a verified contradiction between those two declarations | The editor-to-agent path guard itself: reading the editor's open project (`UD-01`, `CHK-07`) and reading the agent's actual write target instead of a declaration (`UD-02`). Completion requires **both**, and is delivered by `MS-11`, not by this slice |
+| `PC-01.1` Environment readiness | **Delivered for the named tooling set** | `git`, shell/`bash`, `PATH` resolution, Node, Python: presence, resolved path, version, advisory remediation; client/engine detection limited to documented locations | Installing, repairing or reconfiguring anything; breadth beyond the named set |
+| `PC-01.2` Connector health and folders | **Not started in the slice** | Nothing | Everything: no reachability probe, no folder enumeration, no fallback inference |
+| Shared spine | **Delivered** | Deterministic verdict vocabulary and exit statuses, configuration validation with a non-exemptible core, scope confinement, human and machine reports, per-check isolation and timeouts, self-confinement audit | Enforcement of an agent's behaviour; any resident service; any network access |
 
-MVP check inventory: `CHK-01`, `CHK-02`, `CHK-03` (limited), `CHK-04`, `CHK-05`, `CHK-06` (declared-vs-declared), `CHK-08`, `CHK-09`, `CHK-13`, `CHK-14`, `CHK-15`. Ten checks across three components plus the self-integrity set.
+**Declaration-versus-declaration is not the path guard.** The subset that `PC-01.3` receives here compares two values the *user* declared: the workspace root and the intended agent write target. It cannot detect the documented `OPP-1003` failure on its own — if the editor is open on one project while the user declares a target that matches the declaration, the check passes while the agent writes elsewhere. Its value is narrower and must be described that way: it catches a contradiction between the user's own declarations, and it establishes the workspace identity the completed guard will depend on. Describing it as the workspace path guard, or presenting its pass as evidence that the editor-to-agent path was checked, is prohibited by `SAF-03`/`SAF-04` and is `RK-T1` realised.
 
-**Why `PC-01.2` is out of the MVP, stated as a planning judgement rather than a ranking.** Three independent reasons converge: (a) its mechanism is the least verified of the four (`OPP-501` says the report does not establish that the client exposes the calls, or that a check could distinguish unreachable from intentionally unselected; `OPP-06` says the documentation reviewed does not establish folder enumeration); (b) its default verdict would have to be warning-only until reachability semantics are proven, which means it cannot block and therefore adds information without adding protection; (c) `OPP-501` is the lowest-ranked member of the concept (49/100, Low band, rank 48) and Phase 5C classifies it as supporting. This is a proposal requiring `DD-01`; the alternative (a four-component MVP gated on `MS-1`) is stated in F5.
+**Completion criterion for `PC-01.3`, stated once.** `PC-01.3` is complete only when both legs operate on read facts: the editor's open-project path (`UD-01`, `CHK-07`) and the agent's actual write target (`UD-02`, `CHK-06` in its read form). Any single-legged or fully declared form is interim, is labelled interim, and does not satisfy the essential capability.
 
-### F3. Features explicitly excluded from the MVP
+**Provisional status.** The slice is conditional with respect to `PC-01.3` and proceeds only on that understanding. If `MS-1` shows either interface unavailable, `DD-11` decides whether `PC-01` proceeds as specified, proceeds with a documented partial capability the Director has explicitly approved, or stops (F5). Nothing in the slice pre-empts any of those outcomes, and the slice's existence is not evidence that any of them has been decided.
 
-**Excluded from the MVP but inside the product's approved scope (post-MVP work):**
+Initial-slice check inventory: `CHK-01`, `CHK-02`, `CHK-03` (limited), `CHK-04`, `CHK-05`, `CHK-06` (declaration comparison only — `UD-02` unresolved), `CHK-08`, `CHK-09`, `CHK-13`, `CHK-14`, `CHK-15`. Eleven checks: eight across the three components plus three self-integrity checks.
+
+**Why `PC-01.2` is not in the slice, stated as a planning judgement rather than a ranking.** Three independent reasons converge: (a) its mechanism is the least verified of the four (`OPP-501` says the report does not establish that the client exposes the calls, or that a check could distinguish unreachable from intentionally unselected; `OPP-06` says the documentation reviewed does not establish folder enumeration); (b) its default verdict would have to be warning-only until reachability semantics are proven, which means it cannot block and therefore adds information without adding protection; (c) `OPP-501` is the lowest-ranked member of the concept (49/100, Low band, rank 48) and Phase 5C classifies it as supporting. This is a proposal requiring `DD-01`; the alternative (a four-component slice gated on `MS-1`) is stated in F5.
+
+### F3. Features explicitly excluded from the initial slice
+
+Deferral here is work ordering, not a reduction of the approved product scope: every capability below remains inside `PC-01`, and the two essential components remain essential.
+
+**Excluded from the initial slice but inside the product's approved scope (post-MVP work):**
 
 | Feature | Why deferred | Where it lives |
 |---|---|---|
 | Connector reachability probe (`FR-CON-01`…`03`, `07`) | Unverified mechanism; warning-only value | `MS-9` |
 | Approved upload-folder enumeration and mapping (`FR-CON-04`, `05`) | Unverified enumeration; `OPP-06` documentation gap | `MS-10` |
-| Editor-open-path comparison (`FR-TGT-04`, `05`) | Requires an editor adapter (`UD-01`) | `MS-11` |
+| Editor-open-path comparison (`FR-TGT-04`, `05`) | The outstanding half of an essential capability; needs an editor adapter (`UD-01`) and `MS-1` evidence | `MS-11` (completes `PC-01.3`) |
 | Deeper client/engine detection (`FR-ENV-04` beyond documented locations) | Version-dependent and maintenance-heavy | `MS-11` |
 | Scoped exemptions with expiry (`CFG-05`) | Only meaningful once severities are stable in use | Post-MVP, after `MS-6` |
 | Report redaction for sharing (`RPT-06`) | Useful, not protective | Post-MVP |
@@ -888,26 +914,30 @@ Enhancements are grouped by what must be true before they can start, not by desi
 |---|---|---|
 | Connector reachability (warning-class) | `UD-03` proven | Enters policy as warning-only until semantics verified |
 | Folder enumeration and mapping | `UD-04` proven | Cannot be inferred; must be enumerated or reported as unavailable |
-| Editor-open-path comparison | `UD-01` proven + `MOD-11` | Completes `PC-01.3` to its documented form |
+| Editor-open-path comparison, with a readable agent write target | `UD-01` **and** `UD-02` proven + `MOD-11` | Completes `PC-01.3` to its documented form; until both are proven, the slice's comparison stays interim and is labelled so |
 | Shared pre-run hook (`I-2`) | `UD-05` proven + `PC-02` decision | Remains an optional hypothesis; not a PC-01 deliverable |
 | Machine-consumable result consumed by other tooling | MVP result schema stable | No cross-product commitment is created |
 | Second platform | `DD-03` | Adapter work, not a rewrite, if `MOD-10` is honest |
 | Broader prerequisite catalogue | A documented need per addition | The named set is the approved set (`FR-ENV-03`) |
 
-### F5. Degradation paths if capability probes fail
+### F5. Capability-dependent paths and stop conditions if probes fail
 
-Because the essential capability `PC-01.3` depends on interfaces nobody has verified, the plan states in advance what happens if they do not exist. This is not pessimism; it prevents a plan that quietly turns into a different product.
+Because the essential capability `PC-01.3` depends on interfaces nobody has verified, the plan states in advance what happens if they do not exist. Two rules govern every row: the slice stays provisional until `DD-11` is answered, and no row authorises a reduced-scope product. This is not pessimism; it prevents a plan that quietly turns into a different product.
 
 | Probe outcome | Effect on the product | Required action |
 |---|---|---|
-| Editor path unavailable (`UD-01` negative), agent write target available (`UD-02` positive) | `PC-01.3` works in declared-versus-actual form; the editor leg is permanently `CANNOT_VERIFY` and is labelled as such | Proceed; document the boundary; `DD-06` confirms |
-| Agent write target unavailable (`UD-02` negative), editor path available | `PC-01.3` compares the editor's open project against the *user-declared* target — weaker, but still catches the "I opened one project, I declared another" class | Proceed with reduced claim; `DD-06` confirms |
-| Both unavailable | `PC-01.3` collapses to "the user's own two declarations agree", which is not the documented failure. The essential half of PC-01 is then not deliverable | **Stop and refer to the Project Director.** Phase 5D: if exposure proves impossible, the affected concept's *scope* needs reconsideration in a later phase. `DD-11` is the decision point |
+| Editor path unavailable (`UD-01` negative), agent write target available (`UD-02` positive) | The slice can compare the declared workspace against a **read** agent write target. That is substantive, but it is still not the documented guard: the editor leg stays unread and permanently `CANNOT_VERIFY` | Provisional continuation only with explicit `DD-06`/`DD-11` authorisation; label the editor leg cannot-verify; `PC-01.3` remains incomplete |
+| Agent write target unavailable (`UD-02` negative), editor path available | The slice can compare the editor's open project against the *user-declared* target. Meaningfully different from a pure declaration comparison, but still not the documented guard, because the agent side is declared rather than read | Provisional continuation only with explicit `DD-06`/`DD-11` authorisation; `PC-01.3` remains incomplete |
+| **Both unavailable** | The path comparison collapses to "the user's own two declarations agree", which is not the documented failure and cannot be presented as a path guard. The essential half of `PC-01` is then not deliverable | **Stop and return to the Project Director.** Phase 5D: if exposure proves impossible, the affected concept's *scope* needs reconsideration in a later phase. `DD-11` is the decision point. No reduced-scope product is authorised in advance, and this plan does not redefine `PC-01` |
 | Connector interfaces unavailable (`UD-03`, `UD-04` negative) | `PC-01.2` is not buildable as specified; it remains unimplemented, not faked | Report as unimplemented; do not substitute inference |
-| Hook unavailable (`UD-05` negative) | Enforcement remains human/wrapper-mediated; product still useful | `SAF-04` wording already prevents overclaiming |
-| Several of the above | PC-01 reduces to `PC-01.4` + `PC-01.1` + a declaration-consistency checker | Requires `DD-11` before any further build work |
+| Hook unavailable (`UD-05` negative) | Enforcement remains human/wrapper-mediated; the product is still useful | `SAF-04` wording already prevents overclaiming |
+| Several of the above, including both path interfaces | `PC-01` would consist of `PC-01.4`, `PC-01.1` and a declaration-consistency check | **Only by explicit Project Director decision.** This plan does not propose that outcome, does not authorise it, and never treats it as equivalent to `PC-01` |
 
-The last row is the case the Project Director most needs to see before approving implementation: an MVP built on this plan can legitimately end up being a target-lock and readiness checker with a path-consistency check, rather than an editor-to-agent path guard. That is a scope question for the Director, not something a milestone schedule should decide silently.
+**Completion of `PC-01.3` is not one of the outcomes the slice can deliver by finishing.** It is delivered only by `MS-11`, and only when both interfaces have been shown to exist (`UD-01`, `UD-02`) and the Director has answered `DD-11` and `DD-06`. Any row above that allows work to continue keeps `PC-01.3` explicitly incomplete.
+
+**None of these rows converts a failed probe into an approved smaller product.** The first two rows keep `PC-01.3` incomplete and say so in the output; the third row is a stop; the last row is a decision reserved to the Project Director. A milestone schedule, an implementation team or an accumulating codebase must not be allowed to make that decision implicitly.
+
+**The condition the Project Director most needs to see before authorising work:** an initial slice built on this plan can deliver `PC-01.4` and `PC-01.1` in full while `PC-01.3` remains incomplete for as long as the interfaces stay unreadable. That is a scope question, not a scheduling one, and it is answered by `DD-11` after `MS-1` — never by the slice's own momentum.
 
 ---
 
@@ -923,7 +953,7 @@ Twelve milestones: one decision gate, one investigation, seven MVP build milesto
 | `MS-1` | Capability investigation (read-only) | Investigation | `MS-9`, `MS-10`, `MS-11`; informs `DD-06`, `DD-11` |
 | `MS-2` | Foundation: verdict, configuration and reporting spine | Build | Everything in the MVP |
 | `MS-3` | Target-lock capability (`PC-01.4`) | Build | `MS-4` |
-| `MS-4` | Workspace identity and path guard (`PC-01.3`) | Build | `MS-6` |
+| `MS-4` | Workspace identity and interim path comparison (`PC-01.3` interim) | Build | `MS-6` |
 | `MS-5` | Environment and dependency readiness (`PC-01.1`) | Build | `MS-6` |
 | `MS-6` | Policy, severity and blocking hardening | Build | `MS-7` |
 | `MS-7` | Reporting, error handling and user-facing quality | Build | `MS-8` |
@@ -950,7 +980,7 @@ Completion criteria are written as observable conditions that a reviewer can che
 - **Purpose:** replace five unresolved interface assumptions with facts, before any capability depends on them.
 - **Work:** a documented, read-only investigation of what the supported clients and editors actually expose for: open-project path (`UD-01`), agent write target (`UD-02`), connector reachability (`UD-03`), approved-folder enumeration (`UD-04`), pre-run hook and exit-status handling (`UD-05`), and install detection depth (`CHK-03`). The deliverable is a written capability report with per-version evidence, not an implementation. Any executable probing beyond documentation reading requires its own approval, and produces no product code.
 - **Entry condition:** `MS-0` complete.
-- **Completion criteria:** for each of the six items, a documented finding of `available`, `unavailable` or `undetermined` with the source of that conclusion; a revised MVP cut if any item is unavailable; `DD-11` answered by the Project Director on the basis of the report.
+- **Completion criteria:** for each of the six items, a documented finding of `available`, `unavailable` or `undetermined` with the source of that conclusion; an explicit Project Director decision under `DD-11` if any item is unavailable — the slice is never rescoped implicitly and `PC-01` is never redefined by the investigation; `DD-11` answered on the basis of the report.
 - **Note:** `MS-1` may run in parallel with `MS-2`, because the foundation depends on none of these interfaces.
 
 #### `MS-2` — Foundation: verdict, configuration and reporting spine
@@ -967,12 +997,12 @@ Completion criteria are written as observable conditions that a reviewer can che
 - **Requirements delivered:** `CFG-08`; `CFG-10` complete for the manifest; `FR-ERR-08` for manifest conditions.
 - **Completion criteria:** (a) a missing manifest produces the documented finding class for the configured policy, with a message naming the expected location; (b) a manifest with an unknown schema version blocks with a specific message; (c) a pinned target that matches the session declaration passes; (d) a pinned target that differs from the session declaration blocks and names both values; (e) a manifest whose target cannot be compared reports cannot-verify rather than pass; (f) fixture tests cover each of the above without any real engine installed.
 
-#### `MS-4` — Workspace identity and path guard (`PC-01.3`, partial by design)
+#### `MS-4` — Workspace identity and interim path comparison (`PC-01.3` interim)
 
-- **Purpose:** deliver the second essential capability in the strongest honest form available before `MS-11`.
+- **Purpose:** deliver the workspace-identity and declaration-comparison work that the completed path guard will depend on, in the strongest honest interim form available before `MS-11`. `MS-4` does **not** complete `PC-01.3`; it makes the essential capability's substrate real while the interfaces remain unverified.
 - **Work:** `MOD-03`, `MOD-04` complete; `MOD-05.3` (`CHK-04`, `CHK-05`, `CHK-06`); canonicalisation and containment in `MOD-10`.
 - **Requirements delivered:** `FR-WS-01`…`05`; `FR-GIT-01`, `02`; `FR-TGT-01`…`03`; `CFG-09`; `NFR-08`.
-- **Completion criteria:** (a) case-only, separator-only and trailing-separator-only differences do **not** produce a mismatch; (b) a genuine directory difference produces a blocking finding naming both canonical paths and the consequence; (c) a junction or symlink escaping the declared root produces a blocking scope finding; (d) a workspace outside any repository is handled as a normal state, not an error; (e) an absent `git` binary produces a specific readiness finding while the rest of the run continues; (f) `CHK-13` self-audit confirms every path read during these checks was inside the declared scope; (g) the editor leg is reported as cannot-verify with the reason `UD-01` names, and the report does not claim otherwise.
+- **Completion criteria:** (a) case-only, separator-only and trailing-separator-only differences do **not** produce a mismatch; (b) a genuine directory difference produces a blocking finding naming both canonical paths and the consequence; (c) a junction or symlink escaping the declared root produces a blocking scope finding; (d) a workspace outside any repository is handled as a normal state, not an error; (e) an absent `git` binary produces a specific readiness finding while the rest of the run continues; (f) `CHK-13` self-audit confirms every path read during these checks was inside the declared scope; (g) the editor leg is reported as cannot-verify with the reason `UD-01` names, and the report does not claim otherwise; (h) the output and documentation label the comparison interim and state that `PC-01.3` is not completed by this milestone.
 
 #### `MS-5` — Environment and dependency readiness (`PC-01.1`)
 
@@ -997,9 +1027,9 @@ Completion criteria are written as observable conditions that a reviewer can che
 
 #### `MS-8` — MVP acceptance and hardening
 
-- **Purpose:** verify the MVP as a whole, including that it has not drifted into scope it excluded.
+- **Purpose:** verify the initial slice as a whole, including that it has not drifted into scope it excluded and that it does not claim capabilities it has not completed.
 - **Work:** full test pass, determinism audit, no-write/no-network audit, documentation set, and a scope audit against Section B4.
-- **Completion criteria:** (a) the full test suite passes, including negative safety tests; (b) the no-write and no-network audits pass on a clean machine; (c) determinism is demonstrated by repeated runs on identical inputs; (d) all documentation ships with the behaviour (`NFR-11`); (e) the scope audit finds zero implemented items from the exclusion list; (f) an acceptance review against Section I3 is signed off by the Project Director.
+- **Completion criteria:** (a) the full test suite passes, including negative safety tests; (b) the no-write and no-network audits pass on a clean machine; (c) determinism is demonstrated by repeated runs on identical inputs; (d) all documentation ships with the behaviour (`NFR-11`); (e) the scope audit finds zero implemented items from the exclusion list; (f) acceptance records that `PC-01.3` remains incomplete and that the slice is provisional with respect to it; (g) an acceptance review against Section I3 is signed off by the Project Director.
 
 #### `MS-9` — Connector reachability (post-MVP)
 
@@ -1014,7 +1044,7 @@ Completion criteria are written as observable conditions that a reviewer can che
 #### `MS-11` — Editor and client adapters, completing `PC-01.3` (post-MVP)
 
 - **Entry condition:** `MS-1` records `UD-01`/`UD-02` as available and `DD-06` confirms the approach.
-- **Completion criteria:** the editor-open path is read for each supported editor version; divergence between editor project and agent write target produces the documented blocking finding; an unsupported editor version degrades to cannot-verify with the version stated; adapter knowledge is isolated such that a version change touches one adapter.
+- **Completion criteria:** the editor-open path is read for each supported editor version; the agent write target is read rather than declared; divergence between editor project and agent write target produces the documented blocking finding; an unsupported editor version degrades to cannot-verify with the version stated; adapter knowledge is isolated such that a version change touches one adapter; **`PC-01.3` is formally recorded as completed only here, and only if both legs read facts**.
 
 #### `MS-12` — Packaging, signing and distribution (post-MVP)
 
@@ -1041,7 +1071,7 @@ Dependencies are stated only where the component contract genuinely requires one
 
 Two dependency facts are worth stating explicitly because they are not obvious:
 
-- `MS-4` does **not** depend on `MS-1`. The MVP's version of `PC-01.3` compares declarations and repository identity, both of which are available without any client or editor interface. The unverified interfaces gate only `MS-11`.
+- `MS-4` does **not** depend on `MS-1`. The interim comparison `MS-4` delivers uses declarations and repository identity, both available without any client or editor interface. That is precisely why it is interim: the unverified interfaces gate only `MS-11`, and `MS-11` is where `PC-01.3` is completed.
 - `MS-5` is independent of `MS-3` and `MS-4`. Environment readiness could legitimately ship as the very first user-visible value if the Project Director prefers an earlier demonstrable slice (`DD-01`).
 
 ### G4. Suggested implementation and testing sequence
@@ -1082,7 +1112,7 @@ No delivery dates, durations, sprint counts, team sizes, budgets, cost estimates
 | Category | Count | Items |
 |---|---:|---|
 | Established requirements carried from Phase 5 | 6 constraints (Section E1) + 4 boundaries (Section B4) + 6 opportunity-backed capability intents | Not reopened here |
-| Proposed solutions introduced by this plan | The architecture (12 modules), the verdict model (6 classes), the check catalogue (15 checks), the MVP cut, the milestone sequence, all `[PROP]` requirements | Require `DD-01`…`DD-10` |
+| Proposed solutions introduced by this plan | The architecture (12 modules), the verdict model (6 classes), the check catalogue (15 checks), the initial implementation slice and its provisional status relative to `PC-01.3`, the milestone sequence, all `[PROP]` requirements | Require `DD-01`…`DD-10` |
 | Unresolved questions | 15 (`UD-01`…`UD-15`) | 8 collapse into one investigation (`MS-1`) |
 | Project Director decisions required | 12 (`DD-01`…`DD-12`) | Section H7 |
 
@@ -1090,10 +1120,10 @@ No delivery dates, durations, sprint counts, team sizes, budgets, cost estimates
 
 | ID | Risk | Why it is plausible (basis) | Mitigation in this plan | Residual |
 |---|---|---|---|---|
-| `RK-T1` | The agent's write target cannot be read from any client interface, so the essential path guard loses one side of its comparison | `OPP-1003`'s complexity note says only that both values "would need to be available"; never checked | `MS-1` investigation before commitment; declared-versus-declared MVP; `DD-11` scope reconsideration trigger | **High** — a positive probe result is not guaranteed |
+| `RK-T1` | The agent's write target cannot be read from any client interface, so the essential path guard loses one side of its comparison | `OPP-1003`'s complexity note says only that both values "would need to be available"; never checked | `MS-1` investigation before commitment; interim declaration comparison explicitly labelled as not completing `PC-01.3`; `DD-11` scope reconsideration trigger | **High** — a positive probe result is not guaranteed |
 | `RK-T2` | The editor's open-project path requires an editor plugin, which then becomes per-engine maintenance | Phase 5D records exposure as unresolved for both editor kinds | `MOD-11` isolation; `MS-11` gated on `MS-1`; cannot-verify fallback | Medium |
 | `RK-T3` | An agent ignores the target manifest, so the check verifies a declaration nobody honours | `OPP-1101`: "Would a manifest prevent the failure, or would the agent ignore it?" — untested | Output states declaration-consistency only; `SAF-04`; no enforcement claim | **High** — cannot be mitigated by PC-01 alone |
-| `RK-T4` | Connector health and folder enumeration do not exist as readable interfaces | `OPP-501` and `OPP-06` both record the interface question as unresolved | `PC-01.2` outside MVP; `MS-9`/`MS-10` gated | **High** for `PC-01.2`; no effect on MVP |
+| `RK-T4` | Connector health and folder enumeration do not exist as readable interfaces | `OPP-501` and `OPP-06` both record the interface question as unresolved | `PC-01.2` outside the initial slice; `MS-9`/`MS-10` gated | **High** for `PC-01.2`; no effect on the initial slice |
 | `RK-T5` | Path canonicalisation produces false mismatches (junctions, case, UNC, long paths, drive-relative forms) and erodes trust in every verdict | Class of defect this product cannot afford; `NFR-08` exists because of it | `MOD-10` single authority; `T-6` dedicated test group; `MS-4` criteria (a)–(c) | Medium |
 | `RK-T6` | Prerequisite detection misfires on shims, aliases, store-managed runtimes and multiple installations, producing false "missing" findings | Windows tooling commonly uses shims; `OPP-03` itself involves a shell-resolution failure | Report resolved path and version, not just presence; indeterminate state (`FR-ENV-04`); warning not block for ambiguity | Medium |
 | `RK-T7` | Client and engine version drift makes checks wrong rather than absent | `NFR-13` exists because this is certain over time, not hypothetical | Adapter isolation; version reported in output; cannot-verify on unsupported versions | Medium, permanent |
@@ -1150,7 +1180,7 @@ None of the following is decided by this plan. Each is stated with what is being
 
 | ID | Decision required | Why it is needed | Blocks |
 |---|---|---|---|
-| `DD-01` | **Approve, amend or reject this plan and its MVP cut** — specifically: `PC-01.4`, `PC-01.3` (partial) and `PC-01.1` in the MVP, with `PC-01.2` deferred | The MVP cut is a product decision, not a technical one | All build milestones |
+| `DD-01` | **Approve, amend or reject this plan and its initial implementation slice** — specifically: `PC-01.4` in full, the interim subset of `PC-01.3`, `PC-01.1` for the named tooling set, and `PC-01.2` not started. Approval must record that the slice is provisional with respect to `PC-01.3` and does not reduce `PC-01`'s approved scope | The slice is a work-ordering proposal, not a scope decision, and must not be mistaken for one | All build milestones |
 | `DD-02` | **Confirm the no-remediation boundary** (no installs, no permission changes, no auto-fix) or change it explicitly | Changing it would alter the approved `PC-01` boundary; staying silent lets it drift | `MS-2`, `MS-6` |
 | `DD-03` | **Platform scope** — Windows-first, or Windows plus macOS in the first release | Only Windows is evidenced; macOS is a product choice | `MS-2`, `MS-12` |
 | `DD-04` | **Configuration and manifest authority** — format family, file locations, discovery rules, precedence, exemption policy, override policy, and whether branch/repository state may influence a verdict | Nine open configuration questions collapse into one decision; without it the tool's rules are improvised during coding | `MS-3`, `MS-6`, `MS-7` |
@@ -1160,7 +1190,7 @@ None of the following is decided by this plan. Each is stated with what is being
 | `DD-08` | **Product surface** — CLI-only, or CLI plus a windowed/tray presence | Affects the non-developer usability claim and the packaging story | `MS-1` scope, `MS-12` |
 | `DD-09` | **Privacy posture** — confirm no telemetry and no cloud, and settle diagnostic-log retention | The plan proposes strict local-only; that is a policy choice to be confirmed, not assumed | `MS-2`, `MS-7` |
 | `DD-10` | **Distribution, signing and update channel** | A preflight tool trusted on a workstation needs a trusted delivery path | `MS-12`; any user-facing release |
-| `DD-11` | **Proceed/no-proceed and scope-reconsideration decision after `MS-1`** — specifically whether PC-01 remains as scoped if the path-guard interfaces prove unavailable | Phase 5D says that if exposure proves impossible the affected concept's *scope* needs Project Director reconsideration in a later phase. This is that decision point | All capability-dependent work |
+| `DD-11` | **Proceed/no-proceed and scope-reconsideration decision after `MS-1`** — specifically whether `PC-01` remains as scoped if the path-guard interfaces prove unavailable. No reduced-scope product is authorised in advance, and approval of the slice does not pre-empt this decision | Phase 5D says that if exposure proves impossible the affected concept's *scope* needs Project Director reconsideration in a later phase. This is that decision point, and it is the only place where `PC-01`'s scope may change | All capability-dependent work; completion of `PC-01.3` |
 | `DD-12` | **Authorise a separate implementation repository and the `PROJECT-NNN` record** | The research repository explicitly does not host implementation, and no project record exists for `PC-01` because no opportunity is `APPROVED` | Any code existing anywhere |
 
 `DD-12` deserves emphasis: the research system's own rules require an explicit approval decision before an opportunity becomes a project, and all six PC-01 records are still `DISCOVERED / UNVALIDATED`. This plan does not, and cannot, change that; it records that implementation would require it.
@@ -1191,17 +1221,18 @@ This document is acceptable as a Phase 6 implementation plan when all of the fol
 | `AC-03` | The complete PC-01 entry reviewed, including opportunity references, scope, capabilities, boundaries, architecture and caveats | Sections A3, B1, B3, B4, B5, B6, H8 | Met |
 | `AC-04` | Corresponding Phase 5B, 5C and 5D decisions reviewed and preserved | Sections A3, B3, B4, E1, H8 | Met |
 | `AC-05` | Every planning area required for this phase is covered | Section A6 coverage map | Met |
-| `AC-06` | Essential MVP functionality distinguished from later enhancements | Sections F2, F3, F4 | Met |
+| `AC-06` | Essential functionality, the interim status of `PC-01.3` and later enhancements distinguished from one another | Sections F1, F2, F3, F4 | Met |
 | `AC-07` | Architecture consistent with the approved Phase 5D classification | Section E1; no hosted or agent-executed component proposed | Met |
 | `AC-08` | Module responsibilities and boundaries documented | Sections E2, E3 | Met |
 | `AC-09` | Check execution, configuration representation, result communication, local data, integrations, security and privacy documented | Sections E4…E9 | Met |
 | `AC-10` | No technology selected arbitrarily; unresolved technical decisions named with the missing information | Sections E10, H7 | Met |
 | `AC-11` | PC-01 not turned into a general-purpose coding agent and no portfolio product duplicated | Sections B4, F3, and the exclusion tables | Met |
-| `AC-12` | MVP scope, exclusions, milestones, dependencies, testing sequence and completion criteria defined | Sections F, G | Met |
+| `AC-12` | MVP scope, exclusions, milestones, dependencies, testing sequence and completion criteria defined, with the slice's provisional status stated | Sections F, G | Met |
 | `AC-13` | No dates, budgets, staffing or commitments invented | Sections G1, G5 | Met |
 | `AC-14` | Risks and decisions registered; established requirements separated from proposals and unresolved questions | Sections A5, B6, H1…H7 | Met |
 | `AC-15` | Approved Phase 5 decisions, opportunity IDs, ranking evidence, classifications and statuses preserved; no previous phase document altered | Section I2 verification | Met |
 | `AC-16` | No implementation, code, prototype or new product concept created | Repository change set contains this document only | Met |
+| `AC-17` | Initial slice explicitly provisional with respect to `PC-01.3`; single completion criterion for `PC-01.3` stated; no reduced product scope implied or pre-authorised | Sections F1, F2, F5, I3, I4 | Met |
 
 ### I2. Conformance and preservation verification
 
@@ -1232,35 +1263,41 @@ Readiness is assessed item by item rather than summarised as a single verdict, b
 | Functional requirements defined and traceable | **Ready** (proposals flagged) | Sections C3…C12 |
 | Non-functional and safety requirements defined | **Ready** | Section D |
 | Architecture defined at module and boundary level | **Ready** (conceptual only) | Section E |
-| MVP cut defined | **Ready as a proposal** — needs `DD-01` | Section F |
+| Initial implementation slice defined | **Ready as a proposal** — needs `DD-01`; **provisional** with respect to `PC-01.3` | Section F |
 | Milestones and completion criteria defined | **Ready** (no schedule) | Section G |
 | Risks and decisions registered | **Ready** | Section H |
 | Technology decisions | **Not ready** — deliberately unresolved | `UD-07`, `DD-07` |
 | Capability assumptions (the essential ones) | **Not ready** — unverified | `UD-01`, `UD-02`, `MS-1` |
+| Completion of the essential `PC-01.3` path guard | **Not ready** — neither interface verified; requires `MS-1`, `DD-11`, `DD-06` and `MS-11` | Sections F2, F5; `MS-11` |
 | Authorisation to implement | **Not ready** — requires Project Director decision | `DD-01`, `DD-12` |
 | Implementation location | **Not ready** — no project record; research repo cannot host code | `DD-12` |
 | Distribution and integrity story | **Not ready** — required before release only | `DD-10`, `MS-12` |
 
-**Assessment.** This plan is complete as a plan and is ready for Project Director review. It is **not** ready for implementation, and does not claim to be: three substantive gates stand in front of any build work — authorisation (`DD-01`, `DD-12`), the technical decisions this plan refuses to take arbitrarily (`DD-04`, `DD-07`), and the capability facts that determine whether the essential half of PC-01 is achievable at all (`MS-1`, then `DD-11`).
+**Assessment.** This plan is complete as a plan and is ready for Project Director review. It is **not** ready for implementation, and does not claim to be: three substantive gates stand in front of any build work — authorisation (`DD-01`, `DD-12`), the technical decisions this plan refuses to take arbitrarily (`DD-04`, `DD-07`), and the capability facts that determine whether the essential half of `PC-01` is achievable at all (`MS-1`, then `DD-11`).
 
-That third gate is the one most worth the Director's attention. The honest reading of the research is that `PC-01.4` (target lock) and `PC-01.1` (environment readiness) are buildable now, while `PC-01.3` (the editor-to-agent path guard) is buildable *as a declaration comparison* and only becomes the documented guard if the client and editor interfaces exist. A decision to proceed is therefore also a decision about how much of an unproven integration the product may depend on.
+Two different states must not be read as one. The **initial slice** is specified well enough to start: it delivers `PC-01.4` in full, `PC-01.1` in full for the named tooling set, and an interim subset of `PC-01.3`. **Completion of `PC-01.3`** is a separate matter and cannot be made ready by planning: it needs both external interfaces, the `MS-1` findings, a `DD-06` decision on integration approach and a `DD-11` decision on scope, and it is delivered only by `MS-11`. The honest reading of the research is that `PC-01.4` and `PC-01.1` are buildable now, while `PC-01.3` is buildable only as an interim declaration comparison until the editor and agent interfaces are shown to exist.
+
+Authorising the slice is therefore **not** a decision to ship `PC-01` without its essential path guard, and it is not a decision to reduce `PC-01`'s scope. It is a decision to do the buildable work while the investigation runs, on the explicit understanding that `PC-01` remains incomplete until `DD-11` is answered — and that a negative answer on both interfaces returns the scope question to the Project Director rather than to a backlog or a later milestone.
 
 ### I4. Conditions to proceed
 
 Before any implementation begins, all of the following must be true:
 
-1. The Project Director has resolved or explicitly deferred `DD-01`…`DD-04` and `DD-09`, and has authorised work in writing.
+1. The Project Director has resolved or explicitly deferred `DD-01`…`DD-04` and `DD-09`, and has authorised work in writing. The authorisation must state that the initial slice is **provisional with respect to `PC-01.3`** and that it does not reduce `PC-01`'s approved scope.
 2. A separate implementation repository exists and a `PROJECT-NNN` record links this plan to the six opportunity records (`DD-12`). Nothing is built in this research repository.
 3. The capability investigation (`MS-1`) has produced a written finding for `UD-01`…`UD-05`, and the Project Director has answered `DD-11` on the basis of it.
 4. The technology and surface decisions (`DD-07`, `DD-08`) are recorded, so that `MS-2` does not begin under an unstated assumption.
 5. The plan's exclusions (Section B4, Section F3) are restated in the authorisation, so that scope drift is a reviewable event rather than a matter of memory.
+6. Completion of `PC-01.3` is tracked as outstanding in the project record until `MS-11` closes it, so the capability cannot quietly disappear from the definition of done.
 
-If any of the first four is missing, the correct outcome is to pause, not to begin under an assumption.
+If any of conditions 1–5 is missing, the correct outcome is to pause, not to begin under an assumption.
+
+**If `UD-01` and `UD-02` both resolve negatively**, no build work proceeds beyond the slice already authorised, and the scope question returns to the Project Director for an explicit decision. A reduced-scope product is not built by default, `PC-01` is not silently redefined, and the outstanding `PC-01.3` completion item stays outstanding until that decision is recorded.
 
 ### I5. Completion statement
 
 Phase 6 has produced one deliverable: an implementation plan for `PC-01` — AI Coding Workspace Preflight & Target Guard — covering purpose and source basis, product definition and scope, workflows and functional requirements, non-functional and safety requirements, architecture and technical design, MVP definition and exclusions, milestones and implementation sequence, risks and a decision register, and acceptance criteria and readiness.
 
-No implementation, prototype, code, script, build, deployment or working application was created. No new product concept, opportunity record, score, rank, band, confidence label, classification, lifecycle status or validation claim was introduced or altered. No Phase 5 decision was reopened, and no Phase 7 work was performed. `PC-01` remains portfolio position 1 with Phase 5D category Full Desktop Application, and all six source opportunities remain `DISCOVERED / UNVALIDATED`.
+No implementation, prototype, code, script, build, deployment or working application was created. No new product concept, opportunity record, score, rank, band, confidence label, classification, lifecycle status or validation claim was introduced or altered. No Phase 5 decision was reopened, and no Phase 7 work was performed. `PC-01` remains portfolio position 1 with Phase 5D category Full Desktop Application, all four components remain in scope with `PC-01.3` and `PC-01.4` still essential, and all six source opportunities remain `DISCOVERED / UNVALIDATED`. The initial implementation slice is recorded as provisional with respect to the essential `PC-01.3` path guard, which the plan does not treat as delivered.
 
 **Phase 6 PC-01 implementation plan complete — ready for Project Director review. Nothing in this document authorises implementation.**
