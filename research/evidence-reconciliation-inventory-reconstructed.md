@@ -29,15 +29,113 @@
 
 ## Relationship reconciliation and pair-count audit
 
-Relationship counting rule: for each canonical record, take its filename ID as the owner; on lines explicitly marked as related, overlap, cross-reference, duplicate, adjacent, or complementary, form undirected owner-to-ID pairs for the other opportunity labels on that line, then deduplicate. This counts annotated pair references, not duplicate findings or equivalence. The report-only source label OPP-604 is kept literal in the raw count and mapped to canonical OP-001 only for the normalized count.
+### Counting basis and canonical-annotation set (179)
 
-- **What 179 means:** applying that rule to the canonical record annotations yields **179 unique raw undirected pair references before alias normalization and self-pair removal**. This literal set includes the noncanonical source-label pairs OP-001—OPP-604 and OPP-1205—OPP-604; 179 is an intermediate raw count, not a count of 179 distinct canonical-opportunity relationships.
+For each of the **87 canonical record files** under `research/opportunities/discovered/`, the audit scanned each line case-insensitively for the annotation terms `relat`, `overlap`, `cross-reference`, `duplicate`, `adjacent`, or `complement`. From a matching line it took distinct opportunity-ID tokens (`OP-` or `OPP-` followed by digits), omitted the record's own ID, and made an undirected owner–target pair. Repeated mentions of the same target within a record were collapsed; reciprocal references from two records were also counted once. The source-only label `OPP-604` remains literal in this raw set. This is a count of documentary references, not of duplicate or equivalent opportunities.
 
-- **Canonical normalization:** map OPP-604 to OP-001. The pair OPP-1205—OPP-604 then duplicates the already-recorded OP-001—OPP-1205 pair, reducing 179 to **178**; OP-001—OPP-604 becomes a self-pair and is excluded, leaving **177 distinct normalized canonical pairs**. These include only relationships that remain represented in the canonical record annotations after normalization.
+The scan yields **243 distinct directed record-to-target references** across 83 records; 4 records yield no target token (`OPP-1705`, `OPP-803`, `OPP-804`, `OPP-903`). Deduplicating reciprocal directions gives **179 unique raw undirected pairs**. The table lists each undirected pair exactly once; each target is assigned to its citing record, and where both endpoints cite one another the pair is listed under the lexically first citing ID. Line numbers are 1-based within the record file whose name begins with the listed record ID. The per-row pair subtotals sum to 179.
 
-- **Reconciliation with 185:** the incomplete inventory’s final-column references can be recounted as **185 raw undirected pairs**. Compared with the 179 canonical-annotation set, it has six additional raw pairs: five OP-006 links to OP-001/OP-002/OP-003/OP-004/OP-005, which are absent from OP-006’s canonical related field and the STREAM-009 mapping; and OPP-604—OPP-804, a report-label pair not separately represented in the canonical annotation set. Apply normalization and exclusions to that 185 set: **185 − 2 duplicate collapses − 1 self-pair removal − 5 unsupported OP-006 links = 177**. The two duplicate collapses are OPP-1205—OPP-604 → OP-001—OPP-1205 and OPP-604—OPP-804 → OP-001—OPP-804. Thus 185 is reproducible as the incomplete inventory’s raw count, while **177** is the normalized canonical-pair count. Neither count establishes duplication or equivalence.
+| Source record ID | Unique target references (source-record line) | Pairs counted |
+|---|---|---:|
+| `OP-001` | `OP-005` (line 85); `OPP-302` (line 13,74); `OPP-404` (line 13,74); `OPP-604` (line 85); `OPP-804` (line 85) | 5 |
+| `OP-002` | `OPP-201` (line 13); `OPP-202` (line 13,70); `OPP-303` (line 13,70) | 3 |
+| `OP-003` | `OPP-06` (line 13,17,29,30); `OPP-203` (line 13); `OPP-403` (line 13); `OPP-501` (line 13) | 4 |
+| `OP-004` | `OPP-202` (line 14); `OPP-303` (line 14) | 2 |
+| `OP-005` | `OPP-12` (line 14); `OPP-804` (line 14) | 2 |
+| `OP-006` | `OPP-1004` (line 14); `OPP-1106` (line 14); `OPP-601` (line 14); `OPP-602` (line 14) | 4 |
+| `OP-007` | `OPP-1105` (line 14,47); `OPP-1201` (line 14,47); `OPP-1205` (line 14,47); `OPP-603` (line 14,47); `OPP-904` (line 14,47) | 5 |
+| `OPP-01` | `OPP-03` (line 48); `OPP-06` (line 48) | 2 |
+| `OPP-02` | `OPP-1401` (line 117); `OPP-1402` (line 117); `OPP-701` (line 80) | 3 |
+| `OPP-03` | `OPP-1003` (line 56) | 1 |
+| `OPP-04` | `OPP-07` (line 54); `OPP-401` (line 59) | 2 |
+| `OPP-05` | `OPP-202` (line 48); `OPP-205` (line 48); `OPP-206` (line 48); `OPP-303` (line 56) | 4 |
+| `OPP-06` | `OPP-1003` (line 67) | 1 |
+| `OPP-07` | `OPP-1005` (line 59); `OPP-1101` (line 59); `OPP-204` (line 49) | 3 |
+| `OPP-08` | `OPP-1001` (line 58); `OPP-1105` (line 58); `OPP-404` (line 47) | 3 |
+| `OPP-09` | `OPP-205` (line 49); `OPP-304` (line 45); `OPP-401` (line 53); `OPP-402` (line 54) | 4 |
+| `OPP-10` | `OPP-1001` (line 59); `OPP-1002` (line 59); `OPP-201` (line 49); `OPP-302` (line 45) | 4 |
+| `OPP-1001` | `OPP-802` (line 14); `OPP-901` (line 14) | 2 |
+| `OPP-1002` | `OPP-302` (line 14); `OPP-701` (line 14); `OPP-901` (line 14) | 3 |
+| `OPP-1003` | `OPP-1101` (line 14) | 1 |
+| `OPP-1004` | `OPP-03` (line 86); `OPP-1203` (line 85); `OPP-202` (line 14); `OPP-303` (line 14) | 4 |
+| `OPP-1005` | `OPP-204` (line 14) | 1 |
+| `OPP-11` | `OPP-1104` (line 59); `OPP-203` (line 45) | 2 |
+| `OPP-1101` | `OPP-502` (line 14) | 1 |
+| `OPP-1103` | `OPP-203` (line 14); `OPP-902` (line 14) | 2 |
+| `OPP-1104` | `OPP-1106` (line 14); `OPP-1202` (line 74); `OPP-1301` (line 74); `OPP-203` (line 14); `OPP-205` (line 14) | 5 |
+| `OPP-1105` | `OPP-1104` (line 14); `OPP-404` (line 14,46) | 2 |
+| `OPP-1106` | `OPP-602` (line 14); `OPP-702` (line 14) | 2 |
+| `OPP-1201` | `OPP-01` (line 14); `OPP-1106` (line 14); `OPP-1205` (line 14); `OPP-802` (line 14) | 4 |
+| `OPP-1202` | `OPP-11` (line 14); `OPP-1201` (line 14); `OPP-205` (line 14) | 3 |
+| `OPP-1203` | `OPP-1206` (line 14); `OPP-204` (line 14); `OPP-205` (line 14) | 3 |
+| `OPP-1204` | `OP-004` (line 14); `OPP-1206` (line 14); `OPP-401` (line 14,64,78); `OPP-902` (line 14) | 4 |
+| `OPP-1205` | `OP-001` (line 14); `OPP-08` (line 14); `OPP-1105` (line 14); `OPP-404` (line 14); `OPP-604` (line 14) | 5 |
+| `OPP-1206` | `OPP-1104` (line 14); `OPP-205` (line 14); `OPP-601` (line 14); `OPP-801` (line 14) | 4 |
+| `OPP-1301` | `OPP-02` (line 14); `OPP-1202` (line 14,59) | 2 |
+| `OPP-1302` | `OPP-09` (line 14,47); `OPP-1204` (line 14,47); `OPP-902` (line 14) | 3 |
+| `OPP-1303` | `OP-007` (line 14); `OPP-1104` (line 14,47); `OPP-205` (line 14,47) | 3 |
+| `OPP-1304` | `OP-004` (line 14,47); `OPP-1203` (line 14,47); `OPP-1204` (line 14,47); `OPP-205` (line 14,47) | 4 |
+| `OPP-1401` | `OPP-1402` (line 14) | 1 |
+| `OPP-1402` | `OPP-1403` (line 14) | 1 |
+| `OPP-1403` | `OPP-1104` (line 14,47); `OPP-1202` (line 14,47) | 2 |
+| `OPP-1404` | `OP-004` (line 14,47); `OPP-1402` (line 14,47) | 2 |
+| `OPP-1501` | `OPP-02` (line 19); `OPP-1206` (line 19) | 2 |
+| `OPP-1502` | `OP-007` (line 19); `OPP-1105` (line 19) | 2 |
+| `OPP-1503` | `OP-004` (line 19); `OPP-1203` (line 19); `OPP-1304` (line 19) | 3 |
+| `OPP-1504` | `OPP-09` (line 19); `OPP-1105` (line 19); `OPP-205` (line 19) | 3 |
+| `OPP-1601` | `OPP-1103` (line 19); `OPP-403` (line 19) | 2 |
+| `OPP-1602` | `OP-007` (line 19); `OPP-601` (line 19) | 2 |
+| `OPP-1603` | `OPP-304` (line 19); `OPP-601` (line 19) | 2 |
+| `OPP-1604` | `OPP-1202` (line 19); `OPP-1205` (line 19); `OPP-502` (line 19) | 3 |
+| `OPP-1701` | `OPP-1602` (line 11) | 1 |
+| `OPP-1702` | `OPP-1301` (line 11) | 1 |
+| `OPP-1703` | `OPP-02` (line 11) | 1 |
+| `OPP-1704` | `OPP-801` (line 11) | 1 |
+| `OPP-201` | `OPP-202` (line 13); `OPP-301` (line 69); `OPP-303` (line 13) | 3 |
+| `OPP-202` | `OPP-206` (line 13); `OPP-303` (line 69) | 2 |
+| `OPP-203` | `OPP-403` (line 13) | 1 |
+| `OPP-301` | `OPP-10` (line 14) | 1 |
+| `OPP-403` | `OPP-11` (line 14) | 1 |
+| `OPP-501` | `OPP-01` (line 11); `OPP-03` (line 11); `OPP-06` (line 11) | 3 |
+| `OPP-502` | `OPP-04` (line 14); `OPP-07` (line 14); `OPP-204` (line 14) | 3 |
+| `OPP-601` | `OPP-201` (line 14); `OPP-303` (line 14); `OPP-304` (line 14) | 3 |
+| `OPP-602` | `OPP-01` (line 14); `OPP-03` (line 14); `OPP-06` (line 14); `OPP-501` (line 14) | 4 |
+| `OPP-603` | `OPP-09` (line 14); `OPP-11` (line 14); `OPP-203` (line 14); `OPP-403` (line 14) | 4 |
+| `OPP-701` | `OPP-1001` (line 98); `OPP-201` (line 14); `OPP-301` (line 14); `OPP-302` (line 14,98) | 4 |
+| `OPP-702` | `OPP-501` (line 14) | 1 |
+| `OPP-703` | `OPP-09` (line 14); `OPP-304` (line 14); `OPP-603` (line 14) | 3 |
+| `OPP-704` | `OP-001` (line 14); `OPP-09` (line 14); `OPP-402` (line 14) | 3 |
+| `OPP-901` | `OPP-10` (line 69); `OPP-802` (line 69) | 2 |
+| **Total** |  | **179** |
 
-- The source-only OPP-604 label is mapped to OP-001 in repository records; it is not an additional canonical opportunity. Any other related ID that cannot be resolved to a canonical record is flagged as an alias/unsupported reference, not silently converted.
+### Incomplete inventory count (185) and the six additional pairs
+
+The incomplete inventory’s **185** is a separate raw pair-set count: take each inventory data row’s owner ID and the opportunity IDs in its final **Potential overlap** column, symmetrize, and deduplicate. Comparing that set with the 179 canonical-annotation pairs above gives **179 shared pairs, zero canonical-only pairs, and these six inventory-only pairs**. In the source inventory (`research/evidence-reconciliation-inventory.md`), the five `OP-006` references are all on its row 29; the sixth is on the `OPP-804` row 106:
+
+| Additional pair in incomplete inventory | Source location in incomplete inventory |
+|---|---|
+| `OP-006`—`OP-001` | `OP-006` row, line 29, final column |
+| `OP-006`—`OP-002` | `OP-006` row, line 29, final column |
+| `OP-006`—`OP-003` | `OP-006` row, line 29, final column |
+| `OP-006`—`OP-004` | `OP-006` row, line 29, final column |
+| `OP-006`—`OP-005` | `OP-006` row, line 29, final column |
+| `OPP-604`—`OPP-804` | `OPP-804` row, line 106, final column (`OPP-604`) |
+
+Thus the raw-set relationship is **179 canonical-annotation pairs + 6 inventory-only pairs = 185 incomplete-inventory pairs**. The 179 and 185 counts have different source bases; neither is a substitute for the other.
+
+### Alias normalization, exclusions, and final arithmetic
+
+For the 185-pair incomplete-inventory set, map the report-only source label `OPP-604` to repository-canonical `OP-001`. This produces exactly three effects:
+
+1. `OPP-1205`—`OPP-604` (incomplete-inventory row 57) maps to `OP-001`—`OPP-1205`, already present in the set (including row 57’s direct `OP-001` reference): **one duplicate collapse**.
+2. `OPP-604`—`OPP-804` (row 106) maps to `OP-001`—`OPP-804`, already present from the `OP-001` row 24 reference to `OPP-804`: **one duplicate collapse**. This pair is one of the six inventory-only raw pairs; it is not in the 179 canonical-annotation raw set.
+3. `OP-001`—`OPP-604` (row 24) maps to `OP-001`—`OP-001`: **one self-pair, excluded**.
+
+Separately, exclude the five `OP-006`—`OP-001`/`OP-002`/`OP-003`/`OP-004`/`OP-005` pairs listed above: they are present only in the incomplete inventory’s overlap column, and are not supported by the `OP-006` canonical relationship annotations or STREAM-009 mapping. They are unsupported documentary links, not duplicate or equivalent opportunity findings.
+
+**Reproducible arithmetic:** `185 − 2 duplicate collapses − 1 self-pair − 5 unsupported pairs = 177` normalized canonical pairs.
+
+As a cross-check on the canonical annotation set itself, its 179 raw pairs normalize as `179 − 1 duplicate collapse − 1 self-pair = 177`; it does not contain the inventory-only `OPP-604`—`OPP-804` pair or any of the five unsupported `OP-006` links. The two routes therefore converge on the same 177-pair normalized set, while preserving the distinct raw counts and sources. These counts concern documentary relationship references only; they do not establish duplication, equivalence, or a merge decision.
 
 ## Reconstructed opportunity inventory
 
